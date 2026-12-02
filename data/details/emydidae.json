@@ -1,0 +1,1574 @@
+{
+  "actinemys-marmorata": {
+    "appearance": "A medium-sized pond turtle with a low, broad carapace up to about 21 cm long, olive, brown or nearly black and often marked with a fine network of darker flecks and lines radiating from the growth centre of each scute. The plastron is pale yellow, sometimes with dark blotches at the scute edges, and the head and limbs are grey-olive with darker speckling. Adult males have a flatter shell, a slightly concave plastron, a thicker tail and a paler, less spotted throat than females. Hatchlings are only about 2.5 cm long, with a rounded brown shell and a tail almost as long as the carapace. Inguinal scutes on the bridge are usually present and fairly large, one of the features used to tell it from the southwestern pond turtle.",
+    "behavior": "Pond turtles are wary baskers that haul out on logs, rocks and mats of vegetation and dive at the first sign of a person, sometimes from dozens of metres away. In the cooler north of the range they are active from about March to October and spend winter either in the mud of ponds or, surprisingly often, buried in leaf litter in upland woods several hundred metres from water. During hot summers some individuals also leave drying ponds to aestivate on land. They forage in shallow water for insect larvae, crayfish and carrion and will gulp at floating food, and individuals in good habitat may stay in the same small pond for decades.",
+    "reproduction": "Females nest from late May to July, travelling overland, sometimes 100–400 m or more from water, to dig a flask-shaped nest in compact, sunny soil on open slopes. Clutches range from 1 to 13 eggs, usually around 5–6, and some females lay twice in a year. In the north many hatchlings stay in the nest over winter and emerge the following spring; sex is set by nest temperature, and females mature at roughly 8–12 years.",
+    "conservation": "The IUCN listing of Vulnerable dates from when both pond turtle species were treated as one, and populations have since declined across much of the range. In Washington the species fell to fewer than about 150 known turtles at two sites by 1990; it is state-listed there as endangered, and a head-start programme with Woodland Park Zoo and Oregon Zoo raises hatchlings until they are too big for bullfrogs to eat. In 2023 the US Fish and Wildlife Service proposed listing both western pond turtle species as threatened. Removing introduced bullfrogs and bass, protecting upland nesting and overwintering sites, never releasing pet sliders and reporting turtles with shell lesions to wildlife agencies all help.",
+    "weight": "Roughly 0.4–1 kg",
+    "population": "Unknown; many populations small and declining (Washington fell below ~150 turtles in 1990)",
+    "clutch": "1–13 eggs (usually ~5–6), 1–2 clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Crayfish",
+      "Carrion",
+      "Tadpoles",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Ponds and marshes",
+      "Slow rivers and oxbows",
+      "Upland nesting slopes",
+      "Woodland overwintering sites"
+    ],
+    "threats": [
+      "Wetland loss",
+      "Invasive bullfrogs and bass",
+      "Competition from released sliders",
+      "Shell disease",
+      "Road mortality",
+      "Loss of nesting habitat"
+    ]
+  },
+  "actinemys-pallida": {
+    "appearance": "A small, low-shelled pond turtle reaching about 19 cm, usually paler and more yellowish-olive than its northern relative, with fine dark reticulations on the scutes. Inguinal scutes on the bridge are typically tiny or missing, and the throat is often pale with a contrasting triangular pattern, two of the classic features used to separate it from the northwestern pond turtle. The plastron is cream to yellow with variable dark marks. Males have a flatter shell, slightly concave plastron, thicker tail and paler throat than females, and hatchlings are small, rounded and brownish with long tails.",
+    "behavior": "This is a turtle of Mediterranean-climate streams, where it basks on rocks, logs and root wads and forages in pools for invertebrates and carrion. In wet years it disperses along creeks, but as streams shrink in summer it concentrates in the deepest remaining pools or leaves the water to bury itself in leaf litter and soil until autumn rains return. In southern California it can be active for much of the year, with only short winter inactivity. Like other pond turtles it is very shy and dives at the first disturbance.",
+    "reproduction": "Females nest in spring and early summer in sunny, well-drained upland soils, sometimes a few hundred metres from the stream. Clutches are small, typically around 3–8 eggs, and some females produce two clutches in a year. Hatchlings may emerge in autumn or remain in the nest until spring; sex is temperature-dependent, and maturity is reached at roughly 6–10 years.",
+    "conservation": "The southwestern pond turtle was split from the northwestern species on genetic evidence in 2014 and has not yet been assessed separately by the IUCN. It has been eliminated from much of coastal southern California by urbanisation, dams and channelised streams, and the remaining populations in places such as the San Gabriel and Santa Ana mountains and the Baja California peninsula are often tiny and isolated. California lists it as a Species of Special Concern, and in 2023 the US Fish and Wildlife Service proposed federal threatened status. San Diego Zoo Wildlife Alliance and partners head-start hatchlings and remove invasive bullfrogs, bass and crayfish from key creeks.",
+    "weight": "Roughly 0.3–0.8 kg",
+    "population": "Unknown; extirpated from much of southern California, remaining populations often small",
+    "clutch": "About 3–8 eggs, 1–2 clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Crayfish",
+      "Tadpoles",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Seasonal creeks",
+      "Rock pools",
+      "Ponds and reservoirs",
+      "Upland scrub (nesting)"
+    ],
+    "threats": [
+      "Urban development",
+      "Dams and stream channelisation",
+      "Invasive bullfrogs and bass",
+      "Drought",
+      "Introduced crayfish",
+      "Wildfire"
+    ]
+  },
+  "chrysemys-picta": {
+    "appearance": "A smooth, low-domed turtle with a carapace of 10–25 cm, olive to black, with red markings around the shell rim and pale seams between the scutes. The head, neck and limbs are dark with bright yellow and red stripes, and there are two yellow spots behind each eye. The four traditional forms differ mainly in shell and plastron: eastern painted turtles have the carapace scutes lined up in straight rows, midland turtles have a dark central plastron blotch, and the large western painted turtle has an intricate dark pattern on a reddish plastron. Males are smaller than females, with very long foreclaws and a thicker tail.",
+    "behavior": "Painted turtles are daytime baskers that often stack up on logs in large numbers, alternating sunning with foraging in shallow, weedy water. In the north they spend winter on the bottom of ponds under ice, surviving months with almost no oxygen by slowing their metabolism and buffering lactic acid with calcium from the shell. They are opportunistic feeders, eating whatever plants and small animals are available, and young turtles are more carnivorous than adults. Most stay in one wetland, but individuals move between ponds and females travel overland to nest.",
+    "reproduction": "In spring males court by swimming in front of the female and fluttering their long foreclaws against her face. Females nest from late May to July in sunny, sandy or loamy ground, laying 2–20 eggs, usually 4–10, in one or two clutches a year (more in the south). Eggs hatch after about 70–80 days, sex is determined by nest temperature, and in the north hatchlings usually stay in the nest through their first winter, tolerating freezing. Males mature at about 2–9 years and females at about 4–15, depending on latitude.",
+    "conservation": "Listed as Least Concern, the painted turtle is one of North America's most abundant reptiles and readily uses farm ponds, reservoirs and city parks. Local populations still suffer from road deaths of nesting females, nest predation by raccoons whose numbers are inflated by people, and wetland drainage, and the midland and western forms are listed as of Special Concern in parts of Canada. Commercial collection for the food and pet trades is restricted in many states. Helping turtles cross roads in the direction they are heading and keeping shorelines natural benefits them directly.",
+    "weight": "Up to about 0.5 kg; large western females heavier",
+    "population": "Abundant; one of North America's most numerous turtles",
+    "clutch": "2–20 eggs (usually 4–10), 1–2 clutches per year",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Insects",
+      "Snails",
+      "Crayfish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Ponds and lakes",
+      "Marshes",
+      "Slow streams",
+      "Sandy nesting banks"
+    ],
+    "threats": [
+      "Road mortality",
+      "Nest predation",
+      "Wetland drainage",
+      "Collection"
+    ]
+  },
+  "chrysemys-dorsalis": {
+    "appearance": "The smallest painted turtle, with a smooth, olive to black carapace of 10–16 cm and a bold red, orange or yellow stripe running down the midline. The plastron is plain yellow without dark markings, and the head and neck have yellow stripes, with red stripes on the limbs. Females are larger than males, and males have greatly elongated claws on the front feet. The midline stripe separates it from all other painted turtles, which may show only a faint line.",
+    "behavior": "Southern painted turtles are sociable baskers that crowd onto snags, stumps and floating logs in quiet backwaters. Thanks to the mild climate they can be active in almost any month, basking on warm winter days. They feed in shallow, weedy water on small animals and plants and are quick to dive when approached. Little is known about their movements, but individuals regularly shift between connected oxbows and sloughs as water levels change.",
+    "reproduction": "Courtship follows the painted-turtle pattern, with males fluttering their long foreclaws in front of the female's face. Females nest in spring and early summer in sunny soil near water, laying small clutches of roughly 2–9 eggs, and may nest more than once a season. As in other painted turtles, sex is set by incubation temperature; maturity comes after only a few years.",
+    "conservation": "Assessed as Least Concern, the southern painted turtle remains common in much of the lower Mississippi Valley. It was long treated as a subspecies of the common painted turtle and is still treated that way by some authorities. Because it depends on floodplain wetlands, drainage for agriculture and levee construction have reduced its habitat, and it is affected by the same road mortality and nest predation as other pond turtles. It is protected from commercial collection in some states, and conserving bottomland forests and oxbow lakes is the key to its future.",
+    "weight": "Typically under 0.3 kg",
+    "population": "Unknown; common within its range",
+    "clutch": "About 2–9 eggs, possibly 2 clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Small crustaceans",
+      "Snails",
+      "Algae",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Oxbow lakes",
+      "Cypress swamps",
+      "Sloughs and backwaters",
+      "Floodplain wetlands"
+    ],
+    "threats": [
+      "Floodplain drainage",
+      "Road mortality",
+      "Nest predation",
+      "Collection"
+    ]
+  },
+  "clemmys-guttata": {
+    "appearance": "A small turtle with a smooth, black carapace of 8–12 cm sprinkled with round yellow spots; the number of spots varies from none to over a hundred and increases with age. The head, neck and limbs are also black with yellow or orange spots, and the plastron is yellow-orange with large black blotches. Females have orange eyes and a yellow chin, while males have brown eyes, a tan chin, a slightly concave plastron and a longer, thicker tail. Hatchlings usually have a single spot on each scute.",
+    "behavior": "Spotted turtles are cold-tolerant and among the first turtles active in spring, sometimes foraging when water is barely above freezing. They move between a network of wetlands through the year, using vernal pools and sedge meadows in spring, then often aestivating in mud, muskrat burrows or upland leaf litter during summer heat. They spend winter in hummocks, root masses or mud in permanent wetlands, often in groups. Most feeding takes place underwater, and they are shy and secretive in the dense vegetation of shallow wetlands.",
+    "reproduction": "Mating takes place in early spring, often with several males pursuing a female. In June females nest in open, sunny spots such as sedge tussocks, fields or roadsides, laying 1–8 eggs, usually 3–5, and they often do not nest every year. Eggs hatch after about 45–80 days, sex is determined by temperature, and maturity comes late, at around 7–15 years.",
+    "conservation": "The spotted turtle is listed as Endangered by the IUCN after decades of decline from wetland loss and fragmentation, road mortality and heavy collection for the domestic and international pet trade. It was added to CITES Appendix II in 2013, is listed as Endangered in Canada and is protected by state law across much of its US range, yet poaching rings continue to be prosecuted. Its slow maturation and low reproductive rate mean that removing even a few adults can doom a population. Protecting clusters of small wetlands, not collecting wild turtles and reporting suspected poaching help most.",
+    "weight": "About 100–200 g",
+    "population": "Unknown; declining across much of range",
+    "clutch": "1–8 eggs (usually 3–5), 1 clutch per year at most",
+    "dietItems": [
+      "Insect larvae",
+      "Worms",
+      "Slugs",
+      "Tadpoles",
+      "Crustaceans",
+      "Algae"
+    ],
+    "habitats": [
+      "Sedge meadows",
+      "Bogs and fens",
+      "Vernal pools",
+      "Shallow marshes",
+      "Slow streams"
+    ],
+    "threats": [
+      "Wetland loss",
+      "Illegal pet trade",
+      "Road mortality",
+      "Habitat fragmentation",
+      "Nest predation",
+      "Succession of open wetlands"
+    ]
+  },
+  "deirochelys-reticularia": {
+    "appearance": "A slender, long-necked turtle with an oval, slightly pear-shaped carapace up to about 25 cm, olive-brown and covered in a fine net-like pattern of yellow or orange lines. The neck can be nearly as long as the shell and is boldly striped with yellow, and the backs of the hind legs carry vertical yellow stripes that look like striped trousers. The plastron is yellow, sometimes with dark marks along the seams. Females are much larger than males, which have longer, thicker tails.",
+    "behavior": "Chicken turtles favour shallow, fishless and often temporary wetlands, and they spend a surprising amount of the year on land, burrowing under leaf litter and soil when ponds dry. They are frequently seen crossing roads as they move between wetlands. They hunt by stalking prey and then thrusting the long neck forward while expanding the throat, using a specialised hyoid apparatus to suck in crayfish, dragonfly larvae and tadpoles. They bask readily but are quick to retreat.",
+    "reproduction": "Unusually for a temperate turtle, nesting can occur in autumn, winter or spring depending on the region, and in some populations embryos enter a pause in development before hatching. Females lay 2–19 eggs, usually 5–10, and may produce two or more clutches a year. Incubation is variable, roughly 80–150 days, and growth is rapid, with males maturing in 2–4 years and females in about 4–6.",
+    "conservation": "The chicken turtle is listed as Least Concern overall, but it is rare or declining at the edges of its range and is state-listed as endangered in Virginia and Missouri. Its dependence on small, seasonal wetlands makes it vulnerable, because these are rarely protected by wetland law and are easily drained or filled. The western form has been the subject of a federal listing petition in the United States. Protecting complexes of temporary ponds together with the surrounding upland forest, where the turtles spend much of their time, is the key conservation need.",
+    "weight": "Up to about 1 kg (large females)",
+    "population": "Unknown; locally common in the Southeast, rare at range edges",
+    "clutch": "2–19 eggs (usually 5–10), 1–2+ clutches per year",
+    "dietItems": [
+      "Crayfish",
+      "Dragonfly larvae",
+      "Tadpoles",
+      "Aquatic insects",
+      "Small fish"
+    ],
+    "habitats": [
+      "Temporary ponds",
+      "Carolina bays",
+      "Swamps and ditches",
+      "Upland forest (burrowing)"
+    ],
+    "threats": [
+      "Loss of seasonal wetlands",
+      "Road mortality",
+      "Upland habitat loss",
+      "Drought"
+    ]
+  },
+  "emydoidea-blandingii": {
+    "appearance": "A medium-large turtle with a high, smooth, helmet-shaped carapace of 15–27 cm, dark brown to black and usually flecked with pale yellow spots or streaks. The bright yellow chin and throat, long neck and notched upper jaw give it a distinctive smiling face. The plastron is yellow with large dark blotches and has a flexible hinge that lets the turtle pull the front lobe partly up, though it cannot close completely like a box turtle. Males have a slightly concave plastron and thicker tail, and hatchlings are grey-brown with a rounded shell and a long tail.",
+    "behavior": "Blanding's turtles use a mosaic of wetlands across the landscape, moving between marshes, ponds and wet meadows and travelling surprisingly far overland, often more than a kilometre. They are cold-tolerant, active early in spring and sometimes seen swimming under ice in winter. They forage mostly on the bottom, using the long neck to strike at crayfish and insects, and they bask on logs, muskrat lodges and vegetation mats. Their long-distance movements and fondness for uplands make them prone to road crossings.",
+    "reproduction": "Females nest in June, often travelling more than a kilometre to reach sandy, open uplands, and lay a single clutch of 3–22 eggs, typically about 10, frequently skipping years. Incubation takes around 50–80 days, and nest temperature determines sex. Maturity comes remarkably late, at about 14–20 years, but females continue to reproduce for decades with little sign of ageing.",
+    "conservation": "Listed as Endangered by the IUCN and on CITES Appendix II since 2013, Blanding's turtle has declined through wetland loss, roads that kill nesting females, inflated predator numbers and illegal collection. In Canada both the Great Lakes–St Lawrence and Nova Scotia populations are listed as Endangered, the latter numbering only a few hundred adults; most US states in its range list it as endangered or threatened. Long-term studies in Michigan show that adult survival is everything for this slow-breeding species, so even small increases in adult deaths cause decline. Road fencing and underpasses, nest protection cages, head-starting and landscape-scale wetland protection are all in use.",
+    "weight": "About 0.75–1.6 kg",
+    "population": "Unknown; fragmented and declining (Nova Scotia population a few hundred adults)",
+    "clutch": "3–22 eggs (about 10), 1 clutch every 1–3 years",
+    "dietItems": [
+      "Crayfish",
+      "Aquatic insects",
+      "Snails",
+      "Small fish",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Marshes",
+      "Shallow lakes",
+      "Wet prairies",
+      "Sandy upland nesting sites"
+    ],
+    "threats": [
+      "Road mortality",
+      "Wetland loss",
+      "Nest predation",
+      "Illegal collection",
+      "Habitat fragmentation"
+    ]
+  },
+  "emys-orbicularis": {
+    "appearance": "A medium-sized turtle with a smooth, oval, moderately domed carapace usually 12–20 cm long, dark brown to black and speckled or rayed with small yellow spots and streaks. The head, neck and limbs are dark with yellow dots, and the plastron is yellow to dark brown with a weak hinge between the front and rear lobes. Females are larger than males and usually have yellowish eyes, while males often have reddish-brown eyes, a concave plastron and a longer, thicker tail. Colouration varies widely across its huge range, which has led to more than a dozen named subspecies.",
+    "behavior": "European pond turtles are extremely shy baskers that use reed edges, logs and floating vegetation and dive at the slightest movement. They are active from spring to autumn and hibernate in the mud of ponds and ditches; in the south they may aestivate in summer when wetlands dry. They are mainly carnivorous, foraging slowly along the bottom for insects, snails and worms and scavenging dead fish. Individuals can be very long-lived and faithful to their home wetlands, but they travel overland to nest and to move between ponds.",
+    "reproduction": "Mating takes place in spring, and in May and June females dig nests in sunny, sandy or loamy slopes, often in the evening, sometimes hundreds of metres from water. Clutches contain about 3–16 eggs, usually 8–10, with one or two clutches a year. Incubation lasts around 60–100 days, and the species was one of the first in which temperature-dependent sex determination was demonstrated; in the north hatchlings often overwinter in the nest. Maturity takes 6–20 years depending on latitude.",
+    "conservation": "The IUCN lists it as Near Threatened (an assessment from 1996 now badly out of date), and it is protected under the EU Habitats Directive (Annexes II and IV) and the Bern Convention. Drainage of wetlands, river regulation, road traffic, nest predation and historic harvest, including use as fasting food in the Middle Ages, caused it to vanish from much of western and northern Europe. Reintroduction and head-starting projects are under way in Switzerland, Alsace, Brandenburg, Latvia, Lithuania and elsewhere. Competition with released red-eared sliders is a growing problem, so never releasing pet turtles is especially important here.",
+    "weight": "Usually 0.3–1 kg, rarely up to ~1.5 kg",
+    "population": "Unknown; widespread but fragmented, extinct or very rare in parts of north-western Europe",
+    "clutch": "3–16 eggs (usually 8–10), 1–2 clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Worms",
+      "Amphibians",
+      "Small fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Vegetated ponds",
+      "Marshes and reedbeds",
+      "Oxbows and slow rivers",
+      "Sandy nesting slopes"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Road mortality",
+      "Nest predation",
+      "Invasive sliders",
+      "Habitat fragmentation",
+      "Historic harvest"
+    ]
+  },
+  "emys-trinacris": {
+    "appearance": "A small pond turtle reaching about 15 cm, closely resembling a small European pond turtle with a smooth, oval, dark carapace marked with fine yellow dots and rays. Many individuals are paler and more yellowish than mainland turtles, and the plastron is often largely yellow. Head and limbs are dark with yellow spotting. It is practically impossible to tell from the European pond turtle by eye, and the two were separated mainly on genetic evidence.",
+    "behavior": "Sicilian pond turtles live in ponds, coastal wetlands, mountain pools and slow streams from sea level into the mountains, including the Nebrodi range. They are wary baskers that hide in dense vegetation and mud. Because of Sicily's warm climate they are active for much of the year, but many populations depend on seasonal pools and must aestivate or move when the water dries in summer. Their ecology is still poorly studied compared with that of the mainland species.",
+    "reproduction": "Reproduction has been little studied in the wild. It is thought to resemble that of the European pond turtle, with spring mating and nesting in sunny soils near water, but clutch sizes appear small and few data have been published.",
+    "conservation": "Described in 2005, the Sicilian pond turtle is listed as Data Deficient by the IUCN because its population size and trend are unknown. It is protected under the EU Habitats Directive as part of Emys orbicularis and benefits from Sicilian reserves and Natura 2000 sites, but more than a century of wetland drainage has left many populations in small, isolated ponds. Water extraction for agriculture, pollution, fire and introduced red-eared sliders are further pressures. Field surveys to map remaining populations are the most pressing need.",
+    "weight": "Unknown; probably under 0.5 kg",
+    "population": "Unknown; scattered, isolated populations",
+    "clutch": "Unknown; probably small clutches",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Worms",
+      "Tadpoles",
+      "Carrion"
+    ],
+    "habitats": [
+      "Ponds and pools",
+      "Coastal wetlands",
+      "Mountain pools",
+      "Slow streams"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Water extraction",
+      "Pollution",
+      "Invasive sliders",
+      "Wildfire"
+    ]
+  },
+  "glyptemys-insculpta": {
+    "appearance": "A medium-sized turtle with a rough, sculptured carapace of 14–24 cm, each scute raised into a pyramid of concentric growth rings like carved wood, and a low keel along the back. The shell is brown to grey-brown, sometimes with black and yellow lines, while the neck, throat and front legs are washed with orange or red, brightest in northern turtles. The plastron is yellow with dark blotches at the outer corner of each scute. Males have larger heads, thicker tails and a concave plastron; hatchlings are grey-brown with long tails and lack the orange skin.",
+    "behavior": "Wood turtles are semi-terrestrial: they overwinter on the bottom of clear streams and rivers, then spend much of the summer foraging in nearby floodplain woods, meadows and alder thickets, rarely straying more than a few hundred metres from the water. They are omnivorous foragers that eat berries, mushrooms and slugs, and they sometimes stomp alternately with the front feet to bring earthworms to the surface. They are noted for good spatial learning and a home range they know well. Males can be aggressive towards one another.",
+    "reproduction": "Mating mostly takes place in water in spring and autumn, often after a slow courtship dance. In June females nest in open sandy or gravelly sites such as river bars and banks, often communally, laying one clutch of 3–20 eggs, usually 7–11. Eggs hatch in about 50–70 days, and unlike many turtles the wood turtle has genetic rather than temperature-dependent sex determination. Maturity comes late, at about 12–20 years.",
+    "conservation": "The IUCN lists the wood turtle as Endangered, and it has been on CITES Appendix II since 1992; it is listed as Threatened in Canada and protected in almost every US state where it occurs. Its slow maturity means populations cannot replace adults lost to roads, farm machinery mowing hayfields, collection and nest predators. Agricultural fields along rivers are a particular hazard, and some regions now delay mowing or raise cutter bars to avoid killing turtles. Never taking wood turtles home and reporting sightings to local surveys help.",
+    "weight": "Roughly 0.9–1.4 kg",
+    "population": "Unknown; declining across most of range",
+    "clutch": "3–20 eggs (usually 7–11), 1 clutch per year",
+    "dietItems": [
+      "Earthworms",
+      "Slugs",
+      "Insects",
+      "Berries",
+      "Mushrooms",
+      "Leaves",
+      "Algae"
+    ],
+    "habitats": [
+      "Clear rivers and streams",
+      "Sandy riverbanks",
+      "Floodplain woods",
+      "Meadows and alder thickets"
+    ],
+    "threats": [
+      "Illegal collection",
+      "Road mortality",
+      "Farm machinery",
+      "Nest predation",
+      "Habitat loss",
+      "Recreational river use"
+    ]
+  },
+  "glyptemys-muhlenbergii": {
+    "appearance": "North America's smallest turtle, with a carapace of only 8–11.5 cm that is light brown to almost black, sometimes with a paler centre to each scute. The most obvious feature is a large, bright orange, yellow or red blotch on each side of the head behind the eye. The plastron is dark brown or black, often with lighter patches. Males have a concave plastron and thicker tail, and hatchlings are about 2.5 cm long and already show the head blotch.",
+    "behavior": "Bog turtles live in open, spring-fed wetlands with soft, deep mud, where they spend much of their time hidden in tunnels through mud and sphagnum or among sedge tussocks. They bask in the morning on tussocks and are most active from April to October, hibernating in mud, root channels and rivulets, often several together. Home ranges are tiny, typically under a hectare, and the turtles follow a network of shallow rivulets. When disturbed they quickly burrow into mud.",
+    "reproduction": "Mating occurs mostly in spring, and in June or July females lay a single clutch of 1–6 eggs, usually about 3, in the tops of sedge tussocks or sphagnum mounds. Incubation takes around 45–65 days, and hatchlings emerge in late summer or early autumn. Maturity is reached at about 6–11 years, and many individuals live more than 40 years.",
+    "conservation": "Assessed as Critically Endangered by the IUCN and on CITES Appendix I, the bog turtle has lost a large share of its wetland habitat to drainage, development and the gradual takeover of open fens by shrubs and invasive plants such as reed canary grass and phragmites. The northern population is federally listed as Threatened in the United States, and the southern Appalachian population is protected because of its similarity of appearance. Because collectors prize it, site locations are kept confidential. Conservation includes buying fens, clearing woody growth, using grazing goats or cattle to keep wetlands open, and prosecuting poachers.",
+    "weight": "About 100–130 g",
+    "population": "Est. a few thousand adults in scattered small colonies",
+    "clutch": "1–6 eggs (usually ~3), 1 clutch per year",
+    "dietItems": [
+      "Insects",
+      "Slugs",
+      "Worms",
+      "Seeds",
+      "Berries",
+      "Duckweed"
+    ],
+    "habitats": [
+      "Spring-fed fens",
+      "Sedge meadows",
+      "Sphagnum bogs",
+      "Wet pastures"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Woody plant succession",
+      "Invasive reeds",
+      "Illegal collection",
+      "Development",
+      "Nest predation"
+    ]
+  },
+  "graptemys-barbouri": {
+    "appearance": "Females reach about 33 cm and males only about 13 cm, one of the largest size differences of any turtle. The olive-brown carapace has a ridge of dark-tipped spines along the midline and fine yellow lines or C-shaped marks on each scute. Adult females develop enormously enlarged heads and broad crushing jaws, while males keep a narrow head. Both sexes have a large pale blotch behind each eye and a curved bar across the chin, which help separate it from other megacephalic map turtles.",
+    "behavior": "Barbour's map turtles bask on snags and logs over clear, limestone-bottomed rivers, and they are extremely wary, sliding into the water at any movement. Females forage on the bottom and use their massive jaws to crush native snails and mussels as well as the introduced Asian clam, while males pick insects from snags. They are active for most of the year in the warm Apalachicola basin. Snags are vital to them, serving as both basking sites and foraging grounds.",
+    "reproduction": "Females nest on open sandbars and riverbanks from late spring through summer and may lay several clutches of roughly 6–11 eggs in a season. Like all map turtles, hatchling sex depends on incubation temperature. Males mature in only a few years, but females take well over a decade.",
+    "conservation": "The IUCN lists Barbour's map turtle as Near Threatened, after an earlier listing as Vulnerable. Its whole range is a single river system, where dams, dredging for navigation, removal of snags, siltation and declining mollusc populations have degraded its habitat. Collection for the pet trade and shooting of basking turtles also take a toll. Florida and Georgia protect it from collection, and the megacephalic map turtles were moved from CITES Appendix III to Appendix II in 2023 to control international trade.",
+    "weight": "Large females roughly 2–3 kg; males about 0.2 kg",
+    "population": "Unknown; restricted to the Apalachicola river system",
+    "clutch": "Roughly 6–11 eggs, several clutches per season",
+    "dietItems": [
+      "Snails",
+      "Mussels",
+      "Asian clams",
+      "Aquatic insects (males)",
+      "Caddisfly larvae"
+    ],
+    "habitats": [
+      "Clear limestone rivers",
+      "Snags and deadwood",
+      "Rocky shoals",
+      "Sandbar nesting sites"
+    ],
+    "threats": [
+      "Dams and dredging",
+      "Snag removal",
+      "Siltation",
+      "Pet trade collection",
+      "Shooting",
+      "Mollusc decline"
+    ]
+  },
+  "graptemys-caglei": {
+    "appearance": "A small map turtle in which females reach about 21 cm and males about 11 cm. The carapace is greenish to olive-brown with a strong keel of dark, knobby spines and fine light reticulations. The head carries a distinctive cream or yellow V- or Y-shaped mark between the eyes, and the skin is boldly striped with cream. Unlike the big-headed map turtles, females have only moderately enlarged heads.",
+    "behavior": "Cagle's map turtles inhabit clear, flowing stretches of limestone rivers, with riffles, deep pools and plentiful basking logs and rocks. They are shy baskers and quick divers. Males feed heavily on caddisfly larvae and other aquatic insects gleaned from riffles, while females take more snails and larger insects. They seem to depend on flowing water and are scarce in reservoirs.",
+    "reproduction": "Nesting takes place from spring into summer on sand and gravel banks along the river. Clutches are small, usually just a handful of eggs, and females can lay more than once a season. Sex is determined by incubation temperature, and males mature within a few years.",
+    "conservation": "The IUCN lists Cagle's map turtle as Endangered, and it is state-listed as Threatened in Texas. It occurs only in the Guadalupe and San Antonio river systems, where reservoirs have drowned stretches of its riffle habitat and groundwater pumping and drought reduce river flows. Pollution, collection and shooting of basking turtles add further pressure. Maintaining natural river flows is the key to its survival, and it is regulated under CITES Appendix III along with other map turtles.",
+    "weight": "Females up to about 0.6 kg; males far smaller",
+    "population": "Unknown; restricted to two Texas river systems",
+    "clutch": "Small clutches of a few eggs, possibly several per season",
+    "dietItems": [
+      "Caddisfly larvae",
+      "Aquatic insects",
+      "Snails",
+      "Small clams"
+    ],
+    "habitats": [
+      "Limestone rivers",
+      "Riffles and pools",
+      "Basking logs and rocks"
+    ],
+    "threats": [
+      "Dams and reservoirs",
+      "Reduced river flows",
+      "Drought",
+      "Pollution",
+      "Collection",
+      "Shooting"
+    ]
+  },
+  "graptemys-ernsti": {
+    "appearance": "A megacephalic map turtle in which females reach about 28 cm and males about 13 cm. The dark olive carapace has a saw-toothed keel of black-tipped knobs, and older females have massively broadened heads. A light, broad stripe runs down the top of the head, and a pale curved bar crosses the chin. It is very similar to the Alabama and Pascagoula map turtles and is best identified by range and subtle head markings.",
+    "behavior": "Escambia map turtles live in sand- and gravel-bottomed rivers with abundant fallen trees, which they use for basking and foraging. They are wary and slip off snags quickly. Females feed on snails and clams, including the introduced Asian clam, while the smaller males eat aquatic insects and some small molluscs. They are rarely found away from flowing channels.",
+    "reproduction": "Females nest on open sandbars from late spring into summer and may lay several clutches of several eggs per season. Sex is set by incubation temperature, as in all map turtles. Males mature in a few years, while females take a decade or more.",
+    "conservation": "Described in 1992 and named after the turtle biologist Carl Ernst, the Escambia map turtle is listed as Near Threatened by the IUCN. It occurs only in the Escambia/Conecuh, Yellow and Shoal river systems, where siltation, snag removal, water pollution, shooting and collection are threats. It is protected under Florida law, and it was moved to CITES Appendix II in 2023 along with the other megacephalic map turtles. Leaving deadwood in rivers and not shooting basking turtles directly helps it.",
+    "weight": "Large females roughly 1.5–2.5 kg; males about 0.2 kg",
+    "population": "Unknown; confined to three Gulf Coast river systems",
+    "clutch": "Several eggs per clutch, multiple clutches per season",
+    "dietItems": [
+      "Snails",
+      "Asian clams",
+      "Mussels",
+      "Aquatic insects (males)"
+    ],
+    "habitats": [
+      "Sandy rivers",
+      "Gravel-bottomed rivers",
+      "Fallen trees and snags",
+      "Sandbars"
+    ],
+    "threats": [
+      "Siltation",
+      "Snag removal",
+      "Water pollution",
+      "Shooting",
+      "Collection"
+    ]
+  },
+  "graptemys-flavimaculata": {
+    "appearance": "A small, narrow-headed map turtle in which females reach about 18 cm and males about 11 cm. The olive to brown carapace carries a solid yellow or orange blotch on each costal scute and a keel of black, spine-like knobs. The head has a yellow blotch behind each eye and narrow yellow stripes. It differs from the closely related ringed map turtle, which has open rings rather than solid blotches on the scutes.",
+    "behavior": "Yellow-blotched map turtles are among the most dedicated baskers of all turtles, spending long hours on fallen trees in sandy rivers with moderate current. They forage around those same snags, feeding largely on aquatic insects and freshwater sponges. They are very wary, diving at the slightest disturbance. Their home ranges are fairly linear stretches of river, and they rarely leave the main channel.",
+    "reproduction": "Nesting takes place on open, high sandbars from May to August, with females laying several small clutches, typically about 3–6 eggs, each season. Nest predation by fish crows and raccoons is often heavy, and floods can wash nests away. Sex is determined by incubation temperature.",
+    "conservation": "Found only in the Pascagoula River system of Mississippi, the yellow-blotched map turtle has been federally listed as Threatened in the United States since 1991 and is listed as Vulnerable by the IUCN. Snag removal, channel dredging, sand and gravel mining, poor water quality and disturbance of nesting sandbars by recreation have all reduced its habitat. Shooting of basking turtles and collection are additional threats. Keeping deadwood in the river and staying off nesting sandbars in summer help this species.",
+    "weight": "Females up to about 0.6 kg; males much lighter",
+    "population": "Unknown; restricted to one river system, declines in some reaches",
+    "clutch": "About 3–6 eggs, several clutches per season",
+    "dietItems": [
+      "Aquatic insects",
+      "Freshwater sponges",
+      "Snails"
+    ],
+    "habitats": [
+      "Sandy rivers",
+      "Fallen trees and snags",
+      "Open sandbars"
+    ],
+    "threats": [
+      "Snag removal",
+      "Channel dredging",
+      "Sand and gravel mining",
+      "Nest predation",
+      "Recreational disturbance",
+      "Shooting"
+    ]
+  },
+  "graptemys-geographica": {
+    "appearance": "The common map turtle of the north, with females reaching about 27 cm and males about 16 cm. The olive to brown carapace has a low keel and a network of thin yellow lines that look like contour lines on a map, though these fade in old turtles. The head and limbs are dark with yellow stripes, and there is a small yellow spot behind each eye. Adult females have broad heads and wide crushing surfaces on the jaws, while males keep narrower heads.",
+    "behavior": "Northern map turtles live in large rivers and lakes and are famous for basking in big groups on logs and rocks, plunging into the water at any disturbance. They hibernate communally on the bottom of deep river stretches and lakes and sometimes move slowly under the ice in winter. Females crush snails, clams and invasive zebra and quagga mussels, while males eat insects and small crayfish. They can travel several kilometres along rivers between seasonal sites.",
+    "reproduction": "Females nest in June and July in open sand or soil close to the water, laying 6–20 eggs, usually about 10–12, in one or two clutches. Incubation lasts roughly 50–75 days, and sex depends on temperature; some hatchlings overwinter in the nest. Males mature at about 3–5 years and females at about 10–14 years.",
+    "conservation": "The northern map turtle is listed as Least Concern by the IUCN and remains widespread, though it is listed as Special Concern in Canada and as endangered or threatened in a few US states at the edges of its range. Boat strikes, water pollution, shoreline development, nest predation and disturbance of basking sites are the main pressures. It is regulated under CITES Appendix III with other map turtles. Slowing boats near basking sites and leaving dead trees in the water help.",
+    "weight": "Females up to about 2.5 kg; males usually under 0.4 kg",
+    "population": "Unknown; widespread and locally common",
+    "clutch": "6–20 eggs (about 10–12), 1–2 clutches per year",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Zebra mussels",
+      "Crayfish",
+      "Aquatic insects"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Lakes",
+      "Rocky shallows",
+      "Basking logs"
+    ],
+    "threats": [
+      "Boat strikes",
+      "Water pollution",
+      "Shoreline development",
+      "Nest predation",
+      "Fishing hooks and line"
+    ]
+  },
+  "graptemys-gibbonsi": {
+    "appearance": "A large megacephalic map turtle in which females reach about 29 cm and males about 13 cm. The olive to brown carapace has a prominent keel of dark-tipped spines, and the head carries a large light blotch behind each eye and a pale blotch on the chin. Adult females develop very broad heads with massive jaws. It closely resembles the Pearl River map turtle and differs mainly in head and shell markings and in genetics.",
+    "behavior": "Pascagoula map turtles live in medium to large sandy rivers, basking warily on fallen trees and diving at the slightest threat. Females forage on the bottom for snails and clams, crushing them with their broad jaws, while males eat aquatic insects. They are tied to the main river channels and their deadwood.",
+    "reproduction": "Females nest on open sandbars from late spring through summer, probably laying several clutches per season, though few clutch sizes have been recorded. Sex is determined by incubation temperature. Females take many years to mature.",
+    "conservation": "The IUCN lists the Pascagoula map turtle as Endangered. Since the Pearl River population was described as a separate species in 2010, it is known only from the Pascagoula River system of Mississippi, where snag removal, siltation, water pollution and loss of mollusc prey threaten it. Shooting and collection also remove adults. It was moved to CITES Appendix II in 2023 with the other megacephalic map turtles.",
+    "weight": "Large females roughly 2–3 kg; males about 0.2 kg",
+    "population": "Unknown; restricted to a single river system",
+    "clutch": "Unknown; probably several clutches per season",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Mussels",
+      "Aquatic insects (males)"
+    ],
+    "habitats": [
+      "Sandy rivers",
+      "Fallen trees and snags",
+      "Sandbar nesting sites"
+    ],
+    "threats": [
+      "Snag removal",
+      "Siltation",
+      "Mollusc decline",
+      "Water pollution",
+      "Shooting",
+      "Collection"
+    ]
+  },
+  "graptemys-nigrinoda": {
+    "appearance": "A small map turtle in which females reach about 19 cm and males about 11 cm. Its most striking feature is a row of tall, rounded black knobs along the middle of the carapace, which is olive with yellow rings or crescents on the scutes. The head is narrow with yellow stripes and a yellow crescent behind each eye, and the plastron is yellow with a dark branching pattern. Both sexes keep narrow heads.",
+    "behavior": "Black-knobbed map turtles are very social baskers that pack onto snags in large numbers and plunge off together when alarmed. They live in the sandy and clay-bottomed rivers of the Mobile Bay basin below the Fall Line. Their diet consists mainly of aquatic insects and freshwater sponges, with some snails and plant matter. They spend much of the day alternating between basking and short foraging bouts close to deadwood.",
+    "reproduction": "Females nest on sandbars and riverbanks from May through summer, laying several small clutches, roughly 3–7 eggs each. Nest predation by raccoons and fish crows can be heavy. Sex depends on incubation temperature.",
+    "conservation": "The IUCN lists the black-knobbed map turtle as Least Concern. Though still fairly common in some rivers, it depends on snags and open sandbars that are lost to channel maintenance, dredging and sand mining. Pollution, shooting and collection for the pet trade also affect it. It is protected in Alabama and regulated under CITES Appendix III with other map turtles.",
+    "weight": "Females up to about 0.5 kg; males much lighter",
+    "population": "Unknown; locally common in the Mobile basin",
+    "clutch": "About 3–7 eggs, several clutches per season",
+    "dietItems": [
+      "Aquatic insects",
+      "Freshwater sponges",
+      "Snails",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Sandy rivers",
+      "Clay-bottomed rivers",
+      "Snags and deadwood",
+      "Sandbars"
+    ],
+    "threats": [
+      "Snag removal",
+      "Dredging",
+      "Nest predation",
+      "Pollution",
+      "Collection",
+      "Shooting"
+    ]
+  },
+  "graptemys-oculifera": {
+    "appearance": "A small, narrow-headed map turtle in which females reach about 22 cm and males about 10 cm. Each costal scute of the olive carapace carries a bold yellow or orange ring, and a keel of black, spine-like knobs runs along the back. The head has a yellow blotch behind the eye and narrow yellow stripes, and the plastron is yellow with dark seam markings. Its open rings separate it from the closely related yellow-blotched map turtle, which has solid blotches.",
+    "behavior": "Ringed map turtles live in sandy rivers with moderate current and many fallen trees, which they use for both basking and foraging. They are avid baskers and extremely wary. Their diet is mainly aquatic insects picked from snags, with some snails and plant material. They depend on open sandbars for nesting.",
+    "reproduction": "Females nest on high, open sandbars from May to August, laying several small clutches of roughly 3–7 eggs a season. Nest predation by fish crows and floods often destroys many nests. Sex depends on incubation temperature.",
+    "conservation": "Confined to the Pearl River system of Mississippi and Louisiana, the ringed map turtle has been federally listed as Threatened in the United States since 1986 and is listed as Vulnerable by the IUCN. Channelisation, snag removal, reservoir construction and declining water quality have reduced its habitat, and shooting, collection and sandbar disturbance add to the losses. It is regulated under CITES Appendix III with other map turtles. Protecting deadwood and leaving nesting sandbars undisturbed in summer are key.",
+    "weight": "Females up to about 0.6 kg; males much lighter",
+    "population": "Unknown; restricted to one river system",
+    "clutch": "About 3–7 eggs, several clutches per season",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Plant material"
+    ],
+    "habitats": [
+      "Sandy rivers",
+      "Fallen trees and snags",
+      "Open sandbars"
+    ],
+    "threats": [
+      "Channelisation",
+      "Snag removal",
+      "Reservoirs",
+      "Water quality decline",
+      "Nest predation",
+      "Shooting"
+    ]
+  },
+  "graptemys-ouachitensis": {
+    "appearance": "A medium-sized map turtle in which females reach about 24 cm and males about 13 cm. The olive-brown carapace has a keel of low, dark-tipped knobs and a fine pattern of yellowish lines. The head has a large, squarish yellow spot behind each eye, a yellow spot under each eye and more spots on the chin. Females have moderately enlarged heads but are not true mollusc-crushing specialists.",
+    "behavior": "Ouachita map turtles live in rivers, reservoirs and oxbows with vegetation and basking sites, and they cope with modified rivers better than many relatives. They bask in groups and dive at once if disturbed. They are omnivorous, eating insects, snails, sponges, algae and aquatic plants. In the north of the range they hibernate in deep water.",
+    "reproduction": "Females nest from May to July in open sand or soil near water, laying about 6–15 eggs per clutch, and may lay more than once a season. Classic laboratory studies of this species and the false map turtle helped establish temperature-dependent sex determination in turtles, with warm nests producing females.",
+    "conservation": "Listed as Least Concern by the IUCN, the Ouachita map turtle is widespread and fairly common across the Mississippi, Ohio and Tennessee basins. It is regulated under CITES Appendix III, like other map turtles, because large numbers of hatchlings are traded. Local threats include pollution, shoreline development, nest predation and harvest. It is legally protected in some northern states at the edge of its range.",
+    "weight": "Females up to about 1 kg; males much lighter",
+    "population": "Unknown; widespread and fairly common",
+    "clutch": "About 6–15 eggs, 1–2 clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Freshwater sponges",
+      "Algae",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Rivers",
+      "Reservoirs",
+      "Oxbow lakes",
+      "Vegetated shallows"
+    ],
+    "threats": [
+      "Water pollution",
+      "Shoreline development",
+      "Nest predation",
+      "Pet trade harvest"
+    ]
+  },
+  "graptemys-pearlensis": {
+    "appearance": "A big-headed map turtle of the Pearl River, with females reaching about 29 cm and males only about 12 cm. The carapace is olive to brown with a keel of dark-tipped spines, and the head has a large pale blotch behind each eye and a light mark on the chin. Adult females develop massive heads and broad jaws for crushing molluscs. It looks very much like the Pascagoula map turtle, from which it was split on genetic and morphological evidence.",
+    "behavior": "Pearl River map turtles live in medium to large sandy rivers with plenty of deadwood. They bask warily on snags, often alongside the much smaller ringed map turtle. Females crush snails and clams on the river bottom, while males eat aquatic insects. They are closely tied to the main river channels.",
+    "reproduction": "Females nest on open sandbars in late spring and summer, probably laying several clutches per season, but clutch sizes and other details have barely been studied. Sex is temperature-dependent, as in all map turtles.",
+    "conservation": "Described in 2010, the Pearl River map turtle is listed as Endangered by the IUCN, and surveys comparing older records with recent counts suggest it has declined sharply. River modification, siltation and loss of native mussels and snails reduce its food and habitat, and collection and shooting remove adults. It was moved to CITES Appendix II in 2023 along with the other megacephalic map turtles. Protecting its single river system and its mollusc prey is essential.",
+    "weight": "Large females roughly 2–3 kg; males about 0.2 kg",
+    "population": "Unknown; apparently declined sharply",
+    "clutch": "Unknown; probably several clutches per season",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Mussels",
+      "Aquatic insects (males)"
+    ],
+    "habitats": [
+      "Sandy rivers",
+      "Fallen trees and snags",
+      "Sandbar nesting sites"
+    ],
+    "threats": [
+      "River modification",
+      "Siltation",
+      "Mollusc decline",
+      "Collection",
+      "Shooting"
+    ]
+  },
+  "graptemys-pseudogeographica": {
+    "appearance": "A widespread river turtle in which females reach about 27 cm and males about 15 cm. The olive-brown carapace has a prominent saw-toothed keel and a pattern of light lines and dark-bordered markings. The head has a yellow crescent or bar behind each eye; in the Mississippi map turtle form this crescent extends below the eye and blocks the neck stripes from reaching it. Females have moderately broad heads, and males have long foreclaws used in courtship.",
+    "behavior": "False map turtles live in large rivers, sloughs, backwaters and reservoirs and are often seen basking in big groups on logs and drift. They are omnivorous, eating insects, snails, clams, crayfish and aquatic plants. They are very wary and dive at once when approached. In winter they hibernate in deep water.",
+    "reproduction": "Females nest from May to July on sandbars and open banks, laying about 6–22 eggs per clutch and up to three clutches per season. Sex is temperature-dependent, a fact demonstrated in classic studies on this species. Males mature in a few years, females later.",
+    "conservation": "Listed as Least Concern by the IUCN, the false map turtle is widespread and common in the Missouri and Mississippi river systems. It is one of the map turtles most frequently traded as hatchlings, and all map turtles are regulated under CITES Appendix III. Local threats include channelisation, pollution, nest predation and boat strikes. It is protected in some northern states.",
+    "weight": "Females up to about 1.5 kg; males much lighter",
+    "population": "Unknown; widespread and common",
+    "clutch": "About 6–22 eggs, up to 3 clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Clams",
+      "Crayfish",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Backwaters and sloughs",
+      "Reservoirs",
+      "Sandbars"
+    ],
+    "threats": [
+      "Channelisation",
+      "Pollution",
+      "Pet trade harvest",
+      "Nest predation",
+      "Boat strikes"
+    ]
+  },
+  "graptemys-pulchra": {
+    "appearance": "A megacephalic map turtle in which females reach about 29 cm and males about 12 cm. The olive carapace has a keel of black-tipped spines and fine yellow lines, and a broad yellow blotch sits between the eyes, joined to stripes on the neck. Adult females develop very broad heads for crushing molluscs. Its name pulchra means beautiful, a reference to its striking head and shell pattern.",
+    "behavior": "Alabama map turtles live in rocky and sandy rivers with strong current and many snags in the Mobile Bay drainage. Females forage on the river bottom for snails and mussels, while males eat aquatic insects. They are wary baskers that slip off logs at the first sign of danger. Both sexes stay close to deadwood in the main channel.",
+    "reproduction": "Females nest on sandbars and riverbanks from late spring through summer and lay several clutches of a few eggs each per season. Sex is temperature-dependent. Females take more than a decade to mature, while males mature in a few years.",
+    "conservation": "The IUCN lists the Alabama map turtle as Near Threatened. It lives in the Mobile Bay basin, a global hotspot of freshwater turtle diversity, where dams, dredging, siltation and decline of native mussels and snails threaten its habitat and prey. It is protected in Alabama and was moved to CITES Appendix II in 2023 along with the other megacephalic map turtles. Not shooting basking turtles and leaving deadwood in rivers both help.",
+    "weight": "Large females roughly 2–3 kg; males about 0.2 kg",
+    "population": "Unknown",
+    "clutch": "A few eggs per clutch, several clutches per season",
+    "dietItems": [
+      "Snails",
+      "Mussels",
+      "Asian clams",
+      "Aquatic insects (males)"
+    ],
+    "habitats": [
+      "Rocky rivers",
+      "Sandy rivers",
+      "Snags and deadwood",
+      "Sandbars"
+    ],
+    "threats": [
+      "Dams",
+      "Dredging",
+      "Siltation",
+      "Mollusc decline",
+      "Collection",
+      "Shooting"
+    ]
+  },
+  "graptemys-sabinensis": {
+    "appearance": "A modest-sized map turtle in which females reach about 21 cm and males about 12 cm. The olive-brown carapace has a keel of dark-tipped knobs and fine yellowish lines. The head has a yellow bar or crescent behind each eye and a series of narrow yellow lines on the chin, which separate it from the Ouachita map turtle with its large spots. Females have only moderately enlarged heads.",
+    "behavior": "Sabine map turtles live in slow, sandy or muddy rivers and bayous with abundant snags. They bask on deadwood and dive quickly when disturbed. They feed mainly on aquatic insects, with some snails and plant matter. Little detailed research has been done on their movements and seasonal activity.",
+    "reproduction": "Females nest on open sandy banks in late spring and summer and probably lay several clutches per season, but clutch sizes have barely been documented. Sex is likely determined by temperature, as in other map turtles.",
+    "conservation": "Long treated as a subspecies of the Ouachita map turtle, the Sabine map turtle was raised to species rank on genetic evidence and has not been assessed separately on the IUCN Red List. Its range covers the Sabine, Calcasieu and Mermentau river systems of Louisiana and eastern Texas, where channelisation, snag removal, pollution and collection are potential threats. It is regulated under CITES Appendix III like other map turtles. Basic population surveys are still needed.",
+    "weight": "Females up to about 0.7 kg; males much lighter",
+    "population": "Unknown",
+    "clutch": "Unknown; probably several clutches per season",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Slow sandy rivers",
+      "Bayous",
+      "Snags and deadwood"
+    ],
+    "threats": [
+      "Channelisation",
+      "Snag removal",
+      "Pollution",
+      "Collection"
+    ]
+  },
+  "graptemys-versa": {
+    "appearance": "One of the smallest map turtles: females reach about 21 cm and males only about 9 cm. The olive carapace has strongly convex, bulging scutes and a keel of low, dark-tipped knobs. Behind each eye there is a distinctive J- or L-shaped orange-yellow mark, and the head and limbs are striped with yellow. Females have only slightly enlarged heads.",
+    "behavior": "Texas map turtles live in clear, spring-fed limestone rivers and creeks of the Edwards Plateau, where they bask on rocks, logs and cypress roots. They are wary and slip into the water at any disturbance. They feed on insects, snails, small clams and some plant matter. Their small size lets them forage in shallow riffles.",
+    "reproduction": "Females nest in spring and summer on banks near the river and lay small clutches of a few eggs, probably several times a season. Sex is likely temperature-dependent, as in other map turtles. Very little reproductive data has been published.",
+    "conservation": "The Texas map turtle is endemic to the Colorado River drainage of central Texas. It remains fairly common in suitable rivers, but drought, groundwater pumping, reservoirs and pollution threaten the spring-fed flows it depends on. It is regulated under CITES Appendix III with other map turtles. Protecting the springs and rivers of the Texas Hill Country will safeguard it.",
+    "weight": "Females up to about 0.5 kg; males under 0.1 kg",
+    "population": "Unknown; fairly common in suitable habitat",
+    "clutch": "A few eggs per clutch",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Small clams",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Spring-fed rivers",
+      "Limestone creeks",
+      "Rocky basking sites"
+    ],
+    "threats": [
+      "Drought",
+      "Groundwater pumping",
+      "Reservoirs",
+      "Pollution"
+    ]
+  },
+  "malaclemys-terrapin": {
+    "appearance": "A medium-sized turtle of brackish water, with females 15–23 cm and males 10–14 cm. The carapace is grey, brown or black, and each scute is sculptured with deep concentric growth rings that form a diamond pattern. The skin is pale grey to whitish with black spots and streaks, and many terrapins have a light upper jaw that looks like a moustache. Females have much larger, broader heads than males. Seven subspecies differ in shell colour and skin pattern along the coast from Cape Cod to Texas.",
+    "behavior": "Diamondback terrapins live in salt marshes, tidal creeks and estuaries, where they move with the tide to forage. They have special salt glands near the eyes for excreting excess salt and can tell fresh from salty water, drinking rainwater from the surface during storms. Females crush periwinkle snails, crabs and clams, while males eat smaller prey. In winter in the north they hibernate in the mud of tidal creeks.",
+    "reproduction": "Females come ashore from May to July to nest on sandy beaches and dunes above the high-tide line, laying about 4–22 eggs, usually 8–12, with one to three clutches a season. Eggs hatch after about 60–85 days, and nest temperature determines sex. Males mature in 2–3 years, females in 6–8.",
+    "conservation": "The IUCN lists the diamondback terrapin as Vulnerable, and it has been on CITES Appendix II since 2013. In the early 1900s it was nearly wiped out by harvesting for gourmet soup. Today crab pots that drown terrapins, road deaths of nesting females, nest predation by raccoons and loss of salt marshes are the main threats. Bycatch reduction devices on crab pots, road fencing and nest protection have helped, and many states have banned commercial harvest.",
+    "weight": "Females about 0.5–1 kg; males about 0.3 kg",
+    "population": "Unknown; declining in many areas",
+    "clutch": "4–22 eggs (usually 8–12), 1–3 clutches per year",
+    "dietItems": [
+      "Periwinkle snails",
+      "Crabs",
+      "Clams",
+      "Mussels",
+      "Worms"
+    ],
+    "habitats": [
+      "Salt marshes",
+      "Tidal creeks",
+      "Estuaries",
+      "Mangrove edges",
+      "Sandy nesting beaches"
+    ],
+    "threats": [
+      "Crab pot bycatch",
+      "Road mortality",
+      "Nest predation",
+      "Salt marsh loss",
+      "Sea-level rise",
+      "Boat strikes"
+    ]
+  },
+  "pseudemys-alabamensis": {
+    "appearance": "A large cooter with a carapace up to about 33 cm, dark brown to olive with reddish or orange vertical bars on each scute. The plastron is reddish-orange to yellow, often with dark markings along the seams. The upper jaw has a deep notch at the tip flanked by tooth-like cusps, an adaptation for shearing aquatic plants. Males have long foreclaws and thicker tails, and the head and neck carry narrow yellow stripes.",
+    "behavior": "Alabama red-bellied turtles live in the shallow, heavily vegetated waters of the Mobile-Tensaw Delta and nearby coastal rivers, where they graze on submerged plants. They are avid baskers and are often seen on logs and floating vegetation. They tolerate slightly brackish water. Females move to higher ground to nest, often crossing busy roads.",
+    "reproduction": "Females nest from May to July, laying about 4–9 eggs per clutch and probably several clutches a season. Many nest on Gravine Island, a dredge-spoil island, or along the Mobile Causeway, where raccoons, fish crows and traffic destroy many nests and nesting females. Sex is temperature-dependent.",
+    "conservation": "The Alabama red-bellied turtle has been federally listed as Endangered in the United States since 1987, is listed as Endangered by the IUCN and is Alabama's state reptile. It occurs only in a small area of coastal Alabama and Mississippi, where road deaths of nesting females, nest predation, habitat loss and collection are the main threats. Turtle fencing and underpasses along the Causeway, nest protection and head-starting have been introduced. Driving carefully on the Causeway in nesting season helps directly.",
+    "weight": "Large females roughly 3–4 kg",
+    "population": "Unknown; restricted to a small area",
+    "clutch": "About 4–9 eggs, several clutches per season",
+    "dietItems": [
+      "Submerged plants",
+      "Algae",
+      "Small animals (rarely)"
+    ],
+    "habitats": [
+      "Shallow delta waters",
+      "Bayous",
+      "Vegetated backwaters",
+      "Upland nesting sites"
+    ],
+    "threats": [
+      "Road mortality",
+      "Nest predation",
+      "Habitat loss",
+      "Collection",
+      "Storm surges"
+    ]
+  },
+  "pseudemys-concinna": {
+    "appearance": "A large, flattened cooter with a carapace up to about 43 cm, dark brown to olive with a swirling pattern of yellow C-shaped markings, especially on the second costal scute. The plastron is yellow, often with dark markings along the seams. The head and neck are dark with numerous yellow stripes. Males have long foreclaws and thicker tails and are smaller than females.",
+    "behavior": "River cooters live in rivers, streams, lakes and swamps with abundant submerged vegetation, grazing on plants and algae. They are avid baskers and often share logs with sliders and map turtles. In the north of the range they hibernate in deep water. They are strong swimmers that can cope with fairly fast currents.",
+    "reproduction": "Females nest from May to July in sunny, sandy soil, laying about 9–29 eggs per clutch, and may produce two or more clutches in a season. Eggs hatch after roughly 80–100 days, and in the north hatchlings may remain in the nest until spring. Sex is temperature-dependent, and females take around a decade to mature.",
+    "conservation": "The IUCN lists the river cooter as Least Concern, and it remains widespread and common across much of the southeastern and central United States. Local populations are affected by pollution, habitat loss, road deaths of nesting females and harvest for food and the pet trade. Florida banned commercial harvest of wild freshwater turtles in 2009, and several other states have restricted collection. Leaving aquatic vegetation intact in lakes and rivers benefits this grazing turtle.",
+    "weight": "Large females roughly 3–5 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "About 9–29 eggs, several clutches per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Invertebrates (occasional)"
+    ],
+    "habitats": [
+      "Rivers",
+      "Streams",
+      "Lakes",
+      "Swamps"
+    ],
+    "threats": [
+      "Water pollution",
+      "Habitat loss",
+      "Road mortality",
+      "Harvest",
+      "Nest predation"
+    ]
+  },
+  "pseudemys-gorzugi": {
+    "appearance": "A medium-large cooter with a carapace up to about 30 cm, olive-green to brown and patterned with bold, concentric yellowish rings, many enclosing dark-bordered eyespots, especially in younger turtles. The head and neck are striped with yellow and orange, and a broad orange-yellow stripe or blotch runs back from each eye. The plastron is yellow, usually with thin dark lines along the seams in juveniles that fade with age. Males are smaller than females and have long, straight foreclaws; old males often become darker and blotchy.",
+    "behavior": "Rio Grande cooters live in the clear, rocky stretches of desert rivers such as the lower Pecos and Devils rivers, along with spring-fed pools and canyon streams. They are strongly aquatic and leave the water almost only to bask and nest, grazing on submerged plants and filamentous algae and taking some invertebrates. They are extremely wary, diving and hiding under rock ledges at the first disturbance. In drought years they crowd into the remaining deep pools.",
+    "reproduction": "Its breeding biology is poorly documented. Females are thought to nest in spring and early summer on sandy or gravelly banks near the river, laying clutches of around ten eggs, and like other cooters probably lay more than once a season. Sex is presumed to be temperature-dependent, as in other cooters.",
+    "conservation": "Described only in 1984, the Rio Grande cooter is listed as Near Threatened by the IUCN and as Threatened by the state of New Mexico, where it survives mainly in the Pecos and Black rivers. Water diversion for irrigation, groundwater pumping, dams, salinisation and pollution have fragmented its desert rivers, and drought and climate change are making low flows more frequent. It has been reviewed for listing under the US Endangered Species Act. Keeping water in its rivers and avoiding the collection or shooting of basking turtles are the main needs.",
+    "weight": "Large females roughly 2–3 kg",
+    "population": "Unknown; fragmented, rare in New Mexico",
+    "clutch": "Poorly known; around 10 eggs reported",
+    "dietItems": [
+      "Aquatic plants",
+      "Filamentous algae",
+      "Aquatic insects",
+      "Snails"
+    ],
+    "habitats": [
+      "Desert rivers",
+      "Spring-fed pools",
+      "Canyon streams",
+      "Rocky ledges"
+    ],
+    "threats": [
+      "Water diversion",
+      "Groundwater pumping",
+      "Drought",
+      "Salinisation",
+      "Pollution",
+      "Shooting"
+    ]
+  },
+  "pseudemys-nelsoni": {
+    "appearance": "A large, high-domed cooter with a carapace up to about 37 cm, black or very dark brown with reddish or orange vertical bars or wedges on the costal scutes. The plastron is yellow-orange to reddish, often plain in adults. The upper jaw has a distinct notch at the tip flanked by tooth-like cusps, and the dark head has relatively few, widely spaced yellow stripes, including an arrow-shaped mark running forward to the snout. Males are smaller than females, with long foreclaws; hatchlings are bright green with a reddish plastron.",
+    "behavior": "Florida red-bellied cooters live in lakes, ponds, marshes, springs and slow rivers with dense vegetation and are strongly herbivorous, grazing on submerged plants and algae. They bask for long periods on logs and floating mats, often beside sliders and peninsula cooters. Thanks to Florida's mild climate they are active almost year-round, becoming sluggish only in cold snaps. They also occur in brackish coastal marshes and mangrove creeks.",
+    "reproduction": "Females nest from late spring through summer, laying clutches of about 6–31 eggs and often several clutches a season. Many females place their eggs in active American alligator nest mounds, where heat from decaying vegetation incubates them and the guarding mother alligator deters raccoons. Sex is temperature-dependent.",
+    "conservation": "The IUCN lists the Florida red-bellied cooter as Least Concern, and it remains common in suitable habitat across peninsular Florida. Before 2009 it was among the turtles collected in large numbers for food markets and export; Florida's 2009 rules ended commercial harvest of wild freshwater turtles. Local threats include loss of wetlands, polluted runoff, road deaths of nesting females and spread of invasive aquatic plants that alter its habitat. Protecting alligators and their nest sites indirectly helps this species too.",
+    "weight": "Large females roughly 3–4 kg",
+    "population": "Unknown; common in peninsular Florida",
+    "clutch": "About 6–31 eggs, several clutches per season",
+    "dietItems": [
+      "Submerged plants",
+      "Duckweed",
+      "Algae",
+      "Insects (juveniles)"
+    ],
+    "habitats": [
+      "Lakes and ponds",
+      "Marshes",
+      "Springs",
+      "Slow rivers",
+      "Alligator nest mounds"
+    ],
+    "threats": [
+      "Wetland loss",
+      "Polluted runoff",
+      "Road mortality",
+      "Historic harvest"
+    ]
+  },
+  "pseudemys-peninsularis": {
+    "appearance": "A large, flattened cooter with a carapace up to about 40 cm, dark brown to black with yellow vertical lines and C-shaped marks on the scutes. Its plastron is plain yellow without dark markings, separating it from the river cooter. The dark head is boldly striped with yellow, and two stripes on top of the head join behind the eyes in a distinctive hairpin shape. Males have long foreclaws and are smaller and flatter than females.",
+    "behavior": "Peninsula cooters are grazers of clear spring runs, lakes, rivers and canals, where they eat eelgrass and other submerged plants and filamentous algae. In spring-fed rivers such as the Rainbow, Silver and Ichetucknee they gather in large numbers and graze in full view of snorkellers. They bask heavily on logs and banks and are active almost all year in Florida. Juveniles eat more insects and other small animals than adults.",
+    "reproduction": "Females nest from spring into summer, and often dig a main nest chamber with one or two small side holes, sometimes depositing a few eggs in each side hole as a decoy against predators. Clutches are roughly 10–20 eggs, with several clutches per season. Sex is temperature-dependent.",
+    "conservation": "Often treated as a subspecies of the Florida or river cooter, the peninsula cooter is recognized as a species in current checklists and is listed as Least Concern by the IUCN. It is widespread in peninsular Florida, and its numbers in protected spring runs remain high. Florida's 2009 ban on commercial harvest of wild freshwater turtles removed one major pressure. Remaining threats include spring flow decline from groundwater pumping, nutrient pollution that replaces eelgrass with algae, and road mortality.",
+    "weight": "Large females roughly 3–5 kg",
+    "population": "Unknown; common, abundant in some spring runs",
+    "clutch": "Roughly 10–20 eggs, several clutches per season",
+    "dietItems": [
+      "Eelgrass",
+      "Submerged plants",
+      "Filamentous algae",
+      "Insects (juveniles)"
+    ],
+    "habitats": [
+      "Spring runs",
+      "Lakes",
+      "Rivers",
+      "Canals"
+    ],
+    "threats": [
+      "Spring flow decline",
+      "Nutrient pollution",
+      "Road mortality",
+      "Historic harvest"
+    ]
+  },
+  "pseudemys-rubriventris": {
+    "appearance": "A large cooter with a carapace up to about 40 cm, dark brown to black with red or orange vertical bars on the costal scutes and red markings on the marginals. The plastron is reddish, often with darker seam markings. The upper jaw has a notch at the tip flanked by tooth-like cusps, and the head has relatively few yellow stripes, including an arrow-shaped mark on the snout. Males are smaller and flatter than females, with long foreclaws; old turtles become very dark.",
+    "behavior": "Northern red-bellied cooters live in large ponds, lakes, rivers and tidal freshwater marshes and graze mainly on submerged plants and algae. They bask on logs, sometimes in brackish tidal areas such as the Chesapeake Bay's tributaries. In winter they hibernate in the mud of deep ponds. Juveniles are more carnivorous than adults.",
+    "reproduction": "Females nest in June and July in sandy, open upland soils, laying about 6–17 eggs per clutch, and may nest more than once a season. Eggs hatch after about 70–80 days, and in the north hatchlings often overwinter in the nest. Sex is temperature-dependent, and females mature at around 8–13 years.",
+    "conservation": "The IUCN lists the northern red-bellied cooter as Near Threatened, and the isolated Plymouth County population in Massachusetts has been federally listed as Endangered since 1980. Bullfrogs and other predators eat most hatchlings there, so since the 1980s state biologists and schools have raised thousands of hatchlings for a year before releasing them, and the population has grown from a few hundred adults. Elsewhere in the Mid-Atlantic it is affected by habitat loss, road mortality and competition from released red-eared sliders. Never releasing pet sliders helps protect it.",
+    "weight": "Large females roughly 3–5 kg",
+    "population": "Unknown range-wide; Plymouth population recovering from a few hundred adults",
+    "clutch": "About 6–17 eggs, possibly 2 clutches per year",
+    "dietItems": [
+      "Submerged plants",
+      "Algae",
+      "Insects (juveniles)",
+      "Snails"
+    ],
+    "habitats": [
+      "Large ponds",
+      "Lakes",
+      "Rivers",
+      "Tidal freshwater marshes"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Bullfrog predation (hatchlings)",
+      "Road mortality",
+      "Invasive sliders"
+    ]
+  },
+  "pseudemys-suwanniensis": {
+    "appearance": "The largest cooter, with a carapace up to about 44 cm, very dark brown to black with faint yellow lines that are often hard to see in old adults. The head is dark with narrow yellow lines on the face and neck. The plastron is yellow to orange, often with dark markings along the seams. Males are smaller and flatter than females and have long foreclaws.",
+    "behavior": "Suwannee cooters live in clear, spring-fed rivers along Florida's Big Bend, including the Suwannee, Santa Fe and Wakulla, and in their estuarine mouths. They graze underwater meadows of eelgrass and other submerged plants and filamentous algae. They sometimes feed in salty estuaries and then return upriver to fresh water. They are active almost all year and bask heavily on logs and banks.",
+    "reproduction": "Females nest from spring into summer on sandy banks near the rivers, laying clutches of roughly 10–25 eggs, and may lay several clutches a season. Sex is temperature-dependent.",
+    "conservation": "Long considered a subspecies of the river cooter, the Suwannee cooter was restored to species status in the 2010s and has not been assessed separately by the IUCN. It was historically harvested heavily for food, and Florida has long protected it from harvest, with a 2009 ban on commercial harvest of all wild freshwater turtles. Spring flow decline from groundwater pumping, nutrient pollution that replaces eelgrass with algae, and boat strikes threaten it. Protecting the springs of Florida's Gulf Coast is the key to its survival.",
+    "weight": "Large females roughly 4–6 kg",
+    "population": "Unknown",
+    "clutch": "Roughly 10–25 eggs, several clutches per season",
+    "dietItems": [
+      "Eelgrass",
+      "Submerged plants",
+      "Filamentous algae"
+    ],
+    "habitats": [
+      "Spring-fed rivers",
+      "Estuarine river mouths",
+      "Sandy riverbanks"
+    ],
+    "threats": [
+      "Spring flow decline",
+      "Nutrient pollution",
+      "Historic harvest",
+      "Boat strikes"
+    ]
+  },
+  "pseudemys-texana": {
+    "appearance": "A medium-large cooter with a carapace up to about 33 cm, olive to brown with swirling yellow lines and concentric markings that are brightest in juveniles. The head carries an intricate pattern of yellow lines and blotches, often including a broad stripe or bar behind each eye. The upper jaw has a notch flanked by tooth-like cusps and is more strongly toothed than in most cooters. Males are smaller and flatter than females and have long foreclaws, and old males often darken.",
+    "behavior": "Texas river cooters live in rivers, creeks, stock ponds and reservoirs of central Texas, including the Brazos, Colorado, Guadalupe and San Antonio systems. They are more omnivorous than most cooters, eating snails, insects and crayfish as well as aquatic plants. They bask on logs and rocks and often share basking sites with sliders. They are wary and dive at the first disturbance.",
+    "reproduction": "Females nest from spring into summer, laying clutches of roughly 4–19 eggs, and may lay more than once a season. Sex is presumed to be temperature-dependent.",
+    "conservation": "The IUCN lists the Texas river cooter as Least Concern. It tolerates reservoirs and stock ponds and remains common in many parts of central Texas. Local threats include drought, water extraction, pollution and harvest for the pet trade. Protecting river flows in central Texas benefits it.",
+    "weight": "Large females roughly 2–3 kg",
+    "population": "Unknown; common in central Texas",
+    "clutch": "Roughly 4–19 eggs",
+    "dietItems": [
+      "Aquatic plants",
+      "Snails",
+      "Insects",
+      "Crayfish"
+    ],
+    "habitats": [
+      "Rivers",
+      "Creeks",
+      "Stock ponds",
+      "Reservoirs"
+    ],
+    "threats": [
+      "Drought",
+      "Water extraction",
+      "Pollution",
+      "Pet trade harvest"
+    ]
+  },
+  "terrapene-bauri": {
+    "appearance": "A high-domed, rather narrow box turtle with a carapace of 12–17 cm, dark brown to black with bright yellow lines radiating from the centre of each scute. The head usually carries two yellow stripes running back from the eye, and most individuals have only three toes on each hind foot. The plastron is hinged and can close completely, sealing the turtle inside its shell. Males have red or reddish-brown eyes, a concave plastron and a thicker tail, while females usually have brown eyes.",
+    "behavior": "Florida box turtles live in pine flatwoods, hammocks, scrub, wet prairies and the edges of marshes, and they are more tolerant of wet habitats than many box turtles. They are most active in the morning and after rain, and often soak in shallow puddles or shelter under leaf litter and in burrows during dry or cold spells. They eat mushrooms, fruit, worms, snails, insects and carrion, and they help disperse the seeds of the fruits they eat. Each turtle keeps a small home range for most of its life.",
+    "reproduction": "Mating can occur from spring to autumn, and females can store sperm for long periods. Females lay small clutches of about 1–4 eggs, sometimes several times a year, in shallow nests in sandy soil. Eggs hatch after roughly 2–3 months, and sex is temperature-dependent. Maturity takes several years.",
+    "conservation": "Not assessed separately by the IUCN (it was formerly treated as a subspecies of the Common box turtle, which is Vulnerable), the Florida box turtle remains widespread in peninsular Florida and the Keys. Habitat loss to development, road mortality, fire suppression that degrades pine flatwoods, and collection for the pet trade are the main threats. Florida bans commercial collection and limits personal possession, and box turtles are on CITES Appendix II. Leaving box turtles where they are found and helping them across roads are the best ways to help.",
+    "weight": "About 0.3–0.6 kg",
+    "population": "Unknown; widespread but declining near urban areas",
+    "clutch": "About 1–4 eggs, possibly several clutches per year",
+    "dietItems": [
+      "Mushrooms",
+      "Fruit",
+      "Insects",
+      "Worms",
+      "Snails",
+      "Carrion"
+    ],
+    "habitats": [
+      "Pine flatwoods",
+      "Hammocks",
+      "Scrub",
+      "Wet prairies",
+      "Marsh edges"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Road mortality",
+      "Fire suppression",
+      "Pet trade collection"
+    ]
+  },
+  "terrapene-carolina": {
+    "appearance": "A high-domed box turtle with a carapace of 11–21 cm, brown to black with highly variable yellow, orange or olive markings, often in radiating lines or blotches. The plastron is hinged and can close completely, sealing the turtle inside. The head and limbs are often marked with yellow, orange or red. Males usually have red eyes, a concave plastron and a thicker tail, while females usually have brown eyes; the Gulf Coast form is the largest and has flared rear marginals.",
+    "behavior": "Common box turtles live in deciduous forests, woodland edges, meadows and stream banks, and they are most active in the morning and after rain. In hot weather they shelter under leaf litter, logs or in mud, and they hibernate underground in winter. Each turtle keeps a small home range of a few hectares for most of its life and can find its way home if moved. They eat mushrooms, berries, worms, slugs, insects and carrion, including mushrooms poisonous to humans.",
+    "reproduction": "Mating occurs from spring to autumn, and females can store sperm for up to four years. Females lay 1–11 eggs, usually 3–6, in one or two clutches a year in shallow nests in sandy or loamy soil. Eggs hatch after about 50–90 days, and sex is temperature-dependent. Maturity comes at about 7–10 years, and some individuals live more than 100 years.",
+    "conservation": "The IUCN lists the common box turtle as Vulnerable, and box turtles have been on CITES Appendix II since 1995. Road mortality, habitat loss and fragmentation, collection for the pet trade and mowing machinery have caused declines across much of the range. Because adults are long-lived and reproduce slowly, even small increases in adult deaths lead to decline. Many states now ban or restrict collection, and leaving box turtles where they are found and helping them across roads in the direction they are heading are the best ways to help.",
+    "weight": "About 0.3–0.7 kg; Gulf Coast form up to ~1 kg",
+    "population": "Unknown; declining across much of range",
+    "clutch": "1–11 eggs (usually 3–6), 1–2 clutches per year",
+    "dietItems": [
+      "Mushrooms",
+      "Berries",
+      "Worms",
+      "Slugs",
+      "Insects",
+      "Carrion"
+    ],
+    "habitats": [
+      "Deciduous forests",
+      "Woodland edges",
+      "Meadows",
+      "Stream banks"
+    ],
+    "threats": [
+      "Road mortality",
+      "Habitat fragmentation",
+      "Pet trade collection",
+      "Mowing machinery",
+      "Nest predation"
+    ]
+  },
+  "terrapene-coahuila": {
+    "appearance": "A plain, dark box turtle with a carapace up to about 17 cm, olive-brown to nearly black and flatter than that of other box turtles, an adaptation to life in water. The plastron is hinged and can close, though not as tightly as in terrestrial box turtles. The head and limbs are dark grey to brown, often with a paler throat. Males have a concave plastron and longer tail, and females are slightly larger.",
+    "behavior": "The Coahuilan box turtle is the world's only truly aquatic box turtle, spending most of its life in shallow, spring-fed marshes and pools of the Cuatro Ciénegas basin. It forages on the bottom for insects, other invertebrates, aquatic plants and carrion, and it is active for much of the year in the warm spring waters. It rarely leaves the water, but sometimes moves between marshes overland. It is shy and quickly hides in dense vegetation and mud when disturbed.",
+    "reproduction": "Females nest on land near the marshes, laying small clutches of about 1–4 eggs, and can produce several clutches a year. Mating occurs in water. Little else is known about reproduction in the wild.",
+    "conservation": "The IUCN lists the Coahuilan box turtle as Endangered, and it has been on CITES Appendix I since 1975. Its entire range is a single desert valley, where over-extraction of groundwater for alfalfa and dairy farming has dried many of the springs it depends on. Population estimates from the 2000s suggest roughly 2,500 adults, down from about 10,000 in the 1970s. The Cuatro Ciénegas basin is a protected area, but enforcement of water use limits remains the key challenge.",
+    "weight": "About 0.3–0.5 kg",
+    "population": "Est. ~2,500 adults (2000s), down from ~10,000 (1970s)",
+    "clutch": "About 1–4 eggs, several clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Invertebrates",
+      "Aquatic plants",
+      "Carrion"
+    ],
+    "habitats": [
+      "Spring-fed marshes",
+      "Desert pools",
+      "Shallow wetlands"
+    ],
+    "threats": [
+      "Groundwater extraction",
+      "Spring drying",
+      "Habitat loss",
+      "Climate change"
+    ]
+  },
+  "terrapene-mexicana": {
+    "appearance": "A medium-sized box turtle with a carapace of 11–17 cm, high-domed with a slight keel and a rather variable colour and pattern, often with yellow markings on darker scutes. The hinged plastron closes completely, sealing the turtle inside. Adult males show grey-blue tones on the head and red or orange on the front legs, and have a concave plastron. The three-toed box turtle of the US and the Yucatán box turtle, formerly treated as forms of this species, are ranked separately in the current checklist.",
+    "behavior": "This box turtle lives in the forests and woodland edges of north-eastern Mexico, in the states of San Luis Potosí, Tamaulipas, Veracruz and Hidalgo. Like other box turtles it is most active in the morning and after rain and is thought to shelter under leaf litter, logs or in shallow burrows in hot or dry weather. It eats insects, worms, snails, fruit, mushrooms and carrion, and individuals probably stay faithful to a small home range. Its taxonomy has been revised repeatedly, and it is sometimes still treated as a subspecies of the common box turtle.",
+    "reproduction": "Little has been published on the reproduction of this species in the wild. Like other box turtles, females probably lay small clutches in shallow nests in sandy or loamy soil, with sex set by incubation temperature, and maturity takes several years.",
+    "conservation": "Under the current checklist this species has not been assessed by the IUCN, but it faces the same pressures as other box turtles: habitat loss, road mortality and collection for the pet trade. All box turtles have been on CITES Appendix II since 1995. Earlier treatments that lumped the three-toed box turtle of the US Midwest and South, and the Yucatán box turtle, into this species are not followed by the current checklist. Leaving box turtles where they are found, rather than taking them home or relocating them, is the most useful thing people can do.",
+    "weight": "About 0.3–0.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown; probably small",
+    "dietItems": [
+      "Insects",
+      "Worms",
+      "Snails",
+      "Fruit",
+      "Mushrooms",
+      "Carrion"
+    ],
+    "habitats": [
+      "Woodlands",
+      "Savannas",
+      "Thorn scrub",
+      "Forest edges"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Road mortality",
+      "Pet trade collection"
+    ]
+  },
+  "terrapene-nelsoni": {
+    "appearance": "A high-domed box turtle with a carapace up to about 16 cm, brown to olive and covered in small yellow spots, with similar spotting on the head and limbs. The hinged plastron can close completely. Two forms have been named, the southern spotted box turtle and the northern (Klauber's) form, which differ slightly in spotting and shell shape. Sexual dimorphism is poorly documented, but males are thought to have a concave plastron and longer tail as in other box turtles.",
+    "behavior": "The spotted box turtle lives in the rugged foothills of the Sierra Madre Occidental in western Mexico, in pine-oak woodland, dry tropical forest and grassy uplands. It is active mainly during the summer rainy season, from roughly June to September, and is thought to spend the long dry season sheltering underground or under rocks and leaf litter. Its diet appears to include insects, fruit and other plant matter. So few individuals have been studied that its daily activity, home range and longevity are essentially unknown.",
+    "reproduction": "Reproduction has barely been studied in the wild. It is presumed to resemble that of other box turtles, with small clutches laid during the rainy season.",
+    "conservation": "Listed as Data Deficient by the IUCN, the spotted box turtle was known to science for decades from only a handful of specimens. Habitat conversion to agriculture and pasture, overgrazing, logging and occasional collection for the pet trade are potential threats in its remote range. Like all box turtles it is on CITES Appendix II. Field surveys are badly needed to learn whether it is merely overlooked or genuinely rare.",
+    "weight": "Unknown; probably 0.3–0.5 kg",
+    "population": "Unknown; very few individuals studied",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Pine-oak woodland",
+      "Dry tropical forest",
+      "Grassy uplands"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Cattle grazing",
+      "Logging",
+      "Pet trade collection"
+    ]
+  },
+  "terrapene-ornata": {
+    "appearance": "A flat-topped box turtle with a carapace of 10–15 cm, dark brown to black with radiating yellow lines on each scute. The plastron is hinged and can close completely, and it also carries radiating yellow lines. Males have red eyes, a greenish tint to the head, an enlarged, inwardly turned claw on each hind foot and a thicker tail, while females have yellowish-brown eyes. The desert form is paler, with more numerous, finer lines.",
+    "behavior": "Ornate box turtles live in prairies, sandhills, open grasslands and desert grassland, and are mostly carnivorous, breaking open cow pats to eat dung beetles and chasing grasshoppers. During hot or cold extremes they dig deep into sandy soil, emerging after summer rains. They hibernate underground in winter, sometimes more than a metre deep. Each turtle keeps a home range of a few hectares.",
+    "reproduction": "Mating occurs mostly in spring, and in May to July females lay 2–8 eggs, usually 4–5, in one clutch a year in sandy soil. Eggs hatch after about 2 months, and sex is temperature-dependent. Maturity comes at about 8–11 years.",
+    "conservation": "The IUCN lists the ornate box turtle as Near Threatened, and box turtles have been on CITES Appendix II since 1995. Large-scale commercial collection in the 1990s, habitat loss to agriculture, road mortality and fire suppression have caused declines. Several states, including Texas, now ban commercial collection, and it is state-listed as endangered or threatened in some northern states. It is Kansas's state reptile.",
+    "weight": "About 0.3–0.5 kg",
+    "population": "Unknown; declining in many areas",
+    "clutch": "2–8 eggs (usually 4–5), 1 clutch per year",
+    "dietItems": [
+      "Dung beetles",
+      "Grasshoppers",
+      "Insects",
+      "Berries",
+      "Carrion"
+    ],
+    "habitats": [
+      "Prairies",
+      "Sandhills",
+      "Open grasslands",
+      "Desert grassland"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Road mortality",
+      "Pet trade collection",
+      "Fire suppression"
+    ]
+  },
+  "trachemys-adiutrix": {
+    "appearance": "A medium-sized slider with a carapace up to about 25 cm, olive to brown with faint dark-bordered markings on the scutes. The head and neck are dark with orange and yellow stripes and blotches, including a broad orange mark behind each eye. The plastron is yellow with dark markings along the seams. Females are larger than males, which have longer tails; males of most sliders also have long foreclaws, though this has been little documented for this species.",
+    "behavior": "The Maranhão slider lives in rain-filled freshwater lagoons between the white sand dunes of the Lençóis Maranhenses region and nearby coastal areas of Maranhão and Piauí. These lagoons fill in the rainy season (roughly January to June) and shrink or dry out in the dry season, when the turtles are thought to bury themselves in damp sand or move to permanent water. They forage on aquatic plants, algae and small invertebrates. Very little detailed research has been done on its behaviour.",
+    "reproduction": "Breeding biology is poorly known. Females are thought to nest in the dune sands around the lagoons, and clutch sizes and incubation times have barely been documented.",
+    "conservation": "Described only in 1995, the Maranhão slider is listed as Endangered by the IUCN because of its tiny, fragmented range. Part of its habitat lies within Lençóis Maranhenses National Park, but outside the park, coastal development, tourism, harvest for food and capture as pets threaten it. Changes in rainfall patterns could affect the seasonal lagoons it depends on. Basic surveys of its numbers and ecology are still needed.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown; small, fragmented range",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Aquatic insects",
+      "Small invertebrates"
+    ],
+    "habitats": [
+      "Seasonal dune lagoons",
+      "Coastal freshwater ponds",
+      "Damp sand (dry season)"
+    ],
+    "threats": [
+      "Coastal development",
+      "Tourism",
+      "Harvest for food",
+      "Pet capture",
+      "Changing rainfall"
+    ]
+  },
+  "trachemys-callirostris": {
+    "appearance": "A colourful slider with a carapace up to about 33 cm, olive-green to brown with striking dark-centred ocelli, each ringed with yellow or orange, on the costal scutes. A bright orange or red stripe runs back from each eye, and the head and neck are boldly striped with yellow. The plastron is yellow with a dark central pattern that fades with age. Males are smaller than females and older males often darken.",
+    "behavior": "The Colombian slider, known locally as hicotea, lives in swamps, floodplain lakes (ciénagas), slow rivers and marshes of the Magdalena, Cauca, San Jorge, Sinú and Maracaibo lowlands. It basks in groups on floating vegetation and logs and forages on aquatic plants, fruit, insects, snails and small fish. During the dry season it concentrates in remaining water bodies. It is common in many places and tolerates moderately disturbed wetlands.",
+    "reproduction": "Females nest in the dry season, roughly December to April, on sandy banks and beaches, laying clutches of roughly 10–30 eggs, and may lay more than once a season. Hatchlings emerge with the start of the rains. Sex is temperature-dependent.",
+    "conservation": "Not yet assessed by the IUCN, the Colombian slider is heavily harvested for its meat and eggs, especially around Holy Week, when turtle meat is traditionally eaten in the Caribbean region of Colombia, and many nesting females and eggs are taken. Hatchlings are also illegally traded as pets. Wetland drainage for cattle ranching and agriculture further reduces its habitat. Colombian authorities and conservation groups run campaigns against Holy Week turtle consumption and seize illegally traded turtles.",
+    "weight": "Large females roughly 1.5–2.5 kg",
+    "population": "Unknown; common but heavily harvested",
+    "clutch": "Roughly 10–30 eggs, 1–2 clutches per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Snails",
+      "Small fish"
+    ],
+    "habitats": [
+      "Ciénagas",
+      "Swamps",
+      "Slow rivers",
+      "Marshes",
+      "Sandy nesting banks"
+    ],
+    "threats": [
+      "Harvest for meat and eggs",
+      "Illegal pet trade",
+      "Wetland drainage",
+      "Habitat loss"
+    ]
+  },
+  "trachemys-decorata": {
+    "appearance": "A medium-large slider with a carapace up to about 30 cm, olive to brown with intricate, swirling dark and light markings on the scutes. The head and neck are dark with pale yellowish stripes, and there is usually no bright red or orange patch behind the eye. The plastron is yellow with dark markings along the seams. Males are smaller than females, with longer, thicker tails, and old turtles tend to lose their pattern.",
+    "behavior": "The Hispaniolan slider lives in freshwater lagoons, lakes, marshes and slow rivers across lowland Hispaniola, including the Enriquillo basin of the Dominican Republic and wetlands around Haiti's Étang Saumâtre. It basks on logs, banks and floating vegetation and forages on aquatic plants, fruit, insects and small animals. When seasonal marshes dry out it retreats to permanent lagoons and lakes. It shares the island with the Central Antillean slider, and the two can occur in the same wetlands.",
+    "reproduction": "Very little has been published on how this island slider breeds. Females are believed to nest in sandy or loamy soil near lagoons during the drier months, as other West Indian sliders do, but clutch size and incubation time remain undocumented.",
+    "conservation": "The IUCN lists the Hispaniolan slider as Vulnerable. Hunting for food, capture for the local pet trade, wetland drainage, siltation from deforested hillsides and pollution have reduced its numbers in both Haiti and the Dominican Republic. Introduced red-eared sliders may compete or hybridize with it. Parts of its range lie within protected areas such as Lago Enriquillo National Park, but enforcement is limited.",
+    "weight": "Large females roughly 1.5–2.5 kg",
+    "population": "Unknown; declining",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Small animals"
+    ],
+    "habitats": [
+      "Freshwater lagoons",
+      "Lakes",
+      "Marshes",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Pet trade",
+      "Wetland drainage",
+      "Pollution",
+      "Invasive sliders"
+    ]
+  },
+  "trachemys-decussata": {
+    "appearance": "A large, robust slider, the biggest Trachemys of the West Indies, with a carapace up to about 39 cm, broad and olive to brown with faint stripes and markings. The head and neck are dark with pale stripes, which fade with age. The plastron is yellow, often with dark markings along the seams. Males are smaller than females and have longer tails.",
+    "behavior": "The Cuban slider, known locally as jicotea, lives in all kinds of freshwater and slightly brackish habitats across Cuba and Isla de la Juventud, including rivers, reservoirs, swamps, rice fields and coastal lagoons. It basks on logs, banks and dykes and forages on aquatic plants, fruit, insects, crustaceans and fish. It readily uses flooded rice paddies and irrigation channels, turning farmland into turtle habitat. It has also been introduced to Grand Cayman and Cayman Brac, where it is known as the hickatee.",
+    "reproduction": "Its breeding biology has received little study. Females nest on land near the water, mostly in the drier months, laying clutches of perhaps 5–15 eggs, and may lay more than once a year. Sex is presumed to be temperature-dependent.",
+    "conservation": "Not yet assessed by the IUCN, the Cuban slider remains widespread in Cuba. It is traditionally eaten and has long coexisted with farming landscapes, but heavy local harvest, pesticide pollution in rice-growing areas and wetland drainage may deplete local populations. Little systematic monitoring has been done. In the Cayman Islands, where it was introduced, released red-eared sliders are a concern.",
+    "weight": "Large females roughly 2–3 kg",
+    "population": "Unknown; widespread in Cuba",
+    "clutch": "Perhaps 5–15 eggs (few data)",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Crustaceans",
+      "Fish"
+    ],
+    "habitats": [
+      "Rivers",
+      "Reservoirs",
+      "Swamps",
+      "Rice fields",
+      "Coastal lagoons"
+    ],
+    "threats": [
+      "Harvest for food",
+      "Pollution",
+      "Habitat loss"
+    ]
+  },
+  "trachemys-dorbigni": {
+    "appearance": "A medium-large slider with a carapace up to about 28 cm, olive-green to brown with dark-bordered markings, brightest in juveniles. Hatchlings have a vivid green shell swirled with orange, and the head and limbs are boldly striped with orange and yellow. Adults, especially males, often darken with age, sometimes becoming almost black. The plastron is yellow with dark markings that fade with age.",
+    "behavior": "D'Orbigny's slider, known in Brazil as tigre-d'água (water tiger), lives in lagoons, marshes, rivers and coastal wetlands of southern Brazil, Uruguay and northeastern Argentina. It copes with surprisingly cool winters, becoming inactive in cold weather. It basks on logs and banks and forages on aquatic plants, fruit, snails, insects and fish. It is common in many places.",
+    "reproduction": "Females nest from spring to early summer, roughly October to January, laying clutches of about 5–20 eggs, and may lay more than once a season. Eggs hatch after roughly 3 months. Sex is temperature-dependent.",
+    "conservation": "Not yet assessed by the IUCN, D'Orbigny's slider is common in much of its range. Hatchlings are collected illegally in large numbers for the pet trade, especially in Rio Grande do Sul, and adults are harvested for food. Wetland drainage for rice farming and pollution also affect it. Brazil and Uruguay prohibit collection from the wild.",
+    "weight": "Large females roughly 1.5–2.5 kg",
+    "population": "Unknown; common in much of range",
+    "clutch": "About 5–20 eggs, 1–2 clutches per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Snails",
+      "Insects",
+      "Fish"
+    ],
+    "habitats": [
+      "Lagoons",
+      "Marshes",
+      "Rivers",
+      "Coastal wetlands"
+    ],
+    "threats": [
+      "Illegal pet trade",
+      "Harvest for food",
+      "Wetland drainage",
+      "Pollution"
+    ]
+  },
+  "trachemys-gaigeae": {
+    "appearance": "A medium-sized slider with a carapace up to about 26 cm, pale olive to brown with intricate dark markings. Behind each eye there is a large orange, black-edged spot, often separated from the eye. The head and neck are dark with pale stripes. Males are smaller than females and older males often darken.",
+    "behavior": "The Big Bend slider lives in desert rivers, canyons, oxbows and stock tanks of the Rio Grande and its tributary the Rio Conchos. These rivers and pools can shrink drastically in drought, and the turtles retreat to the remaining water. It basks on logs, rocks and banks and forages on aquatic plants, algae, insects and carrion. It is wary and dives at the first disturbance.",
+    "reproduction": "Females nest in spring and summer on sandy banks near the water, laying clutches of roughly 6–12 eggs, and may lay more than once a season. Sex is temperature-dependent.",
+    "conservation": "The IUCN lists the Big Bend slider as Vulnerable. In parts of the Rio Grande it interbreeds with red-eared sliders, released from the pet trade or spread along the river, eroding its genetic distinctness. Water extraction for irrigation, drought and degradation of desert rivers also threaten it, and part of its US range lies within Big Bend National Park. Never releasing pet sliders is especially important within its range.",
+    "weight": "Large females roughly 1–2 kg",
+    "population": "Unknown; fragmented",
+    "clutch": "Roughly 6–12 eggs (few data)",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Insects",
+      "Carrion"
+    ],
+    "habitats": [
+      "Desert rivers",
+      "Canyons",
+      "Oxbows",
+      "Stock tanks"
+    ],
+    "threats": [
+      "Hybridization with red-eared sliders",
+      "Water extraction",
+      "Drought",
+      "Habitat loss"
+    ]
+  },
+  "trachemys-grayi": {
+    "appearance": "Among the largest of all sliders, with a broad, olive-green to brown carapace that can reach about 45 cm in big females. Juveniles have dark-centred, light-ringed ocelli on the scutes that fade with age, and the head and neck are striped with yellowish lines, often with a pale stripe or narrow bar behind the eye rather than a bright red patch. The plastron is yellow with a dark central figure in young turtles. Males are much smaller than females, with longer, thicker tails, and older turtles often become darker and more uniform.",
+    "behavior": "The western Mesoamerican slider lives in the warm lowland rivers, lakes, lagoons and marshes of the Pacific slope from Chiapas to Costa Rica, including seasonally flooded wetlands such as those of Palo Verde. It basks on logs and banks and forages on aquatic plants, fruit, insects, crustaceans and fish. In the long dry season it may concentrate in permanent water or bury itself in mud until the rains return. Like other sliders it is quick to dive when disturbed.",
+    "reproduction": "Females nest in the dry season on sandy or soil banks near water and lay comparatively large clutches, often well over a dozen eggs, possibly several times a season, though detailed data are scarce. Sex is presumed to be temperature-dependent, as in other sliders.",
+    "conservation": "Not yet assessed separately by the IUCN, the western Mesoamerican slider has long been harvested for meat and eggs across its range, particularly around Holy Week, and large adults have become scarce in heavily hunted areas. Drainage of coastal wetlands for agriculture, pesticide pollution and capture of hatchlings for the pet trade add pressure. It was long treated as a subspecies of the Meso-American slider, and its taxonomy is still debated. Protected wetlands such as those on Costa Rica's Pacific slope remain important refuges.",
+    "weight": "Large females roughly 3–5 kg",
+    "population": "Unknown; large adults scarce where hunted",
+    "clutch": "Poorly documented; often more than a dozen eggs",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Crustaceans",
+      "Fish"
+    ],
+    "habitats": [
+      "Lowland rivers",
+      "Lakes",
+      "Coastal lagoons",
+      "Seasonal marshes"
+    ],
+    "threats": [
+      "Harvest for meat and eggs",
+      "Wetland drainage",
+      "Pesticide pollution",
+      "Pet trade"
+    ]
+  },
+  "trachemys-medemi": {
+    "appearance": "A medium-sized slider with a carapace up to about 30 cm, olive to brown with dark-centred ocelli on the scutes that are clearest in younger turtles. Its head and neck carry a pattern of yellow and orange stripes that differs from that of the neighbouring Colombian slider, including a distinctive marking behind the eye. The plastron is yellow with dark markings. Because so few specimens have been examined, details of sexual dimorphism and age-related colour change have not been described in depth.",
+    "behavior": "The Atrato slider lives in rainforest rivers, swamps and floodplain lakes of the Atrato basin in Colombia's Chocó, one of the rainiest regions on Earth. It is presumed to bask on logs and forage on plants, fruit and small animals like other sliders. Almost nothing has been published on its daily or seasonal activity.",
+    "reproduction": "Its breeding biology is unknown. Nesting has not been formally described in the wild.",
+    "conservation": "Described as a new species in 2017 by Vargas-Ramírez and colleagues on genetic and morphological evidence, the Atrato slider has not yet been assessed by the IUCN. It is named after Federico Medem, a pioneering researcher of Colombia's turtles and crocodilians. The Chocó is under pressure from illegal gold mining, which releases mercury and silt into rivers, as well as logging and subsistence hunting, all of which could affect it. Basic surveys of its distribution and numbers are the first conservation need.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Small animals"
+    ],
+    "habitats": [
+      "Rainforest rivers",
+      "Swamps",
+      "Floodplain lakes"
+    ],
+    "threats": [
+      "Gold mining pollution",
+      "Logging",
+      "Subsistence hunting"
+    ]
+  },
+  "trachemys-nebulosa": {
+    "appearance": "A large slider with a carapace up to about 37 cm, olive to brown with dark-centred ocelli on the scutes, clearest in juveniles. The plastron has a dark, cloudy or smudged pattern, from which both its common name and nebulosa (cloudy) derive. The head has a pale or orange-tinged spot behind the eye and narrow pale stripes. Males are smaller than females and older turtles often darken.",
+    "behavior": "On the Baja California peninsula this slider survives in scattered desert oases, permanent pools and arroyos surrounded by arid scrub, while the mainland form lives in rivers and reservoirs of Sonora and Sinaloa. It basks on rocks, logs and palm roots and forages on aquatic plants, algae, insects and small animals. Isolated oasis populations can be very small and depend on a single spring. It is one of very few freshwater turtles native to the peninsula.",
+    "reproduction": "Nesting has rarely been observed. In Baja California females presumably nest in sandy soil close to oasis pools in spring and summer, and they may lay more than one clutch a season, but clutch size and incubation have not been documented.",
+    "conservation": "Not yet assessed by the IUCN, the black-bellied slider is threatened in Baja California by groundwater extraction that dries oases, introduced fish and bullfrogs, and capture for food and pets. Many oasis populations are tiny and isolated. Released red-eared sliders could hybridize with it. Protecting the few permanent waters of the Baja peninsula is the key to its survival.",
+    "weight": "Large females roughly 2–3 kg",
+    "population": "Unknown; scattered, small oasis populations",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Insects",
+      "Small animals"
+    ],
+    "habitats": [
+      "Desert oases",
+      "Permanent pools",
+      "Arroyos",
+      "Rivers and reservoirs"
+    ],
+    "threats": [
+      "Groundwater extraction",
+      "Introduced predators",
+      "Harvest",
+      "Pet trade",
+      "Hybridization risk"
+    ]
+  },
+  "trachemys-ornata": {
+    "appearance": "A large, showy slider with a carapace up to about 35 cm, olive-green to brown with bold eye-like rings (ocelli) on each scute, especially vivid in young turtles. The head and neck are striped with yellow, with an orange or yellow stripe behind the eye. The plastron is yellow with a dark central pattern in juveniles. Males are smaller than females and older turtles often darken.",
+    "behavior": "The ornate slider lives in warm coastal rivers, lagoons, marshes and reservoirs of Mexico's Pacific slope from Sinaloa to Guerrero. It basks on logs and banks and forages on aquatic plants, fruit, insects and small animals, with juveniles more carnivorous than adults. In the long dry season it concentrates in permanent water bodies. Its precise range limits and relationships with neighbouring sliders are still debated.",
+    "reproduction": "Few nests have been studied in the wild. Females nest on land near the water, mainly in the dry season, and probably lay more than one clutch a year. Sex is presumed to be temperature-dependent, as in other sliders.",
+    "conservation": "The IUCN lists the ornate slider as Vulnerable. Coastal development, conversion of wetlands to agriculture and shrimp farms, pollution and harvest for meat, eggs and the pet trade have reduced its numbers. Little monitoring has been done, so population trends are poorly known. Protecting coastal wetlands on Mexico's Pacific slope and curbing illegal trade are the main needs.",
+    "weight": "Large females roughly 2–3 kg",
+    "population": "Unknown; declining",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Small animals"
+    ],
+    "habitats": [
+      "Coastal rivers",
+      "Lagoons",
+      "Marshes",
+      "Reservoirs"
+    ],
+    "threats": [
+      "Coastal development",
+      "Wetland drainage",
+      "Pollution",
+      "Harvest",
+      "Pet trade"
+    ]
+  },
+  "trachemys-scripta": {
+    "appearance": "A medium-sized turtle with an oval, olive to brown carapace of 12–28 cm marked with yellow lines and bars. The three subspecies differ mainly in head markings: the red-eared slider has a broad red stripe behind each eye, the yellow-bellied slider a large yellow blotch, and the Cumberland slider a narrow yellow stripe. The plastron is yellow, often with dark smudges or eyespots. Males are smaller than females and have very long foreclaws, and old males often become almost entirely dark (melanistic).",
+    "behavior": "Pond sliders live in almost any still or slow-moving fresh water with soft bottoms, abundant vegetation and basking sites, including city parks and canals. They bask for hours on logs, often stacked on top of one another, and slide into the water at any disturbance. Young sliders are mostly carnivorous, while adults eat more plants. In the north they hibernate on the bottom of ponds, and they readily move overland between wetlands.",
+    "reproduction": "Males court females by swimming backwards in front of them and fluttering their long foreclaws against the female's face. Females nest from April to July, laying 2–30 eggs, usually 6–11, in up to 5 clutches a season. Eggs hatch after about 60–80 days, and sex is temperature-dependent, with a pivotal temperature near 29 °C. Males mature at 2–5 years and females at 5–8 years.",
+    "conservation": "The IUCN lists the pond slider as Least Concern in its native range, but it is also one of the IUCN's 100 worst invasive species. Millions of hatchlings were exported as pets, and released animals now thrive on every continent except Antarctica, competing with native turtles for food and basking sites. In 1975 the United States banned the sale of turtles under 10 cm because of salmonella, and the European Union banned imports of red-eared sliders in 1997 and listed the species as invasive in 2016. Never releasing a pet slider into the wild is the single most important thing people can do.",
+    "weight": "Typically 0.5–1.5 kg; large females to ~2.5 kg",
+    "population": "Abundant; millions in native and introduced ranges",
+    "clutch": "2–30 eggs (usually 6–11), up to 5 clutches per year",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Insects",
+      "Snails",
+      "Fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Ponds",
+      "Lakes",
+      "Rivers",
+      "Canals",
+      "City parks"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Road mortality",
+      "Harvest",
+      "Pollution"
+    ]
+  },
+  "trachemys-stejnegeri": {
+    "appearance": "A medium-sized island slider with a carapace up to about 27 cm, fairly plain olive to brown with faint markings. A reddish or orange patch sits behind each eye, and the head and neck are striped with pale yellow. The plastron is yellow, sometimes with dark smudges. Males are smaller than females and have longer tails.",
+    "behavior": "The Central Antillean slider, known in Puerto Rico as jicotea, lives in freshwater ponds, lagoons, marshes, mangrove edges and reservoirs, sometimes in slightly brackish water. It basks on mangrove roots, logs and floating vegetation and feeds on water plants, fallen fruit, insects and small animals. Three subspecies are recognized: one on Puerto Rico, one on Hispaniola and one on Great Inagua in the Bahamas. It is the only native freshwater turtle of Puerto Rico.",
+    "reproduction": "Nesting has been studied only a little in Puerto Rico. Females nest on land near the water, laying clutches of roughly 5–15 eggs, and may lay more than once a year.",
+    "conservation": "The IUCN lists the Central Antillean slider as Near Threatened. Wetland drainage, pollution and local harvest have reduced its numbers, and released red-eared sliders now compete and may hybridize with it in Puerto Rico. The small Great Inagua population is especially vulnerable. Never releasing pet sliders on Caribbean islands is one of the simplest ways to help.",
+    "weight": "Large females roughly 1–2 kg",
+    "population": "Unknown",
+    "clutch": "Roughly 5–15 eggs (few data)",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Small animals"
+    ],
+    "habitats": [
+      "Freshwater ponds",
+      "Lagoons",
+      "Marshes",
+      "Mangrove edges",
+      "Reservoirs"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Pollution",
+      "Harvest",
+      "Invasive red-eared sliders"
+    ]
+  },
+  "trachemys-taylori": {
+    "appearance": "A medium-sized desert slider with a carapace up to about 23 cm, greenish to olive with dark-centred markings on the scutes. The head and neck have bold stripes, including a distinctive orange stripe behind each eye edged with black. The plastron is yellow with dark markings along the seams. Males are smaller than females, with longer tails, and older turtles often darken.",
+    "behavior": "The Cuatro Ciénegas slider lives only in the clear desert springs, spring-fed pools (pozas) and their outflow channels of the Cuatro Ciénegas valley in Coahuila. It forages on the bottom for aquatic plants, algae, insects and snails, in water so clear it can be watched from the bank. Thanks to the warm, stable spring water it is active for much of the year. It shares its oasis with the Coahuilan box turtle.",
+    "reproduction": "Nests are dug on land close to the springs, but almost nothing has been published on clutch size, nesting season or incubation for this species. The warm, stable spring water may allow a long breeding season.",
+    "conservation": "The IUCN lists the Cuatro Ciénegas slider as Endangered. Its entire world is a single desert valley, where canals dug to carry spring water to farms and heavy groundwater pumping for alfalfa have already dried some pozas and shrunk others. The basin has been a federal protected area since 1994, but water extraction continues. Securing the springs' water supply is the only way to save it.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown; confined to one valley",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Insects",
+      "Snails"
+    ],
+    "habitats": [
+      "Desert springs",
+      "Spring-fed pools",
+      "Outflow channels"
+    ],
+    "threats": [
+      "Groundwater extraction",
+      "Spring drying",
+      "Habitat loss"
+    ]
+  },
+  "trachemys-terrapen": {
+    "appearance": "A dark, relatively plain slider with a carapace up to about 27 cm, olive-brown to black, slightly keeled and with faint markings. The head has faint pale stripes and no bright patch behind the eye, so it looks quite different from the colourful mainland sliders. The plastron is yellow, sometimes with dark smudges along the seams. Males are noticeably smaller than females, with longer tails and a flatter shell.",
+    "behavior": "The Jamaican slider uses a wide range of fresh and brackish wetlands, from inland ponds and rivers to coastal mangrove lagoons and large morasses such as the Black River. It basks on logs, roots and banks and forages on aquatic plants, fruit, insects and small animals. Populations also occur on Cat Island and Eleuthera in the Bahamas. In dry periods it concentrates in permanent water.",
+    "reproduction": "Breeding in Jamaica and the Bahamas can run from about February to September. Females lay clutches of roughly 3–8 eggs and may produce three or four clutches a year, the last usually smaller than the first. Females are thought to dig their nests in sandy ground near ponds and morass edges.",
+    "conservation": "The IUCN lists the Jamaican slider as Vulnerable. Wetland drainage for agriculture and development, pollution, local harvest and egg predation by introduced mammals such as the small Indian mongoose are likely threats. The Bahamian populations are thought to have been carried there by people long ago, perhaps by Indigenous Lucayans or later settlers. Protecting Jamaica's remaining morasses and mangroves is the key need.",
+    "weight": "Large females roughly 1–2 kg",
+    "population": "Unknown",
+    "clutch": "3–8 eggs, 3–4 clutches per year",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Small animals"
+    ],
+    "habitats": [
+      "Freshwater ponds",
+      "Brackish swamps",
+      "Mangrove lagoons",
+      "Rivers"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Pollution",
+      "Harvest"
+    ]
+  },
+  "trachemys-venusta": {
+    "appearance": "A large, handsome slider with a carapace up to about 40 cm, olive-green to brown with large, dark-centred ocelli on the costal scutes, each ringed with yellow or orange. The head and neck are striped with yellow, and a broad yellow or orange stripe runs back from each eye. The plastron is yellow with a dark central pattern that fades with age. Males are smaller than females, and older turtles often become darker.",
+    "behavior": "The Meso-American slider lives in rivers, lakes, lagoons, swamps and mangrove-fringed estuaries of the Atlantic slope from Veracruz to Panama, including the Yucatán Peninsula and the Usumacinta basin. It basks on logs and banks and forages on aquatic plants, fruit, insects, snails and fish. In the dry season it concentrates in permanent water. It is common in many lowland wetlands.",
+    "reproduction": "Females nest mainly in the dry season on sandy or soil banks near water. In the tropics large females can lay several clutches a year, each with up to about two dozen eggs. Sex is temperature-dependent.",
+    "conservation": "Not yet assessed by the IUCN, the Meso-American slider is heavily harvested for meat and eggs in some regions, particularly around Holy Week in south-eastern Mexico, and hatchlings are traded as pets. Wetland drainage for agriculture and cattle ranching, and pollution from oil extraction and pesticides in places like Tabasco, also affect it. Its taxonomy has been revised repeatedly, with several former subspecies now treated as separate species. Reducing harvest of breeding females is the main conservation need.",
+    "weight": "Large females roughly 3–4 kg",
+    "population": "Unknown; widespread",
+    "clutch": "Up to ~24 eggs, several clutches per year",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Snails",
+      "Fish"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Lagoons",
+      "Swamps",
+      "Mangrove estuaries"
+    ],
+    "threats": [
+      "Harvest for meat and eggs",
+      "Wetland loss",
+      "Pollution"
+    ]
+  },
+  "trachemys-yaquia": {
+    "appearance": "A sizeable slider with a carapace up to about 35 cm, olive with pale-ringed, dark-centred markings on the scutes. The head and neck have yellow and orange striping, with an orange-yellow stripe behind each eye. The plastron is yellow with dark markings that fade with age. Males are smaller than females, and older turtles often darken.",
+    "behavior": "The Yaqui slider lives in rivers, creeks, reservoirs and permanent pools in the Sonoran Desert and thornscrub of Sonora and Chihuahua. In the dry season its rivers can shrink to isolated pools, where it concentrates until summer monsoon rains restore flow. It basks on rocks and logs and forages on aquatic plants, algae, insects and small animals. It is wary and dives quickly when disturbed.",
+    "reproduction": "Its breeding season is thought to be timed around the spring dry season and early summer rains, with females nesting in sandy or gravelly banks near permanent pools. Clutch size and incubation time have not been well documented in the wild.",
+    "conservation": "The IUCN lists the Yaqui slider as Vulnerable. Dams on the Yaqui and Mayo rivers, water extraction for irrigated agriculture, mining pollution and harvest for food threaten many populations. Drought and climate change are likely to increase pressure on its desert rivers. It is named after the Yaqui River and the Indigenous Yaqui people of Sonora.",
+    "weight": "Large females roughly 2–3 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Algae",
+      "Insects",
+      "Small animals"
+    ],
+    "habitats": [
+      "Rivers",
+      "Creeks",
+      "Reservoirs",
+      "Permanent pools"
+    ],
+    "threats": [
+      "Dams",
+      "Water extraction",
+      "Harvest"
+    ]
+  }
+}

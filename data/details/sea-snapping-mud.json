@@ -1,0 +1,1224 @@
+{
+  "caretta-caretta": {
+    "appearance": "A large, heavy-bodied sea turtle with a long, heart-shaped carapace of reddish-brown scutes and a pale yellow plastron. Its most striking feature is the oversized, broad head, which houses the jaw muscles needed to crush shellfish. Five pairs of costal scutes, the first touching the nuchal scute, and two pairs of prefrontal scales between the eyes separate it from the green and hawksbill turtles. Adult males have longer, thicker tails and curved foreflipper claws, while hatchlings are dark brown all over.",
+    "behavior": "After leaving the nesting beach, hatchlings drift for 7–15 years in oceanic gyres, often sheltering in floating Sargassum, before settling into coastal feeding grounds. Adults forage on the seabed of continental shelves and bays, prising open conchs, whelks and horseshoe crabs. Some of the longest migrations of any turtle are made by loggerheads, including Japanese-born juveniles crossing the Pacific to Baja California. In cooler waters they may become sluggish and rest on the bottom for hours at a time.",
+    "reproduction": "Females nest every 2–3 years, coming ashore at night to lay about 3–5 clutches of roughly 100–125 ping-pong-ball eggs per season. The eggs incubate for about 55–65 days, and warmer sand produces more female hatchlings. Females reach maturity late, generally at around 25–35 years old.",
+    "conservation": "The IUCN lists the loggerhead as Vulnerable globally, though some of its regional subpopulations, such as the North Pacific and Northeast Indian Ocean stocks, are far more threatened. It is on CITES Appendix I, and in the USA its nine distinct population segments are protected under the Endangered Species Act. Turtle excluder devices in shrimp trawls, circle hooks in longline fisheries and nest protection in Florida, Greece, Cape Verde and Oman have helped many rookeries stabilise. Keeping beaches dark during nesting season and filling in holes left in the sand gives nesting females and hatchlings a better chance.",
+    "weight": "80–200 kg",
+    "population": "Roughly 40,000–60,000 nesting females (est.)",
+    "clutch": "100–125 eggs, 3–5 clutches per season",
+    "dietItems": [
+      "Crabs",
+      "Conchs and whelks",
+      "Horseshoe crabs",
+      "Clams",
+      "Jellyfish",
+      "Sea pens"
+    ],
+    "habitats": [
+      "Open ocean (juveniles)",
+      "Continental shelves",
+      "Bays and estuaries",
+      "Reefs",
+      "Sandy nesting beaches"
+    ],
+    "threats": [
+      "Longline and trawl bycatch",
+      "Coastal development",
+      "Artificial beach lighting",
+      "Plastic ingestion",
+      "Egg predation",
+      "Climate change"
+    ]
+  },
+  "chelonia-mydas": {
+    "appearance": "The largest hard-shelled sea turtle, with a smooth, oval carapace that ranges from olive to brown or nearly black, often marked with radiating streaks. Its name comes from the greenish colour of its body fat, not its shell. A blunt, rounded head bears a single pair of prefrontal scales, and the lower jaw is finely serrated for cropping seagrass. Mature males have long, thick tails; hatchlings are dark above and white below, with white-edged flippers.",
+    "behavior": "Adults are among the few herbivorous sea turtles, grazing seagrass and algae in shallow coastal waters by day and sleeping wedged under ledges at night. Grazing keeps seagrass meadows short and productive, much like mowing a lawn. Resting individuals can stay submerged for several hours, and in Hawaii and the Galápagos some green turtles haul out on beaches to bask. Adults migrate hundreds to thousands of kilometres between feeding areas and the beaches where they hatched, such as the journey from Brazil to Ascension Island.",
+    "reproduction": "Females return to nest every 2–4 years, laying about 3–5 clutches of around 100–120 eggs at roughly two-week intervals. Incubation lasts about 50–70 days, and warmer sand produces more females, which is a growing concern at very hot rookeries such as Raine Island. Green turtles grow slowly and usually reach maturity between 25 and 40 years of age.",
+    "conservation": "Listed as Endangered for over four decades, the green turtle was reclassified by the IUCN as Least Concern in October 2025 after global numbers rose by roughly 28% since the 1970s, a success credited to decades of nest protection and harvest controls at sites such as Tortuguero, Florida and Hawaii. That recovery is not universal: the 2025 assessment still lists some regional subpopulations, such as the Central South Pacific, as Endangered. The species remains on CITES Appendix I, and bycatch, illegal meat and egg take, coastal development, fibropapillomatosis disease and heat-skewed sex ratios still threaten it. Supporting nesting-beach patrols and avoiding single-use plastics help keep the recovery on track.",
+    "weight": "70–190 kg",
+    "population": "~85,000+ nesting females (est.); increasing",
+    "clutch": "100–120 eggs, 3–5 clutches per season",
+    "dietItems": [
+      "Seagrass",
+      "Algae",
+      "Jellyfish (juveniles)",
+      "Sponges (juveniles)"
+    ],
+    "habitats": [
+      "Seagrass meadows",
+      "Coral reefs",
+      "Rocky coasts",
+      "Open ocean (juveniles)",
+      "Tropical nesting beaches"
+    ],
+    "threats": [
+      "Fisheries bycatch",
+      "Illegal meat and egg harvest",
+      "Coastal development",
+      "Fibropapillomatosis",
+      "Plastic pollution",
+      "Rising sand temperatures"
+    ]
+  },
+  "eretmochelys-imbricata": {
+    "appearance": "A medium-sized sea turtle with a narrow head and a sharp, hooked beak that gives it its hawk-like name. Its thick carapace scutes overlap like roof tiles and are richly patterned in amber, brown and black, and the rear edge of the shell is distinctly serrated. Like the loggerhead it has two pairs of prefrontal scales, but the overlapping scutes, pointed beak and two claws on each flipper set it apart. Hatchlings are uniformly dark brown, and males develop longer tails than females.",
+    "behavior": "Adults are closely tied to coral reefs, where they use the narrow beak to reach sponges hidden in crevices, a diet very few other animals can tolerate. By eating fast-growing sponges, hawksbills free up space for reef-building corals. They rest under ledges at night and tend to stay within a small home range for years, though adults may migrate hundreds to over a thousand kilometres to breed. Young hawksbills spend their first years drifting in the open ocean before recruiting to reefs.",
+    "reproduction": "Females nest every 2–3 years, laying about 3–5 clutches of roughly 130–160 eggs, often hidden among beach vegetation rather than in open sand. Nesting is usually solitary and widely scattered across many small beaches. Incubation lasts about 60 days, and maturity is reached at roughly 20–40 years.",
+    "conservation": "The hawksbill has been Critically Endangered on the IUCN Red List since 1996 after a decline of more than 80% over three generations, driven largely by the centuries-old trade in 'tortoiseshell' or bekko. It is on CITES Appendix I, and Japan's halt to tortoiseshell imports in 1993 removed the largest legal market, though illegal trade continues. Protected rookeries in places such as Barbados, Seychelles and the Arnavon Islands of the Solomons are showing local recoveries. Travellers can help by refusing to buy any tortoiseshell jewellery or souvenirs and by supporting healthy reefs.",
+    "weight": "45–70 kg",
+    "population": "~20,000–23,000 nesting females (est.)",
+    "clutch": "130–160 eggs, 3–5 clutches per season",
+    "dietItems": [
+      "Sponges",
+      "Soft corals",
+      "Zoanthids",
+      "Sea anemones",
+      "Jellyfish",
+      "Algae"
+    ],
+    "habitats": [
+      "Coral reefs",
+      "Rocky outcrops",
+      "Mangrove lagoons",
+      "Open ocean (juveniles)",
+      "Vegetated nesting beaches"
+    ],
+    "threats": [
+      "Tortoiseshell trade",
+      "Egg and meat harvest",
+      "Coral reef loss",
+      "Fisheries bycatch",
+      "Coastal development",
+      "Climate change"
+    ]
+  },
+  "lepidochelys-kempii": {
+    "appearance": "The smallest sea turtle, with an almost circular carapace that is as wide as it is long and greyish-olive in adults. The head is broad and somewhat triangular with powerful jaws, and the plastron is creamy white to pale yellow. Like the olive ridley it has pores along the bridge between carapace and plastron, but it usually has exactly five pairs of costal scutes and a rounder, greyer shell. Hatchlings are almost entirely dark grey-black, and adult males have long tails and curved foreflipper claws.",
+    "behavior": "Kemp's ridleys feed in shallow coastal waters of the Gulf of Mexico, where crabs form most of their diet, and juveniles range up the US Atlantic coast as far as New England in summer. Young turtles that linger too long in northern waters can become cold-stunned when temperatures drop suddenly, and hundreds are rescued from Cape Cod beaches in some autumns. Adults make seasonal migrations along the Gulf coast between feeding grounds and the nesting beach. They are fast, agile swimmers that spend much of their time foraging on soft bottoms.",
+    "reproduction": "Females nest in synchronised daytime arribadas from April to July, mainly near Rancho Nuevo in Tamaulipas, Mexico, with a smaller colony at Padre Island in Texas. Each female lays about 1–3 clutches of roughly 100 eggs per season, often nesting every year or two. Eggs incubate for about 45–55 days, and maturity comes early for a sea turtle, at around 10–15 years.",
+    "conservation": "Critically Endangered on the IUCN Red List and on CITES Appendix I, the Kemp's ridley fell from an estimated 40,000 females nesting in a single day in 1947 to just 702 nests in 1985. A joint Mexico-USA programme protecting nests at Rancho Nuevo since 1978, combined with mandatory turtle excluder devices in US shrimp trawls, drove a strong recovery to more than 20,000 nests in peak years. Nesting has fluctuated since 2010, a drop linked partly to the Deepwater Horizon oil spill and fishing mortality, so the species is not yet secure. Reporting stranded or cold-stunned turtles to local rescue networks saves many juveniles every year.",
+    "weight": "35–45 kg",
+    "population": "Roughly 5,000–9,000 nesting females (est.)",
+    "clutch": "~100 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Blue crabs",
+      "Other crabs",
+      "Clams",
+      "Shrimp",
+      "Fish"
+    ],
+    "habitats": [
+      "Shallow coastal waters",
+      "Bays and estuaries",
+      "Muddy and sandy bottoms",
+      "Gulf nesting beaches"
+    ],
+    "threats": [
+      "Shrimp trawl bycatch",
+      "Oil spills",
+      "Cold-stunning",
+      "Historic egg harvest",
+      "Coastal development",
+      "Marine debris"
+    ]
+  },
+  "lepidochelys-olivacea": {
+    "appearance": "A small sea turtle with a broad, heart-shaped to almost round carapace that is olive-green to greyish above. It usually has six to nine pairs of costal scutes, often uneven between left and right, which separates it from the Kemp's ridley with its five pairs. The head is medium-sized and somewhat triangular, and the plastron is greenish-white. Hatchlings are dark grey, and adult males have longer tails and a slightly concave plastron.",
+    "behavior": "Outside the breeding season olive ridleys are largely oceanic, roaming the tropical open sea and often basking at the surface or resting beneath floating debris. They can dive to around 150 m to feed on bottom-dwelling crabs and shrimp. Most remarkable are the arribadas, when tens or hundreds of thousands of females gather offshore and then nest together over a few nights. Some females nest alone instead, giving the species a flexible, mixed strategy.",
+    "reproduction": "Females usually nest every year, laying 1–3 clutches of about 100–110 eggs, either solitarily or in mass arribadas at beaches such as Ostional and Nancite in Costa Rica, La Escobilla in Mexico and Gahirmatha and Rushikulya in Odisha, India. Eggs incubate for about 45–60 days, and nest temperature determines hatchling sex. Maturity is reached at roughly 10–18 years, earlier than most sea turtles.",
+    "conservation": "The olive ridley is listed as Vulnerable by the IUCN and on CITES Appendix I; although it is the most numerous sea turtle, many populations have fallen sharply from past mass slaughter for leather and meat, especially in Mexico before its 1990 ban. Ostional in Costa Rica runs a regulated community egg harvest during the first days of each arribada, an unusual experiment in sustainable use. Bycatch in trawl and gillnet fisheries remains the biggest threat, with thousands of dead turtles washing ashore in Odisha in some years. Fishing-gear rules such as turtle excluder devices and protected nearshore zones during arribadas are key protections.",
+    "weight": "35–50 kg",
+    "population": "~850,000 nesting females (est.)",
+    "clutch": "100–110 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Crabs",
+      "Shrimp",
+      "Jellyfish",
+      "Salps and tunicates",
+      "Fish",
+      "Algae"
+    ],
+    "habitats": [
+      "Open tropical ocean",
+      "Warm coastal waters",
+      "Continental shelves",
+      "Arribada nesting beaches"
+    ],
+    "threats": [
+      "Trawl and gillnet bycatch",
+      "Egg poaching",
+      "Ghost nets",
+      "Coastal development",
+      "Artificial lighting",
+      "Climate change"
+    ]
+  },
+  "natator-depressus": {
+    "appearance": "A medium-large sea turtle with a very flat, oval carapace whose edges turn upward, giving it a dish-like profile. The olive-grey shell is covered in thin, waxy scutes that are easily damaged and look almost like skin. It has four pairs of costal scutes and a single pair of prefrontal scales, and the head is relatively large. Hatchlings are notably big for a sea turtle and are pale olive with a grey net-like pattern.",
+    "behavior": "Flatbacks live their entire lives in shallow, often murky waters on the continental shelf of northern Australia and southern New Guinea. Even hatchlings skip the oceanic drifting stage that other sea turtles go through and grow up in coastal waters. Their larger hatchling size is thought to help them escape the many predators of these inshore waters. Adults forage over soft seabeds and migrate along the coast between feeding areas and nesting beaches, sometimes over 1,000 km.",
+    "reproduction": "Females nest only on Australian beaches, from Queensland's Mon Repos and Crab Island to the Northern Territory and Western Australia, typically every 2–3 years. They lay about 2–4 clutches of roughly 50 large eggs per season, fewer eggs than any other hard-shelled sea turtle but each much bigger. Eggs incubate for about 45–55 days, and nest temperature determines sex; age at maturity is not well known.",
+    "conservation": "The IUCN lists the flatback as Data Deficient because its last global assessment dates from 1996; Australia protects it as Vulnerable under the federal EPBC Act, and it is on CITES Appendix I. Because it never leaves the shelf, it largely escapes high-seas longlines, but historic prawn trawling killed many until turtle excluder devices became mandatory in northern Australian fisheries in the early 2000s. Today the main pressures are egg predation by feral pigs, dogs and goannas, ghost nets, and lighting and industry near nesting beaches in Western Australia. Indigenous ranger programmes monitor and protect many remote rookeries.",
+    "weight": "70–90 kg",
+    "population": "Unknown; probably tens of thousands of adults",
+    "clutch": "~50 large eggs, 2–4 clutches per season",
+    "dietItems": [
+      "Sea cucumbers",
+      "Soft corals",
+      "Jellyfish",
+      "Sea pens",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Shallow turbid coastal waters",
+      "Soft-bottomed bays",
+      "Continental shelf",
+      "Australian nesting beaches"
+    ],
+    "threats": [
+      "Feral pig and dog predation",
+      "Trawl bycatch",
+      "Ghost nets",
+      "Industrial development",
+      "Artificial lighting",
+      "Climate change"
+    ]
+  },
+  "dermochelys-coriacea": {
+    "appearance": "The largest living turtle, with a teardrop-shaped body that lacks a hard shell; instead a mosaic of tiny bones lies beneath thick, oily, leathery skin. Seven long ridges run down the back, and the skin is black or dark blue-grey with white spots, plus a pale pink spot on top of the head. The front flippers are enormous and clawless, spanning up to about 2.7 m in big adults. Hatchlings are covered in small bead-like scales and have white-edged flippers and ridges.",
+    "behavior": "Leatherbacks are the most wide-ranging reptile, travelling more than 10,000 km between tropical nesting beaches and cold, jellyfish-rich feeding grounds off places like Nova Scotia and California. A large body, insulating fat and counter-current heat exchange in the flippers let them keep their core warmer than the surrounding water. They are extraordinary divers, regularly going below 200 m and recorded at over 1,200 m. Backward-pointing spines lining the mouth and throat grip slippery jellyfish, and an adult may eat roughly three-quarters of its own body weight in them a day.",
+    "reproduction": "Females nest every 2–3 years, laying about 5–7 clutches (sometimes more) per season at intervals of roughly 9–10 days. Each clutch holds about 80 normal eggs plus a cap of smaller, yolkless eggs whose role is still debated. Eggs incubate for about 60–65 days, warm sand produces females, and maturity is estimated at roughly 15–30 years.",
+    "conservation": "Globally the leatherback is listed as Vulnerable, but the IUCN rates both the East Pacific and West Pacific subpopulations as Critically Endangered; the East Pacific population has collapsed by more than 90% since the 1980s. It is on CITES Appendix I and protected by national laws across its range. The main threats are drowning in longlines and gillnets, egg harvest, swallowing plastic bags that resemble jellyfish, and coastal development, while North Atlantic numbers, once a bright spot, have also declined. Nest protection in places such as French Guiana, Gabon and Indonesia's Bird's Head Peninsula is critical to its survival.",
+    "weight": "300–640 kg (record ~916 kg)",
+    "population": "~26,000–43,000 nesting females (est.)",
+    "clutch": "~80 eggs plus yolkless eggs, 5–7 clutches per season",
+    "dietItems": [
+      "Jellyfish",
+      "Salps",
+      "Siphonophores",
+      "Pyrosomes"
+    ],
+    "habitats": [
+      "Open ocean",
+      "Cold temperate feeding waters",
+      "Deep offshore waters",
+      "Tropical nesting beaches"
+    ],
+    "threats": [
+      "Longline and gillnet bycatch",
+      "Egg harvest",
+      "Plastic ingestion",
+      "Coastal development",
+      "Climate change"
+    ]
+  },
+  "chelydra-serpentina": {
+    "appearance": "A large freshwater turtle with a rough, dark brown to olive carapace that bears three low keels in young animals and often wears a coat of algae. The plastron is small and cross-shaped, leaving the legs and neck exposed, and the long tail carries a saw-toothed row of bony plates. The head is big with a hooked upper jaw, small eyes set near the top and a pair of small chin barbels. Males grow larger than females, and hatchlings are dark grey-brown with very rough shells.",
+    "behavior": "Snapping turtles are mostly bottom-dwellers that ambush or actively hunt prey in shallow, muddy water, often lying buried with only the eyes and nostrils showing. Because the shell cannot close, they defend themselves on land with a hissing, lightning-fast bite, but in water they usually flee from people. In the north they overwinter for up to six months under the ice in mud or muskrat burrows, sometimes moving about in midwinter. In early summer females travel overland, sometimes hundreds of metres, to find sunny nesting sites, which brings them onto roads.",
+    "reproduction": "Mating takes place from spring to autumn, and females can store sperm for several seasons. Each year in late spring or early summer a female digs a nest in sandy or loose soil and lays one clutch of usually 20–40 round eggs, occasionally more than 80. Incubation takes about 9–18 weeks, and sex is set by temperature, with females produced at both cool and very warm temperatures; maturity is reached at 8–20 years depending on climate.",
+    "conservation": "Listed as Least Concern, the common snapping turtle remains widespread and adaptable, thriving even in urban ponds. Yet its late maturity and low natural adult mortality make populations sensitive to the loss of breeding adults, and Canada lists it as a species of Special Concern for that reason. Commercial harvest for meat, much of it for export, has been restricted or banned in many US states, and its international trade is monitored under CITES. Drivers can help by safely moving nesting females across roads in the direction they are heading, holding them by the rear of the shell rather than the tail.",
+    "weight": "4.5–16 kg (rarely over 20 kg)",
+    "population": "Unknown; widespread and abundant",
+    "clutch": "20–40 eggs (up to 80+), 1 clutch per year",
+    "dietItems": [
+      "Fish",
+      "Frogs",
+      "Crayfish",
+      "Insects",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Ponds and lakes",
+      "Marshes",
+      "Slow rivers",
+      "Ditches and canals"
+    ],
+    "threats": [
+      "Road mortality",
+      "Commercial harvest",
+      "Nest predation",
+      "Wetland loss",
+      "Pollution"
+    ]
+  },
+  "chelydra-acutirostris": {
+    "appearance": "A typical snapping turtle in build, with a rough, keeled brown to black carapace, a small cross-shaped plastron and a long, saw-crested tail. It differs from its northern relatives in its narrower, more pointed snout and in having longer, paired chin barbels. The head is large with a hooked beak, and the skin is grey to dark brown. Differences between the sexes and the appearance of hatchlings are poorly documented but are thought to follow other snapping turtles.",
+    "behavior": "This is a secretive, mostly aquatic turtle of warm lowland waters that rarely basks out of the water. Like other snappers it spends much of its time on the bottom, ambushing prey or scavenging, and it bites readily when handled on land. Because it lives in the tropics it has no need to hibernate, though it may shelter in mud when water levels fall. Detailed field studies of its movements and daily habits are lacking.",
+    "reproduction": "Very little is published on its breeding biology. It is assumed to nest in soil near water and lay a single clutch of round, hard-shelled eggs, as other Chelydra do, but clutch size, incubation time and age at maturity have not been well documented in the wild.",
+    "conservation": "The South American snapping turtle is listed as Near Threatened by the IUCN in a recent assessment, though its population status is still poorly known. It was recognised as a full species in 1996, when genetic work separated it, together with the Central American snapping turtle, from the common snapping turtle. It is hunted for meat in parts of its range and is affected by deforestation and river pollution in the Chocó and Pacific lowlands of Colombia and Ecuador. Basic surveys are the first need for its conservation.",
+    "weight": "Unknown; large adults probably exceed 10 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Invertebrates",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Lowland rivers",
+      "Swamps",
+      "Forest streams"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Deforestation",
+      "River pollution"
+    ]
+  },
+  "chelydra-rossignonii": {
+    "appearance": "A medium-large snapping turtle with a rough, three-keeled brown carapace and a small, cross-shaped plastron that leaves much of the body exposed. Its head is large and broad with a hooked beak, and it carries four long chin barbels, more prominent than those of the common snapping turtle. The tail is long with a crest of bony tubercles. It can be told from the common snapping turtle mainly by range, its long barbels and details of the neck tubercles.",
+    "behavior": "It is a bottom-dwelling ambush hunter and scavenger in slow, warm waters, rarely seen basking. It is most active at night and spends the day buried in mud or under vegetation. When water levels drop in the dry season it may retreat into mud or deeper pools. Like other snappers it is defensive and bites hard when caught out of water.",
+    "reproduction": "Breeding data are scarce. Females are thought to nest in the drier months near water, laying a single clutch of round eggs as other Chelydra do, but clutch size, incubation length and age at maturity have not been well studied in the wild.",
+    "conservation": "The Central American snapping turtle is listed as Near Threatened by the IUCN in a recent reassessment, which replaced an older Vulnerable listing from 1996. It was split from the common snapping turtle in 1996 on genetic and anatomical evidence. Across southern Mexico, Belize, Guatemala and Honduras it is hunted for meat and taken in fishing nets, and its wetlands are being drained for agriculture and cattle. It receives some protection under Mexican wildlife law, but enforcement and population monitoring are limited.",
+    "weight": "Unknown; probably up to ~15 kg",
+    "population": "Unknown; declining from hunting",
+    "clutch": "Poorly known",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Snails",
+      "Aquatic plants",
+      "Carrion"
+    ],
+    "habitats": [
+      "Lowland rivers",
+      "Lagoons",
+      "Marshes",
+      "Swamps"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Fishing net bycatch",
+      "Wetland drainage",
+      "Agricultural expansion"
+    ]
+  },
+  "macrochelys-temminckii": {
+    "appearance": "North America's heaviest freshwater turtle, with a massive head, a sharply hooked beak and a thick, dark brown carapace bearing three rows of tall, pointed keels. A row of extra supramarginal scutes between the costal and marginal scutes separates it from the common snapping turtle, as do eyes on the side of the head ringed with fleshy, star-like projections. Inside the mouth a pink, worm-shaped appendage on the tongue serves as a fishing lure. Males grow far larger than females, which rarely exceed about 23 kg.",
+    "behavior": "It is a sit-and-wait predator that lies motionless on the river bottom with its camouflaged mouth agape, wiggling its tongue lure to attract fish, which are swallowed in one strike. At night it also forages actively for mussels, crayfish, carrion and fallen fruit, and it is an important seed disperser in floodplain forests. It rarely leaves the water except when females come ashore to nest, and can stay submerged for around 40–50 minutes. Adults are largely sedentary, often using the same deep holes and logjams for years.",
+    "reproduction": "Mating occurs in early spring, and in late spring females crawl up riverbanks to lay a single clutch of typically 10–50 eggs (about 25 on average), usually once a year or every other year. Eggs incubate for about 100–140 days, and nest temperature determines sex. Females reach maturity at around 11–21 years.",
+    "conservation": "The IUCN lists the alligator snapping turtle as Endangered after heavy commercial harvest for turtle soup in the 20th century wiped out many large adults. Most range states now ban commercial and often recreational take, and in 2021 the US Fish and Wildlife Service proposed listing it as Threatened under the Endangered Species Act. In 2022 CITES moved it from Appendix III to Appendix II to control international trade. Remaining threats include hooking on trotlines and fishing lines, illegal collection, dams and river channelisation, and nest predation; head-starting and reintroductions are under way in states such as Oklahoma and Illinois.",
+    "weight": "Males up to ~80 kg; females usually under 25 kg",
+    "population": "Unknown; much reduced from historic levels",
+    "clutch": "10–50 eggs (avg ~25), 1 clutch per year or less",
+    "dietItems": [
+      "Fish",
+      "Mussels",
+      "Snails",
+      "Crayfish",
+      "Carrion",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Deep rivers",
+      "Oxbow lakes",
+      "Bayous",
+      "Swamps"
+    ],
+    "threats": [
+      "Historic commercial harvest",
+      "Fishing hook bycatch",
+      "Illegal pet trade",
+      "Dams and channelisation",
+      "Nest predation"
+    ]
+  },
+  "macrochelys-suwanniensis": {
+    "appearance": "A huge, dinosaur-like turtle very similar to the western alligator snapping turtle, with three rows of pointed keels on a dark carapace, extra supramarginal scutes and a massive hooked beak. It differs in subtle features of the skull, the carapace scutes and its shell proportions, and in being somewhat smaller on average. A pink, wormlike lure sits on the tongue. Males are much larger than females.",
+    "behavior": "It lives in the clear, spring-fed Suwannee River and its tributaries, such as the Santa Fe and Withlacoochee, where it rests in deep holes, undercut banks and submerged logjams. It feeds both by luring fish with its tongue appendage and by actively foraging at night for mussels, snails, crayfish, carrion and fallen fruit. Adults are largely sedentary and almost never leave the water except to nest. Radio-tracking shows they can live long lives within short stretches of river.",
+    "reproduction": "Breeding is thought to mirror its western relative: females nest on sandy riverbanks in spring, laying a single clutch of roughly 10–50 eggs, and sex is determined by nest temperature. Incubation takes around three to four months, and maturity probably takes more than a decade.",
+    "conservation": "Described as a separate species in 2014, the Suwannee alligator snapping turtle was assessed as Vulnerable by the IUCN in 2025, and in 2024 the US Fish and Wildlife Service listed it as Threatened under the Endangered Species Act, and Florida also protects it as state Threatened. Because its whole population lives in a single river system, pollution, groundwater withdrawal that reduces spring flow, and accidental hooking by anglers can affect the entire species. Illegal collection for the pet trade is another concern, and its international trade falls under the CITES Appendix II listing for alligator snappers. Anglers can help by using circle hooks, not leaving baited lines unattended and reporting sightings to the Florida Fish and Wildlife Conservation Commission.",
+    "weight": "Males up to ~50 kg; females much smaller",
+    "population": "Unknown; restricted to one river system",
+    "clutch": "Roughly 10–50 eggs, 1 clutch per year",
+    "dietItems": [
+      "Fish",
+      "Mussels",
+      "Snails",
+      "Crayfish",
+      "Carrion",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Spring-fed rivers",
+      "Deep river holes",
+      "Submerged logjams"
+    ],
+    "threats": [
+      "Fishing hook bycatch",
+      "Illegal collection",
+      "Reduced spring flow",
+      "Water pollution"
+    ]
+  },
+  "platysternon-megacephalum": {
+    "appearance": "A small, very flat turtle with an oval brown to olive carapace and a head so large, roughly half the width of the shell, that it cannot be withdrawn. The head is covered by a single solid horny shield and ends in a strongly hooked, parrot-like beak. Its tail is extraordinarily long, nearly as long as the shell, and covered in rectangular scales. Juveniles are often more colourful, with lighter patterning and in some populations orange or yellow spots.",
+    "behavior": "This turtle lives in cool, fast-flowing, rocky mountain streams and is mainly nocturnal, hiding under rocks by day. It is an agile climber, using sharp claws, its hooked beak and its long tail as a brace to clamber over boulders, waterfalls and even low branches. It is a poor swimmer and tends to walk along stream beds hunting crabs, snails and small fish. When threatened it bites fiercely and will defend itself vigorously.",
+    "reproduction": "Clutches are very small, typically 1–3 relatively large, elongated eggs, and females may produce more than one clutch a year. Incubation in captivity takes roughly 100 days. Age at maturity in the wild is poorly known.",
+    "conservation": "The big-headed turtle is Critically Endangered on the IUCN Red List after collection for food, traditional medicine and the pet trade emptied many streams across southern China and Southeast Asia. It was moved to CITES Appendix I in 2013, banning commercial international trade. Hong Kong's protected country parks hold some of the last healthy populations, but even there poaching remains a problem. Dams, deforestation and stream pollution add to the pressure, and zoos and organisations such as the Asian Turtle Program are working on surveys, enforcement and conservation breeding.",
+    "weight": "Up to ~0.5 kg (est.)",
+    "population": "Unknown; collapsed across most of its range",
+    "clutch": "1–3 eggs, possibly more than 1 clutch per year",
+    "dietItems": [
+      "Crabs",
+      "Snails",
+      "Insects",
+      "Worms",
+      "Small fish"
+    ],
+    "habitats": [
+      "Rocky mountain streams",
+      "Forested headwaters",
+      "Cool fast-flowing water"
+    ],
+    "threats": [
+      "Collection for food trade",
+      "Pet trade",
+      "Traditional medicine trade",
+      "Dams and deforestation",
+      "Stream pollution"
+    ]
+  },
+  "dermatemys-mawii": {
+    "appearance": "A large, streamlined river turtle with a smooth, flattened grey to olive carapace and a relatively small head with a slightly projecting, pig-like snout. The bony shell is covered by thin scutes whose seams are often hard to see in adults, and the feet are broadly webbed for swimming. Adult males have a golden-yellow patch on top of the head and longer tails, while females have grey heads. It is the only living member of the family Dermatemydidae.",
+    "behavior": "The hicatee is almost completely aquatic, rarely basking and floating just below the surface instead; on land it can barely lift its body off the ground. It can stay submerged for long periods, in part by absorbing oxygen through the lining of its mouth and throat. It is mainly nocturnal, feeding on aquatic plants, fallen leaves, flowers and fruits along riverbanks. It moves into flooded forests and lagoons during the rainy season.",
+    "reproduction": "Nesting takes place during the high-water season, roughly September to December, with females laying clutches of about 6–20 eggs in mud or sand at the water's edge, sometimes even in nests that later flood. Females may lay several clutches a season. Incubation is very long, often several months, with an embryonic pause, and sex is determined by nest temperature.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, the hicatee has been hunted out of much of its range for its meat, especially for traditional Easter feasts. Belize, its last stronghold, has protected it with closed seasons, size limits and a ban on export. The Turtle Survival Alliance runs the Hicatee Conservation and Research Center in southern Belize, which breeds turtles and studies the species, while Mexico has farms in Tabasco and Veracruz. Reducing demand for its meat and enforcing hunting rules are vital to its survival.",
+    "weight": "Up to ~22 kg",
+    "population": "Unknown; severely depleted, largest remnant in Belize",
+    "clutch": "6–20 eggs, possibly several clutches per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Fallen leaves",
+      "Flowers",
+      "Fruit"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Lagoons",
+      "Permanent lakes",
+      "Flooded forest"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Gillnet capture",
+      "Habitat loss",
+      "Water pollution"
+    ]
+  },
+  "claudius-angustatus": {
+    "appearance": "A small musk turtle with a disproportionately large head, a strongly hooked upper jaw bearing two tooth-like points, and a tan to brown carapace with three keels that are clearest in juveniles. Its tiny, cross-shaped plastron is joined to the carapace by a very narrow ligament bridge, leaving much of the underside exposed. The skin is greyish with darker mottling. Males are recognised by their longer, heavier tails.",
+    "behavior": "It inhabits shallow seasonal wetlands, where it lies in ambush among vegetation or in the mud. When the marshes dry out it buries itself and aestivates for several months until the rains return. With so little shell protection it relies on a fast, aggressive bite. It is mostly active at dusk and at night.",
+    "reproduction": "Females lay small clutches, typically 1–6 eggs, during the wet season. The eggs undergo a long developmental pause and may take many months to hatch, timed so hatchlings emerge when wetlands refill. Sex is determined by incubation temperature.",
+    "conservation": "The narrow-bridged musk turtle is listed as Endangered by the IUCN. Its seasonal marshes in southern Mexico, Belize and Guatemala are being drained or converted for cattle pasture and crops, and it is collected for the pet trade. In 2022 it was added to CITES Appendix II to regulate international trade. Protecting seasonal wetlands is key to its future.",
+    "weight": "Up to ~0.4 kg",
+    "population": "Unknown; locally common",
+    "clutch": "1–6 eggs",
+    "dietItems": [
+      "Snails",
+      "Insects",
+      "Worms",
+      "Small fish",
+      "Frogs"
+    ],
+    "habitats": [
+      "Seasonal marshes",
+      "Shallow ponds",
+      "Swamps"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Cattle and crop expansion",
+      "Pet trade collection"
+    ]
+  },
+  "staurotypus-triporcatus": {
+    "appearance": "The largest member of the mud and musk turtle family, with an elongated brown to olive carapace bearing three prominent keels along its length. The head is large with yellowish mottling and powerful jaws suited to crushing molluscs. Its plastron is reduced, cross-shaped and has a single weak hinge, offering limited protection. Males have longer, thicker tails and are generally larger than females.",
+    "behavior": "It is highly aquatic, living in slow rivers, lagoons and marshes, and is most active at dusk and at night. It forages on the bottom for snails, clams and crustaceans, using its strong jaws to crush shells. During the dry season it may bury itself in mud or retreat to permanent water. It is notoriously ill-tempered and bites readily when handled.",
+    "reproduction": "Females lay modest clutches, reported at about 5–20 eggs, mainly in the dry season. Unlike most turtles, sex is set by XY chromosomes rather than nest temperature, a system it shares with its close relative the Chiapas giant musk turtle. Incubation and maturity data from the wild are limited.",
+    "conservation": "Listed as Vulnerable by the IUCN, the Mexican giant musk turtle is hunted for meat and collected for the pet trade across its range from Veracruz to Honduras. Wetland drainage and river pollution are further pressures. In 2022 it was listed on CITES Appendix II, giving international trade its first controls. Population trends are not well monitored.",
+    "weight": "Up to ~10 kg (reported)",
+    "population": "Unknown; declining in hunted areas",
+    "clutch": "~5–20 eggs",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Crustaceans",
+      "Fish",
+      "Frogs"
+    ],
+    "habitats": [
+      "Slow rivers",
+      "Lagoons",
+      "Marshes",
+      "Lakes"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Pet trade collection",
+      "Wetland drainage",
+      "Water pollution"
+    ]
+  },
+  "staurotypus-salvinii": {
+    "appearance": "A medium-sized musk turtle with an elongated brown carapace marked by three distinct keels and a large head with powerful, shell-crushing jaws. The head and neck are often mottled with paler markings. Like its Atlantic-side relative it has a reduced, cross-shaped plastron. It is smaller than the Mexican giant musk turtle and is separated from it by range and details of the shell.",
+    "behavior": "It is highly aquatic, inhabiting rivers, marshes and seasonal lagoons in Pacific coastal lowlands. When lagoons shrink in the dry season it can bury itself in mud and wait for rain. It feeds on the bottom on snails, crustaceans, insects and small vertebrates. Like other giant musk turtles it is quick to bite when handled.",
+    "reproduction": "Its breeding biology in the wild is poorly known. Its sex is determined by XY chromosomes rather than incubation temperature, as in its close relative. Clutch size and incubation length have not been well documented.",
+    "conservation": "The Chiapas giant musk turtle is listed as Endangered by the IUCN. It is hunted for food locally, and coastal wetlands along the Pacific slope of southern Mexico, Guatemala and El Salvador are being drained and polluted. It was added to CITES Appendix II in 2022, partly because it resembles the Mexican giant musk turtle in trade. Field surveys are badly needed.",
+    "weight": "Unknown; probably a few kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Snails",
+      "Crustaceans",
+      "Insects",
+      "Small vertebrates"
+    ],
+    "habitats": [
+      "Lowland rivers",
+      "Coastal marshes",
+      "Seasonal lagoons"
+    ],
+    "threats": [
+      "Local hunting",
+      "Wetland drainage",
+      "Water pollution"
+    ]
+  },
+  "sternotherus-odoratus": {
+    "appearance": "A small turtle with a high-domed, smooth carapace that is dark olive to black and often coated in algae. Two bright yellow or white stripes run from the snout along each side of the head, and fleshy barbels sit on the chin and throat. The plastron is small with a single, barely movable hinge. Males have long tails ending in a horny tip and wide patches of skin between the plastron scutes, and hatchlings are black and only about 2 cm long.",
+    "behavior": "Rather than swimming much, it walks along the muddy bottom probing for food, mostly at dusk and at night. It basks mainly by floating at the surface but sometimes climbs onto leaning branches well above the water, dropping in when startled. When grabbed it releases a foul-smelling musk from glands under the shell edge and bites readily. In the north it hibernates underwater in mud or muskrat burrows.",
+    "reproduction": "Females lay 1–9 elliptical, hard-shelled eggs (usually 2–5) in shallow nests, rotting logs or under debris, sometimes sharing communal nest sites, and southern females may lay several clutches a year. Incubation takes about 60–85 days, and sex is set by nest temperature. Maturity is reached at around 3–11 years depending on latitude and sex.",
+    "conservation": "Listed as Least Concern by the IUCN, the eastern musk turtle remains common through most of the eastern USA. In Canada, where it is at the northern edge of its range, it is listed as Special Concern because of shoreline development, boat strikes and road mortality. All Sternotherus musk turtles were placed on CITES Appendix II in 2022 after large numbers were exported for the pet trade. Keeping natural shorelines and slowing boats in shallow bays help local populations.",
+    "weight": "Up to ~0.3 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "1–9 eggs (usually 2–5), 1–several clutches per year",
+    "dietItems": [
+      "Snails",
+      "Insects",
+      "Crayfish",
+      "Carrion",
+      "Algae"
+    ],
+    "habitats": [
+      "Shallow ponds",
+      "Lakes",
+      "Slow streams",
+      "Muddy-bottomed wetlands"
+    ],
+    "threats": [
+      "Road mortality",
+      "Shoreline development",
+      "Boat strikes",
+      "Fishing hook bycatch",
+      "Pet trade collection"
+    ]
+  },
+  "sternotherus-minor": {
+    "appearance": "A small musk turtle with a brown to orange-tinged carapace marked by dark streaks or spots, bearing three keels in juveniles that wear smooth in adults. Its head grows disproportionately large with age, especially in populations that feed heavily on snails, and is pale with dark spots or mottling. The plastron is small with a single weak hinge. Males have thicker, longer tails, and hatchlings have strongly keeled, patterned shells.",
+    "behavior": "It is common in clear spring runs and rivers, where it walks along the bottom by day and night searching for food. Huge jaw muscles let older adults crush the shells of snails and small clams. It basks less than many turtles, often resting in shallow water or under cover. Like other musk turtles it can release musk and bite when handled.",
+    "reproduction": "Females lay small clutches of about 1–5 eggs, often several times a year, in shallow nests near the water. Incubation lasts roughly two to four months, and sex is determined by temperature. Maturity is reached at around 4–8 years.",
+    "conservation": "The loggerhead musk turtle is listed as Least Concern by the IUCN and is still common in many Florida springs. Nitrate pollution, groundwater withdrawal that weakens spring flows and heavy recreational use of springs are degrading its best habitat. It is covered by the 2022 CITES Appendix II listing of all musk turtles, and Florida tightly limits the take of wild freshwater turtles. Conserving spring flows protects this and many other spring-dependent species.",
+    "weight": "Up to ~0.3 kg",
+    "population": "Unknown; common in suitable habitat",
+    "clutch": "1–5 eggs, several clutches per year",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Insects",
+      "Other invertebrates"
+    ],
+    "habitats": [
+      "Clear springs",
+      "Spring runs",
+      "Rivers",
+      "Swamps"
+    ],
+    "threats": [
+      "Spring flow reduction",
+      "Nitrate pollution",
+      "Pet trade collection",
+      "Recreational disturbance"
+    ]
+  },
+  "sternotherus-peltifer": {
+    "appearance": "A small, brown musk turtle with a carapace marked by dark spots or streaks and a single low keel along the midline. Its most distinctive feature is the set of dark stripes running down the sides of the neck, which give it its name. The head is moderately large and the plastron small, with a single weak hinge. Males are told apart by their longer, thicker tails.",
+    "behavior": "It forages along stream and river bottoms, probing between rocks and in gravel for snails, clams and insect larvae. It is mainly aquatic and spends much time wedged under rocks or debris. It is active by both day and night in warm months and is thought to overwinter in the stream bed. When handled it may release musk.",
+    "reproduction": "Females lay small clutches of about 1–4 eggs, probably more than once a year, in nests near streams. Details of incubation and maturity are poorly documented but are thought to resemble those of the loggerhead musk turtle.",
+    "conservation": "The stripe-necked musk turtle is listed as Data Deficient by the IUCN, having been treated as a subspecies of the loggerhead musk turtle until genetic work in 2018 elevated it. It is widespread in the Tennessee and Mobile river systems but sensitive to siltation, impoundment and water pollution. It is included in the 2022 CITES Appendix II listing of all musk turtles. Healthy, clean streams with rocky bottoms are essential for it.",
+    "weight": "Up to ~0.25 kg",
+    "population": "Unknown; locally common",
+    "clutch": "1–4 eggs",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Aquatic insects",
+      "Other invertebrates"
+    ],
+    "habitats": [
+      "Clear streams",
+      "Rocky-bottomed rivers",
+      "Sandy river reaches"
+    ],
+    "threats": [
+      "Siltation",
+      "Dams and impoundments",
+      "Water pollution",
+      "Pet trade collection"
+    ]
+  },
+  "sternotherus-intermedius": {
+    "appearance": "A small musk turtle with a brown carapace, lightly spotted or streaked, and a low keel that is strongest in young animals. Its head and neck pattern, with dark spots and some striping, falls between those of the loggerhead and stripe-necked musk turtles, which inspired its name. The head is moderately large, and the plastron is small with a weak single hinge. Adult males have noticeably longer tails.",
+    "behavior": "It walks along the sandy bottoms of rivers and creeks, foraging for snails, insects and other invertebrates. It is largely aquatic, sheltering under woody debris and undercut banks. Its activity patterns are assumed to resemble those of related musk turtles but have not been studied in detail.",
+    "reproduction": "Very little has been published on its reproduction since it was described in 2018. It is presumed to lay small clutches of a few eggs, like related musk turtles, but this has not been documented in detail.",
+    "conservation": "The intermediate musk turtle was named in 2018 after DNA studies showed that musk turtles in the Choctawhatchee, Yellow and Escambia river systems formed a distinct lineage. The IUCN lists it as Data Deficient. Its rivers face sedimentation, pollution and development in the fast-growing Florida panhandle and southern Alabama. Like all Sternotherus, it is covered by the 2022 CITES Appendix II listing.",
+    "weight": "Up to ~0.25 kg",
+    "population": "Unknown",
+    "clutch": "Unknown; presumably a few eggs",
+    "dietItems": [
+      "Snails",
+      "Aquatic insects",
+      "Other invertebrates"
+    ],
+    "habitats": [
+      "Sandy-bottomed rivers",
+      "Creeks",
+      "Woody debris snags"
+    ],
+    "threats": [
+      "Sedimentation",
+      "Water pollution",
+      "Development",
+      "Pet trade collection"
+    ]
+  },
+  "sternotherus-depressus": {
+    "appearance": "One of the flattest turtles in North America, with a low, pancake-like carapace that is brown to olive with dark spots and streaks. The head is greenish to olive with a network of dark lines and spots, and the plastron is small and pinkish to yellowish. The flat shell lets it wedge into narrow crevices between rocks. In males the tail is longer and thicker than in females.",
+    "behavior": "It lives in clear, rocky streams of the upper Black Warrior River basin, spending much of its time hidden under rocks and ledges. It forages on the bottom for snails, clams and aquatic insect larvae, mostly at dusk and at night. It is shy, rarely basks and has small home ranges along a stream. Its reliance on clean, clear water makes it especially sensitive to silt.",
+    "reproduction": "Females lay small clutches, generally about 1–3 eggs, possibly more than once per season. Nesting takes place in spring and early summer on banks near streams. Maturity is reached at about 5–8 years.",
+    "conservation": "The flattened musk turtle has been listed as Threatened under the US Endangered Species Act since 1987 and is Critically Endangered on the IUCN Red List. Siltation from coal mining, logging and agriculture smothers the snails and crevices it needs, while dams have flooded large parts of its range. A die-off of unknown cause in the 1980s further reduced numbers. It is also covered by the 2022 CITES Appendix II listing; efforts to improve water quality and land use in the Black Warrior watershed are crucial.",
+    "weight": "Up to ~0.2 kg",
+    "population": "Unknown; fragmented and declining",
+    "clutch": "1–3 eggs",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Aquatic insects",
+      "Other invertebrates"
+    ],
+    "habitats": [
+      "Clear rocky streams",
+      "Rock crevices",
+      "Stream pools"
+    ],
+    "threats": [
+      "Siltation from mining",
+      "Dams and impoundments",
+      "Water pollution",
+      "Disease"
+    ]
+  },
+  "sternotherus-carinatus": {
+    "appearance": "The largest musk turtle in its genus, with a strongly peaked, roof-like carapace whose sides slope steeply from a sharp midline keel. The shell is brown to orange-brown with dark spots and streaks, and the scutes often slightly overlap. The head is pale with small dark spots, without stripes, and the plastron lacks the gular scute found in other musk turtles. Males have longer, thicker tails.",
+    "behavior": "It is more prone to basking than other musk turtles, often seen on logs and snags over the water. It forages along soft river bottoms for snails, clams, insects, crayfish and carrion. It is active by day and night in warm months and overwinters underwater. It seldom releases musk or bites, so it is considered the mildest-mannered musk turtle.",
+    "reproduction": "Females lay small clutches of about 2–7 elliptical eggs, sometimes twice a year, in shallow nests near water. Incubation lasts around two to four months, and sex is determined by nest temperature. Maturity is reached at several years of age.",
+    "conservation": "The razor-backed musk turtle is listed as Least Concern by the IUCN and remains common in many rivers and bayous of the south-central USA. It has been collected in large numbers for the international pet trade, which led to all musk turtles being listed on CITES Appendix II in 2022. Channelisation and pollution of rivers also affect it locally. Responsible pet keepers can help by buying only captive-bred turtles.",
+    "weight": "Up to ~0.5 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "2–7 eggs, 1–2 clutches per year",
+    "dietItems": [
+      "Snails",
+      "Clams",
+      "Insects",
+      "Crayfish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Bayous",
+      "Swamps",
+      "Oxbow lakes"
+    ],
+    "threats": [
+      "Pet trade collection",
+      "River channelisation",
+      "Water pollution"
+    ]
+  },
+  "kinosternon-subrubrum": {
+    "appearance": "A small mud turtle with a smooth, oval, keel-less carapace that ranges from olive to dark brown or nearly black. The yellowish to brown plastron is large and has two hinges, letting the turtle close front and back openings almost completely. The head is brown, often mottled or streaked with yellow. Males have a blunt, spine-tipped tail and rough patches of scales on the hind legs, and hatchlings have three faint keels on the shell.",
+    "behavior": "Eastern mud turtles are most active at dawn and dusk, foraging in shallow water for insects, snails, worms, carrion and plants. They spend a surprising amount of time on land, travelling between wetlands and burrowing into soil or leaf litter to hibernate or wait out droughts, sometimes for months. They tolerate brackish water and are common in coastal marshes. When handled they may release musk and bite.",
+    "reproduction": "Females lay small clutches of about 1–6 brittle-shelled eggs, often 2–5, in loose soil or debris near water, and southern females may nest up to three times a year. Incubation takes about three months, and hatchlings may overwinter in the nest before emerging. Sex is set by nest temperature, and maturity comes at about 4–8 years.",
+    "conservation": "The eastern mud turtle is listed as Least Concern by the IUCN and remains common through much of the coastal plain. At the edges of its range, such as in Pennsylvania and Indiana, it is rare and protected by state law. Road mortality during its frequent overland trips, wetland filling and collection are the main threats. Mud turtles were added to CITES Appendix II in 2022, and protecting the strips of upland around wetlands, where they nest and overwinter, is as important as protecting the water.",
+    "weight": "Up to ~0.3 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "1–6 eggs (often 2–5), up to 3 clutches per year",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Worms",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Shallow ponds",
+      "Marshes",
+      "Ditches",
+      "Brackish wetlands",
+      "Upland burrow sites"
+    ],
+    "threats": [
+      "Road mortality",
+      "Wetland loss",
+      "Upland development",
+      "Collection"
+    ]
+  },
+  "kinosternon-baurii": {
+    "appearance": "A small, smooth-shelled mud turtle with a dark brown to black carapace usually marked by three narrow light stripes running from front to back, though they can fade or vanish in some individuals. Two light stripes run along each side of the head. The plastron is double-hinged and tan to brown. Males have longer tails with a terminal spine and rough leg patches.",
+    "behavior": "Striped mud turtles are unusually terrestrial, often foraging on land in damp pastures, ditches and forest edges as well as in water. They eat more plant material than most relatives, including algae and seeds, along with snails, insects and carrion. When wetlands dry or temperatures drop they burrow into soil or debris. In Florida they may be active through much of the year.",
+    "reproduction": "Females lay several small clutches each year of about 1–6 eggs, often 2–3, and in Florida nesting can occur in most months. Eggs may undergo a developmental pause, with incubation taking around three to four months. Sex is determined by nest temperature.",
+    "conservation": "The striped mud turtle is listed as Near Threatened by the IUCN. A distinctive population in the Lower Florida Keys was once protected as endangered under Florida state law because of habitat loss and road deaths, and it is still vulnerable to sea-level rise and development. Elsewhere, wetland drainage and roads are the main threats. Like other mud turtles it was placed on CITES Appendix II in 2022.",
+    "weight": "Up to ~0.25 kg",
+    "population": "Unknown; common in Florida",
+    "clutch": "1–6 eggs (often 2–3), several clutches per year",
+    "dietItems": [
+      "Algae",
+      "Seeds",
+      "Snails",
+      "Insects",
+      "Carrion"
+    ],
+    "habitats": [
+      "Shallow freshwater wetlands",
+      "Brackish marshes",
+      "Ditches",
+      "Cypress swamps"
+    ],
+    "threats": [
+      "Road mortality",
+      "Wetland drainage",
+      "Sea-level rise (Keys)",
+      "Development"
+    ]
+  },
+  "kinosternon-steindachneri": {
+    "appearance": "A small, plain mud turtle with a smooth, unpatterned olive-brown to dark brown carapace. Its plastron is double-hinged but noticeably smaller than that of the eastern mud turtle, leaving more of the soft parts exposed. The head is brownish and usually lacks bold markings. Males have longer, spine-tipped tails than females.",
+    "behavior": "It lives in shallow ponds, marshes and ditches of peninsular Florida, foraging in water and sometimes on land for small animals and plants. After heavy summer rains it moves overland between wetlands, often crossing roads. When ponds dry it buries itself in mud or soil until water returns. It is mainly active at dawn, dusk and night in hot weather.",
+    "reproduction": "Its reproduction is little studied as a separate species but is thought to match the eastern mud turtle, with small clutches of a few eggs laid more than once a year. Sex is presumed to be set by nest temperature.",
+    "conservation": "The Florida mud turtle is listed as Data Deficient by the IUCN as a separate species, having long been treated as a subspecies of the eastern mud turtle. It appears to remain fairly common in suitable habitat, though roads and the draining of seasonal wetlands for development are steady pressures in fast-growing Florida. It was named individually in the 2022 CITES Appendix II listing of mud turtles. Florida rules limit taking freshwater turtles from the wild.",
+    "weight": "Up to ~0.25 kg",
+    "population": "Unknown; fairly common",
+    "clutch": "Small clutches of a few eggs (poorly documented)",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Worms",
+      "Carrion",
+      "Plants"
+    ],
+    "habitats": [
+      "Shallow ponds",
+      "Ditches",
+      "Marshes",
+      "Wet prairies"
+    ],
+    "threats": [
+      "Road mortality",
+      "Wetland drainage",
+      "Urban development"
+    ]
+  },
+  "kinosternon-flavescens": {
+    "appearance": "A medium-sized mud turtle with a flattened, smooth, olive to yellowish-brown carapace. The chin and throat are bright yellow, giving it its name, and the plastron is double-hinged. Unusually, the 9th and 10th marginal scutes sit higher than the others, a feature useful for identification. Males have a spine-tipped tail and rough patches of scales on the hind legs.",
+    "behavior": "In the Great Plains it is active above ground for only a few months, mainly from spring to midsummer, when it feeds in ponds and sloughs. It then digs into sandy soil, sometimes to depths of a metre or more, and stays buried through late summer, autumn and winter. In drought years it may skip an active season entirely. Long-term studies in the Nebraska Sandhills have shown that individuals can live for more than 40 years.",
+    "reproduction": "Females lay a single clutch per year of about 1–9 eggs, typically around 4, in June in sandy soil. Hatchlings often overwinter in the nest and emerge the next spring. Sex is set by temperature, and females in the north do not mature until about 9–16 years old.",
+    "conservation": "The yellow mud turtle is listed as Least Concern by the IUCN and remains widespread in the southern plains. Small relict populations in Illinois, Iowa and Missouri, isolated since post-glacial times, are protected as endangered under state law. Groundwater pumping, ploughing of sandy uplands and road mortality threaten many sites. It is included in the 2022 CITES Appendix II listing of mud turtles.",
+    "weight": "Up to ~0.5 kg",
+    "population": "Unknown; common in the southern Great Plains",
+    "clutch": "1–9 eggs (avg ~4), 1 clutch per year",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Worms",
+      "Tadpoles",
+      "Carrion"
+    ],
+    "habitats": [
+      "Prairie ponds",
+      "Cattle tanks",
+      "Sloughs",
+      "Sandy uplands"
+    ],
+    "threats": [
+      "Groundwater depletion",
+      "Habitat conversion",
+      "Road mortality",
+      "Drought"
+    ]
+  },
+  "kinosternon-stejnegeri": {
+    "appearance": "A desert mud turtle with a relatively flat, smooth olive-brown carapace. It closely resembles the yellow mud turtle, with a pale yellowish chin and throat and a double-hinged plastron. The head is fairly large and plain. Males are distinguished by longer, spine-tipped tails.",
+    "behavior": "It is one of the most underground-dwelling turtles in North America, spending most of the year buried in soil. It emerges only when summer monsoon rains, usually in July and August, fill temporary pools and cattle tanks in the Sonoran Desert grasslands. In those brief weeks it must feed, mate and nest before the pools dry and it burrows in again. It can stay dormant for long periods in drought years.",
+    "reproduction": "Mating and nesting are squeezed into the short monsoon season. Clutch size and incubation in the wild are poorly documented, though clutches are thought to be small, as in related mud turtles.",
+    "conservation": "The Arizona mud turtle is listed as Near Threatened by the IUCN; it was long treated as a subspecies of the yellow mud turtle and is still sometimes called Kinosternon arizonense. In Arizona it is known from only a few areas, and drought, groundwater pumping and the loss or maintenance of stock tanks it depends on all affect it. Since 2022 its international trade has been regulated under CITES Appendix II. Retaining wildlife-friendly stock tanks helps it survive in a drying climate.",
+    "weight": "Up to ~0.4 kg",
+    "population": "Unknown",
+    "clutch": "Unknown; probably small",
+    "dietItems": [
+      "Insects",
+      "Tadpoles",
+      "Snails",
+      "Plants"
+    ],
+    "habitats": [
+      "Temporary rain pools",
+      "Cattle tanks",
+      "Desert grassland"
+    ],
+    "threats": [
+      "Drought",
+      "Groundwater pumping",
+      "Loss of stock tanks",
+      "Road mortality"
+    ]
+  },
+  "kinosternon-durangoense": {
+    "appearance": "A medium-sized mud turtle with a flattened, smooth, olive-brown carapace and a pale chin. It resembles the yellow mud turtle, of which it was once considered a subspecies, but differs in shell shape and genetics. Two plastral hinges let it close the shell fairly tightly. Males have long tails ending in a horny spine.",
+    "behavior": "It lives in the arid interior basins of northern Mexico, including the Bolsón de Mapimí, where surface water appears only after summer rains. For much of the year it stays buried in the ground, emerging when rain fills temporary pools and marshes. It feeds intensively while the water lasts, then digs in again as pools shrink. Its ability to survive long droughts underground is key to living in such a dry region.",
+    "reproduction": "Its reproductive biology has not been studied in detail. Clutch size, timing and incubation are unknown but presumably similar to the yellow mud turtle.",
+    "conservation": "The Durango mud turtle is listed as Near Threatened by the IUCN, and its population status is poorly known. It occupies a small, isolated range where water extraction for irrigation and longer droughts are shrinking the pools it relies on. International trade has required CITES Appendix II permits since 2022. Surveys are needed to know how many populations remain.",
+    "weight": "Unknown; probably up to ~0.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Tadpoles",
+      "Plants"
+    ],
+    "habitats": [
+      "Temporary pools",
+      "Desert basin marshes",
+      "Arid scrubland"
+    ],
+    "threats": [
+      "Water extraction",
+      "Drought",
+      "Agricultural expansion"
+    ]
+  },
+  "kinosternon-sonoriense": {
+    "appearance": "A medium-sized mud turtle with an olive-brown carapace that has three low keels in young animals and becomes smoother with age. The head and neck are heavily mottled with dark and light markings, and the jaws are often cream-coloured. The double-hinged plastron is yellowish to brown. Males have longer tails and rough patches on the hind legs.",
+    "behavior": "Unlike most desert mud turtles it lives in permanent water, including streams, springs, rivers and stock ponds, and is highly aquatic. It forages actively by day or night along the bottom for insects, snails, crayfish, frogs and plants. At Montezuma Well in Arizona a population lives in a spring-fed sinkhole and eats endemic amphipods and leeches found nowhere else. In very hot or dry periods it may shelter in mud or burrows.",
+    "reproduction": "Females lay clutches of about 1–11 eggs, often 4–6, and may lay more than one clutch per year. Nesting takes place in late spring and summer near water. Sex is determined by temperature.",
+    "conservation": "The Sonora mud turtle is listed as Vulnerable by the IUCN because many streams in its arid range are being dewatered by groundwater pumping and diversions. Introduced crayfish, bullfrogs and predatory fish compete with it or eat its young. The isolated Sonoyta mud turtle, found only at Quitobaquito Spring in Arizona and the Río Sonoyta in Mexico, has been a particular conservation focus. In 2022 it was included in the CITES Appendix II listing that covers most mud turtles.",
+    "weight": "Up to ~0.6 kg",
+    "population": "Unknown; declining in places",
+    "clutch": "1–11 eggs (often 4–6)",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Crayfish",
+      "Frogs",
+      "Plants"
+    ],
+    "habitats": [
+      "Desert streams",
+      "Springs",
+      "Rivers",
+      "Stock ponds"
+    ],
+    "threats": [
+      "Stream dewatering",
+      "Invasive crayfish and bullfrogs",
+      "Drought",
+      "Habitat degradation"
+    ]
+  },
+  "kinosternon-hirtipes": {
+    "appearance": "A medium-sized, highly aquatic mud turtle with a brown to olive carapace bearing three low keels. The head is marked with a network of dark lines and spots. Its name comes from the rough, scaly patches on the backs of the lower legs. Males have longer tails and, in some populations, noticeably larger heads.",
+    "behavior": "It inhabits highland lakes, marshes, springs and slow streams across the Mexican Plateau, from Big Bend in Texas to central Mexico, at elevations above 2,000 m in places. It is rarely found far from water and spends most of its time on the bottom foraging. Isolated populations in separate lake basins, including Lakes Chapala and Pátzcuaro, have evolved into distinct subspecies. One of these, the Viesca mud turtle of Coahuila, is believed extinct after its springs dried.",
+    "reproduction": "Females lay small clutches of about 1–6 eggs, and may nest several times a year. Incubation lasts several months, and sex is determined by temperature.",
+    "conservation": "The rough-footed mud turtle is listed as Vulnerable by the IUCN overall, and several local forms are Critically Endangered or extinct. Wetland drainage, pollution and groundwater overuse in central Mexico have damaged lake and spring habitats, and the loss of the Viesca subspecies shows how quickly isolated forms can vanish. Exports have been controlled under CITES Appendix II since 2022. Protecting springs and highland lakes benefits this and many endemic fish.",
+    "weight": "Up to ~0.6 kg",
+    "population": "Unknown; locally common",
+    "clutch": "1–6 eggs, possibly several clutches per year",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Crustaceans",
+      "Plants"
+    ],
+    "habitats": [
+      "Highland lakes",
+      "Marshes",
+      "Springs",
+      "Slow streams"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Water pollution",
+      "Groundwater overuse",
+      "Spring drying"
+    ]
+  },
+  "kinosternon-alamosae": {
+    "appearance": "A small mud turtle with a smooth, relatively flat brown carapace and a double-hinged plastron. The head is plain to lightly mottled. It resembles other western Mexican mud turtles and is identified largely by shell proportions and range. Adult males carry noticeably longer tails than females.",
+    "behavior": "It lives in seasonal ponds and streams in the thornscrub and tropical dry forest of southern Sonora and northern Sinaloa. It is active mainly during the summer rainy season, when temporary waters fill. For the long dry season it buries itself in soil or leaf litter. Few detailed observations of its behaviour exist.",
+    "reproduction": "Its reproduction is essentially undocumented in the wild. It presumably nests during or after the rainy season and lays small clutches, like related mud turtles.",
+    "conservation": "The Alamos mud turtle is listed as Near Threatened by the IUCN, though little is known about it. It was described in 1980 by Berry and Legler. Clearing of thornscrub and dry forest for agriculture and grazing, plus increasing drought, may reduce the seasonal wetlands it needs. Like most Kinosternon, it gained CITES Appendix II protection in 2022.",
+    "weight": "Unknown; probably under 0.3 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Plants"
+    ],
+    "habitats": [
+      "Seasonal ponds",
+      "Seasonal streams",
+      "Thornscrub",
+      "Tropical dry forest"
+    ],
+    "threats": [
+      "Habitat clearing",
+      "Drought",
+      "Grazing"
+    ]
+  },
+  "kinosternon-integrum": {
+    "appearance": "A relatively large mud turtle with a brown to olive carapace that may show low keels and a robust, double-hinged plastron. Adult males often have notably large heads and long, spine-tipped tails. Its head is brown with faint darker mottling. It is generally larger and more robust than other western Mexican mud turtles.",
+    "behavior": "It is Mexico's most widespread endemic mud turtle, found from coastal lowlands to plateaus over 2,000 m. It readily lives in human-made waters such as irrigation canals, reservoirs and cattle tanks, which has helped it thrive. It is active in water through much of the year where water is permanent, and buries itself in mud or soil when pools dry. It forages on the bottom for a wide variety of animal and plant food.",
+    "reproduction": "Females lay small clutches of a few eggs, reportedly about 2–8, and may nest more than once a season. Incubation lasts several months, and sex is thought to depend on temperature.",
+    "conservation": "The Mexican mud turtle is listed as Least Concern by the IUCN because it is widespread and adaptable. It is sometimes eaten locally and kept as a pet, and pollution of rivers and canals affects some populations. Its use of artificial waters makes it more resilient than many relatives. It is one of some twenty mud turtles added to CITES Appendix II in 2022.",
+    "weight": "Up to ~0.8 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "About 2–8 eggs",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Fish",
+      "Carrion",
+      "Plants"
+    ],
+    "habitats": [
+      "Rivers",
+      "Ponds",
+      "Irrigation canals",
+      "Reservoirs",
+      "Cattle tanks"
+    ],
+    "threats": [
+      "Water pollution",
+      "Local harvest",
+      "Pet trade collection"
+    ]
+  },
+  "kinosternon-chimalhuaca": {
+    "appearance": "A medium-sized mud turtle with a smooth, brown carapace and a double-hinged plastron. The head is brownish, often with lighter mottling on the jaws. It was distinguished from other western Mexican mud turtles by its shell proportions and scute features. As in other mud turtles, males have the longer tail.",
+    "behavior": "It lives in rain-filled pools and slow streams in the tropical dry forest of the Pacific lowlands of Jalisco and Colima. It is active mainly in the wet season, from about June to October. During the long dry months it buries itself in soil or leaf litter. It forages for insects, snails and plants in shallow water.",
+    "reproduction": "Its reproduction has not been studied in detail. It presumably nests during the wet season and lays small clutches of a few eggs, as related mud turtles do.",
+    "conservation": "The Jalisco mud turtle was described in 1997 and is named after Chimalhuacán, a historical name for the region. It is considered Least Concern, but little monitoring has been done. Clearing of tropical dry forest for agriculture and tourism development along the coast could reduce its seasonal wetlands. CITES Appendix II has governed its international trade since 2022.",
+    "weight": "Unknown; probably under 0.4 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Plants"
+    ],
+    "habitats": [
+      "Seasonal ponds",
+      "Slow streams",
+      "Tropical dry forest"
+    ],
+    "threats": [
+      "Dry forest clearing",
+      "Coastal development",
+      "Drought"
+    ]
+  },
+  "kinosternon-vogti": {
+    "appearance": "One of the smallest mud turtles, with a smooth, brown, oval carapace only about 10 cm long and a double-hinged plastron. Adult males are reported to have a distinctive yellowish snout, unusual among mud turtles. The head is otherwise brownish. Males can be recognised by a longer tail with a horny tip.",
+    "behavior": "It lives in small seasonal ponds and marshes in the coastal lowlands around Puerto Vallarta. It is active mostly during the summer rainy season, when the pools fill, and buries itself on land when they dry. Its daily habits and movements are poorly known because it was only recently discovered. It forages on small invertebrates and plants.",
+    "reproduction": "Its reproduction in the wild is undocumented. It presumably lays small clutches during or after the rainy season, as related mud turtles do.",
+    "conservation": "The Vallarta mud turtle was described in 2018 and named after turtle biologist Richard Vogt. It has not yet been assessed by the IUCN, but its entire known range lies within the rapidly expanding Puerto Vallarta urban and tourist area, where its ponds are being filled and paved. In 2022 it was placed on CITES Appendix I, banning commercial international trade. Protecting the few remaining wetlands where it occurs is urgent.",
+    "weight": "Up to ~0.15 kg",
+    "population": "Unknown; known from very few sites",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Plants"
+    ],
+    "habitats": [
+      "Seasonal ponds",
+      "Coastal marshes"
+    ],
+    "threats": [
+      "Urbanisation",
+      "Wetland filling",
+      "Road mortality",
+      "Pet trade collection"
+    ]
+  },
+  "kinosternon-cora": {
+    "appearance": "A medium-sized mud turtle with a smooth brown carapace and a double-hinged plastron. It was separated from other Pacific-slope mud turtles mainly by genetics and subtle differences in shell shape and scutes. The head is brown, with mottled pale and dark flecks. Males have proportionally longer tails, ending in a small horny tip.",
+    "behavior": "It lives in seasonal ponds and slow streams in the Pacific lowlands of Nayarit and nearby areas. Like its relatives it is active mainly in the rainy season and buries itself when water disappears. Detailed behavioural observations are lacking.",
+    "reproduction": "Its reproduction has not been documented in the wild. It presumably lays small clutches during the wet season, like other mud turtles of the region.",
+    "conservation": "The Cora mud turtle was formally described only recently and is named after the Cora (Náayeri) people of Nayarit. It is listed as Endangered by the IUCN, as its small range is affected by agriculture and development. In 2022 it was placed on CITES Appendix I, the highest level of trade protection. Basic population surveys are needed to judge its status.",
+    "weight": "Unknown; probably under 0.4 kg",
+    "population": "Unknown; small range",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Plants"
+    ],
+    "habitats": [
+      "Seasonal ponds",
+      "Slow streams",
+      "Coastal lowlands"
+    ],
+    "threats": [
+      "Agricultural expansion",
+      "Development",
+      "Pet trade collection"
+    ]
+  },
+  "kinosternon-oaxacae": {
+    "appearance": "A medium-sized mud turtle with a fairly flat carapace that often bears three low keels. It has a relatively large head and a double-hinged plastron. The shell is brown to olive. Adult males carry a long tail tipped with a horny nail.",
+    "behavior": "It lives in rivers, streams and seasonal pools in the Pacific lowlands of Oaxaca and Guerrero. It is thought to be mainly aquatic, retreating into mud or burrows when seasonal waters dry. Very few observations of its behaviour have been published.",
+    "reproduction": "Its reproductive biology is unknown. It presumably lays small clutches of eggs, as related mud turtles do.",
+    "conservation": "The Oaxaca mud turtle is listed as Least Concern by the IUCN. It was described in 1980 by Berry and Iverson but remains one of the least-studied turtles in Mexico. Habitat conversion, water pollution and drought may affect it, but its population trend is unknown. Commercial export now needs CITES Appendix II permits, following a 2022 listing proposed by Mexico.",
+    "weight": "Unknown; probably under 0.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Crustaceans",
+      "Plants"
+    ],
+    "habitats": [
+      "Rivers",
+      "Streams",
+      "Seasonal pools",
+      "Coastal lowlands"
+    ],
+    "threats": [
+      "Habitat conversion",
+      "Water pollution",
+      "Drought"
+    ]
+  },
+  "kinosternon-herrerai": {
+    "appearance": "A medium-sized mud turtle with a brown carapace, a relatively large head and a reduced plastron that offers less protection than in many relatives. The shell can show low keels. The head is brownish with darker mottling. Adult males sport long, spine-tipped tails.",
+    "behavior": "It inhabits ponds, marshes and slow streams on the Atlantic slope of eastern Mexico. It is more carnivorous than many mud turtles, feeding on insects, snails, crustaceans and small fish. It is said to be quick to bite when handled. During dry periods it may bury itself in mud.",
+    "reproduction": "Its reproduction is poorly documented in the wild. Like its relatives it probably lays only a few eggs at a time.",
+    "conservation": "Herrera's mud turtle is listed as Near Threatened by the IUCN. Wetland drainage, water pollution and agricultural expansion in eastern Mexico have reduced its habitat. It is named after Mexican naturalist Alfonso L. Herrera. A 2022 CITES Appendix II listing now regulates any international trade in it.",
+    "weight": "Unknown; probably under 0.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Crustaceans",
+      "Small fish"
+    ],
+    "habitats": [
+      "Ponds",
+      "Marshes",
+      "Slow streams"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Water pollution",
+      "Agricultural expansion"
+    ]
+  },
+  "kinosternon-acutum": {
+    "appearance": "A small, dark mud turtle with a brown to black carapace that often has a low midline keel. Its head and neck are frequently decorated with red, orange or yellow spots and streaks, unusually colourful for a mud turtle. Its plastron has two hinges, front and rear. Males have proportionally longer tails than females.",
+    "behavior": "It lives in shallow pools, swamps and streams in lowland tropical forest and often wanders across the damp forest floor, especially after rain. It is mostly active at night or in the early morning. It forages on insects, snails, fallen fruit and plants. In dry periods it may shelter under leaf litter or in mud.",
+    "reproduction": "Clutches appear to be very small, with 1–2 eggs reported. Nesting may occur over an extended part of the year. Other details are poorly known.",
+    "conservation": "The Tabasco mud turtle is listed as Near Threatened by the IUCN. Deforestation and wetland drainage in southern Mexico, Belize and Guatemala are reducing its forest pools. It is sometimes collected for the pet trade. Its export is regulated under CITES Appendix II, adopted for mud turtles in 2022.",
+    "weight": "Up to ~0.2 kg",
+    "population": "Unknown",
+    "clutch": "1–2 eggs (reported)",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Forest pools",
+      "Swamps",
+      "Streams",
+      "Damp forest floor"
+    ],
+    "threats": [
+      "Deforestation",
+      "Wetland drainage",
+      "Pet trade collection"
+    ]
+  },
+  "kinosternon-creaseri": {
+    "appearance": "A small mud turtle with a smooth, dark brown carapace and a double-hinged plastron. The head is brownish, sometimes with lighter mottling. It is identified largely by range and shell features. The sexes differ mainly in tail length, the male's being longer.",
+    "behavior": "It lives on the porous limestone of the Yucatán Peninsula, where rain quickly drains underground and surface water is scarce for much of the year. It is active in rain-filled aguadas and on the wet forest floor during the rainy season. For the long dry season it buries itself in the ground. It may spend much of each year inactive underground.",
+    "reproduction": "Breeding has scarcely been studied. It is presumed to lay small clutches during the wet season.",
+    "conservation": "Creaser's mud turtle is listed as Near Threatened by the IUCN. Clearing of forest for agriculture and tourism development on the Yucatán may reduce its aguadas. It honours American zoologist Edwin Creaser. International trade in it has been monitored under CITES Appendix II since 2022.",
+    "weight": "Up to ~0.2 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Worms",
+      "Plants"
+    ],
+    "habitats": [
+      "Seasonal pools (aguadas)",
+      "Wet forest floor",
+      "Limestone forest"
+    ],
+    "threats": [
+      "Forest clearing",
+      "Tourism development",
+      "Drought"
+    ]
+  },
+  "kinosternon-abaxillare": {
+    "appearance": "A medium-sized mud turtle with a brown carapace and a double-hinged plastron. Its name refers to the absence of the axillary scute, a small scute found in most of its relatives. It otherwise resembles the scorpion mud turtle, of which it was long considered a subspecies. Males are told apart by long tails with a terminal spine.",
+    "behavior": "It lives in rivers, ponds and marshes in the Central Depression of Chiapas, a dry inland valley surrounded by mountains. It is mainly aquatic and forages on the bottom for insects, snails, crustaceans and plants. In dry periods it may bury itself in mud.",
+    "reproduction": "Little has been recorded about its breeding. It probably lays a few eggs per clutch, as the closely related scorpion mud turtle does.",
+    "conservation": "The Central Chiapas mud turtle has not been assessed by the IUCN. Dams on the upper Grijalva River, agriculture and water diversion affect its range. It was listed by name when mud turtles were added to CITES Appendix II in 2022. Surveys are needed to judge its status.",
+    "weight": "Unknown; probably under 0.6 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Crustaceans",
+      "Plants"
+    ],
+    "habitats": [
+      "Rivers",
+      "Ponds",
+      "Marshes"
+    ],
+    "threats": [
+      "Dams",
+      "Water diversion",
+      "Agricultural expansion"
+    ]
+  },
+  "kinosternon-leucostomum": {
+    "appearance": "A medium-sized mud turtle with a smooth, dark brown to black carapace and a double-hinged plastron. Its name comes from its creamy-white jaws, which contrast with the dark head. A broad pale stripe often runs behind each eye. Adult males have long, thick tails ending in a horny spine.",
+    "behavior": "It is a widespread tropical mud turtle of slow rivers, swamps, ponds and forest pools. It is mostly active at night and often wanders the forest floor between pools. It is an opportunistic omnivore, eating insects, snails, fish, carrion, fallen fruit and plants. It is one of the most commonly encountered turtles in Central American lowland forests.",
+    "reproduction": "Females lay 1–2 large eggs at a time and can nest at almost any time of year. Incubation is long, often several months, and may include a developmental pause.",
+    "conservation": "The white-lipped mud turtle is listed as Least Concern by the IUCN and remains common in many areas. Deforestation and wetland drainage are reducing habitat in parts of its range. It is sometimes eaten locally and collected for the pet trade. It was brought under CITES Appendix II, with the rest of its genus, in 2022.",
+    "weight": "Up to ~0.6 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "1–2 large eggs, several clutches per year",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Fish",
+      "Carrion",
+      "Fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Slow rivers",
+      "Swamps",
+      "Ponds",
+      "Forest pools"
+    ],
+    "threats": [
+      "Deforestation",
+      "Wetland drainage",
+      "Local harvest",
+      "Pet trade collection"
+    ]
+  },
+  "kinosternon-angustipons": {
+    "appearance": "A small, flat mud turtle with an unusually reduced plastron and a very narrow bridge between the upper and lower shells, which gives it its name. The carapace is brown. Its head is brown to olive with darker flecks. Males bear longer, stouter tails than females.",
+    "behavior": "It is highly aquatic, living in shallow swamps, marshes and flooded grasslands of the Caribbean lowlands of Nicaragua, Costa Rica and Panama. It rarely leaves the water. It forages for insects, snails and plants.",
+    "reproduction": "Nesting has rarely been observed in the wild. Clutches are thought to be small.",
+    "conservation": "The Central American mud turtle is listed as Vulnerable by the IUCN. Drainage of wetlands for banana plantations, cattle pasture and other agriculture is the main threat in its limited range. Since 2022 CITES Appendix II permits are needed to export it. Protecting lowland marshes is key to its future.",
+    "weight": "Up to ~0.2 kg",
+    "population": "Unknown",
+    "clutch": "Unknown; probably small",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Plants"
+    ],
+    "habitats": [
+      "Shallow swamps",
+      "Marshes",
+      "Flooded grasslands"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Agricultural expansion",
+      "Cattle pasture"
+    ]
+  },
+  "kinosternon-dunni": {
+    "appearance": "A relatively large mud turtle with a brown carapace and a big head. Like most Kinosternon, it has a double-hinged plastron. It is known from relatively few specimens. Males are distinguished by their long tails; females have short ones.",
+    "behavior": "It lives in streams and swamps in the very wet rainforest of the Chocó region of western Colombia, one of the rainiest places on Earth. Its natural history is barely studied. It is probably omnivorous, eating invertebrates, fish and plants.",
+    "reproduction": "Nothing has been published on its breeding in the wild. Nesting season, clutch size and incubation are all unknown, though it presumably lays small clutches like other mud turtles.",
+    "conservation": "Dunn's mud turtle is listed as Endangered by the IUCN. Deforestation and gold mining, which pollutes rivers with mercury and sediment, threaten its rainforest streams. The 2022 CITES Appendix II listing of mud turtles includes it. Surveys are badly needed.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; known from few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Invertebrates",
+      "Fish",
+      "Plants"
+    ],
+    "habitats": [
+      "Rainforest streams",
+      "Swamps"
+    ],
+    "threats": [
+      "Deforestation",
+      "Gold mining",
+      "Mercury pollution"
+    ]
+  },
+  "kinosternon-scorpioides": {
+    "appearance": "The largest and most widespread mud turtle, with an elongated brown to black carapace bearing three keels. In some populations the head is marked with red or yellow mottling. Its broad, double-hinged plastron lets it shut the shell almost completely. Males have a horny, spine-like tip to the tail, inspiring the 'scorpion' name.",
+    "behavior": "It ranges across much of tropical South America and Central America, living in swamps, floodplain lakes, ponds, savanna wetlands and slow rivers. It survives dry seasons by burying in mud and can travel overland between wetlands. It is an opportunistic omnivore, eating insects, snails, fish, amphibians, fruit and plants.",
+    "reproduction": "Females lay clutches of about 1–6 eggs and may nest several times a year. Incubation takes around three to four months.",
+    "conservation": "The scorpion mud turtle is listed as Least Concern by the IUCN and remains widespread. In parts of Brazil, especially Marajó Island in Pará, it is known as muçuã and heavily harvested for food despite legal protection. Wetland drainage and pollution also affect some populations. Any international trade has been subject to CITES Appendix II rules since 2022.",
+    "weight": "Up to ~1 kg",
+    "population": "Unknown; widespread",
+    "clutch": "1–6 eggs, several clutches per year",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Fish",
+      "Amphibians",
+      "Fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Swamps",
+      "Floodplain lakes",
+      "Savanna wetlands",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Harvest for food",
+      "Wetland drainage",
+      "Water pollution"
+    ]
+  }
+}

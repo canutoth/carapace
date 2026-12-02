@@ -1,0 +1,1768 @@
+{
+  "aldabrachelys-gigantea": {
+    "appearance": "A true giant with a high, smoothly domed carapace that is dark grey, brown or black, reaching about 1.2 m in the biggest males. Unlike Galápagos tortoises it normally has a small nuchal scute at the front edge of the shell above the neck. The long neck and stout, column-like legs let it browse up to about a metre off the ground. Males are much larger than females, with longer, thicker tails and a concave plastron. Hatchlings are only about 5–6 cm long and plain dark brown.",
+    "behavior": "Aldabra tortoises graze mostly in the cooler early morning and late afternoon, then spend the hottest hours packed into scarce shade under bushes, in caves or lying in shallow pools and mud. Shade is a matter of life and death on the atoll, and tortoises caught in the open at midday can die of overheating. They are remarkably social, feeding and resting in loose herds, and at high densities they crop vegetation into the short 'tortoise turf' that defines Aldabra's grasslands. They can suck water from shallow puddles through their nostrils, and occasionally scavenge carrion or, very rarely, kill small prey.",
+    "reproduction": "Mating takes place mainly from February to May, and females dig nests in soil pockets during the dry season, from about June to September. Clutch size depends strongly on crowding: females in the dense populations of Grande Terre lay only around 5 eggs, while those in sparser areas lay up to about 25, sometimes twice a year. Eggs incubate for roughly 4–8 months and hatch around the start of the rains. Growth is slow and maturity is reached at roughly 20–30 years.",
+    "conservation": "Listed as Vulnerable by the IUCN, mainly because the entire wild population lives on a single low-lying atoll, and protected under CITES Appendix II. The species came close to extinction in the 19th century, when Charles Darwin and other scientists petitioned the Mauritius government in 1874 to protect Aldabra's last tortoises. Today Aldabra is a UNESCO World Heritage Site managed by the Seychelles Islands Foundation, and its population of roughly 100,000 is stable. Aldabra tortoises are also used as ecological stand-ins for extinct giants on Mauritius, Rodrigues and other islands, while sea-level rise and drought are the main long-term worries.",
+    "weight": "Males up to ~250 kg; females ~150 kg",
+    "population": "~100,000 on Aldabra Atoll",
+    "clutch": "5–25 eggs (fewer at high density), 1–2 clutches per year",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Shrub leaves",
+      "Fallen fruit",
+      "Carrion"
+    ],
+    "habitats": [
+      "Tortoise-turf grassland",
+      "Coral-rag scrub",
+      "Mangrove edges",
+      "Shaded pools and caves"
+    ],
+    "threats": [
+      "Sea-level rise",
+      "Drought and heat",
+      "Single-atoll range",
+      "Introduced species",
+      "Illegal collection"
+    ]
+  },
+  "astrochelys-radiata": {
+    "appearance": "A high-domed tortoise up to about 40 cm, with a black or dark brown shell on which bright yellow lines radiate from the centre of every scute like a starburst. The head is yellow with a dark cap on top, and the legs are yellow. Males have longer tails, a more pronounced gular projection under the chin and a concave plastron. Hatchlings are pale, mostly cream-coloured with darker scute centres, and gain the full star pattern as they grow. It is told from the Indian star tortoise by its larger size, smoother scutes and Madagascar range.",
+    "behavior": "Radiated tortoises are active by day, grazing in the morning and late afternoon and sheltering under bushes in the midday heat. They are most active in the warm rainy season and become sluggish during the cool, dry austral winter. Individuals keep to modest home ranges of a few hectares. During courtship males bob their heads, sniff and follow females, and rival males use their gular projections to ram and try to overturn each other.",
+    "reproduction": "Mating peaks in the rainy season, and females dig flask-shaped nests in which they lay small clutches of about 3–12 eggs, up to three times a year. Incubation is long, typically around 5–8 months, and the sex of hatchlings is set by nest temperature. Females mature at roughly 15–20 years of age.",
+    "conservation": "Listed as Critically Endangered and on CITES Appendix I, the radiated tortoise has crashed from an estimated 12 million or so around 2000 to a fraction of that today, and models have warned it could vanish from the wild within decades. Poachers collect them by the thousands for meat sold in Madagascar and for the Asian pet trade, while charcoal production and farming destroy its spiny forest. Traditional taboos (fady) of the Mahafaly and Antandroy peoples once protected it locally, but outside collectors ignore them. The Turtle Survival Alliance and partners care for well over 20,000 confiscated tortoises in rescue centres in southern Madagascar, with the aim of returning them to protected forest.",
+    "weight": "Up to ~16 kg",
+    "population": "A few million; declining rapidly",
+    "clutch": "3–12 eggs, up to 3 clutches per year",
+    "dietItems": [
+      "Grasses",
+      "Fallen fruit",
+      "Succulents",
+      "Prickly pear",
+      "Herbs"
+    ],
+    "habitats": [
+      "Dry spiny forest",
+      "Coastal scrub",
+      "Sandy plains"
+    ],
+    "threats": [
+      "Poaching for meat",
+      "Illegal pet trade",
+      "Charcoal and farming",
+      "Habitat loss"
+    ]
+  },
+  "astrochelys-yniphora": {
+    "appearance": "A large, high-domed tortoise up to about 45 cm, with a golden to light brown carapace marked by deep growth rings and dark brown seams. Its most famous feature is the single gular scute under the chin, which projects forward and curves upward between the front legs like a plough blade. The projection is much longer in males, which are also larger than females. Hatchlings are plain yellowish-brown and only a few centimetres long.",
+    "behavior": "Ploughshare tortoises are active by day, mainly during the rainy season from about November to April, when fresh growth is available. In the dry season they spend long periods sheltering in bamboo thickets and scrub. Before mating, males fight intensely, using the ploughshare to shove rivals and lever them onto their backs, and courtship is itself rough and noisy. They graze on grasses and herbs and have even been seen eating dry dung of bushpigs and cattle.",
+    "reproduction": "Courtship and nesting coincide with the rains, and females lay up to about four clutches a season of roughly 1–7 eggs each. Incubation takes around 6–8 months, so hatchlings emerge with the following rains. Maturity probably takes 15–20 years.",
+    "conservation": "Critically Endangered and on CITES Appendix I, the ploughshare is confined to a few small patches of scrub around Baly Bay, now protected as Baly Bay National Park. Its wild numbers have been driven to perhaps a few hundred, possibly fewer than 100 mature adults, almost entirely by smuggling for collectors who pay tens of thousands of dollars per animal. Durrell Wildlife Conservation Trust's Project Angonoka has bred hundreds in captivity since 1986 and released young into the wild, while shell engraving and community patrols aim to make poaching worthless. In 2013, 54 ploughshares, perhaps a tenth of the wild population at the time, were seized from a single smuggler's bag in Bangkok.",
+    "weight": "10–19 kg",
+    "population": "Possibly fewer than 100 adults in the wild",
+    "clutch": "1–7 eggs, up to ~4 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Shrub leaves",
+      "Bamboo leaves",
+      "Dried dung"
+    ],
+    "habitats": [
+      "Bamboo scrub",
+      "Dry deciduous forest",
+      "Open grassland patches"
+    ],
+    "threats": [
+      "Smuggling for collectors",
+      "Bushfires",
+      "Habitat loss",
+      "Bushpigs eating eggs"
+    ]
+  },
+  "centrochelys-sulcata": {
+    "appearance": "A massive, sandy-coloured tortoise with a broad, flat-topped oval carapace up to 83 cm long, its scutes marked by deep growth rings. The front and rear edges of the shell are serrated, and the gular scutes under the chin are enlarged and forked, especially in males. Thick, yellowish skin covers the legs, and each thigh carries two or three large conical spurs that give the species its name. Males grow larger than females and have concave plastrons. It is told from the leopard tortoise by its plain, unspotted shell and flat top.",
+    "behavior": "African spurred tortoises cope with fierce heat by digging burrows that can run several metres into the ground, where temperature and humidity stay moderate. They are most active at dawn and dusk and during the short rainy season, retreating underground to aestivate through the hottest, driest months. They get much of their water from food but drink deeply when rain falls. Males are highly aggressive toward each other, ramming with their gular scutes and trying to flip rivals over.",
+    "reproduction": "Mating follows the rainy season, from roughly September to November, and females dig several nests over the following weeks. Each clutch usually holds 15–30 eggs, and a female may lay several clutches a year. Eggs incubate for about 3–4 months and hatch around the onset of the next rains, with sex determined by nest temperature. Wild animals probably take 10–15 years or more to mature.",
+    "conservation": "Listed as Endangered by the IUCN, wild sulcatas have disappeared from much of the Sahel and survive in fragmented, declining populations even as millions are bred as pets worldwide. Overgrazing and desertification strip away the grasses they need, and they are collected for food, traditional medicine and the pet trade. It is on CITES Appendix II, and in Senegal the Village des Tortues breeds and releases tortoises into the Ferlo reserves. Pet owners can help by never releasing unwanted animals and by buying only from captive breeders.",
+    "weight": "Males up to 100+ kg; females ~30–50 kg",
+    "population": "Unknown; fragmented and declining",
+    "clutch": "15–30 eggs, several clutches per year",
+    "dietItems": [
+      "Dry grasses",
+      "Succulents",
+      "Herbs",
+      "Shrub leaves"
+    ],
+    "habitats": [
+      "Arid savanna",
+      "Dry grassland",
+      "Sahara fringe",
+      "Deep burrows"
+    ],
+    "threats": [
+      "Overgrazing",
+      "Desertification",
+      "Collection for pets",
+      "Hunting for food and medicine",
+      "Habitat conversion"
+    ]
+  },
+  "chelonoidis-carbonarius": {
+    "appearance": "A medium-sized tortoise with an elongated, loaf-shaped black carapace that often narrows slightly at the sides in adults. Each scute has a paler yellowish or orange centre, and the head and legs are studded with red, orange or occasionally yellow scales. Males grow larger than females, with a deeply concave plastron, longer tails and a more pronounced 'waist'. It is told from the yellow-footed tortoise by its smaller size, redder limb scales and the slight pinch in the shell.",
+    "behavior": "Red-footed tortoises are active by day, especially in the mornings and after rain, and slow down during the dry season, sheltering in burrows, hollow logs and dense vegetation. They are opportunistic omnivores that track fruiting trees and also eat flowers, fungi, carrion and the occasional invertebrate. Individuals often rest close together and tolerate one another well. Males identify each other through a rapid, jerky head-bobbing exchange, and rival males may ram and try to flip one another.",
+    "reproduction": "Courting males follow females while bobbing their heads and making clucking calls. Females lay small clutches of about 2–15 eggs, usually around 5, several times a year, in shallow nests in leaf litter or soil. Incubation takes roughly 4–6 months. Maturity is linked to size and is reached when the shell is around 20 cm long.",
+    "conservation": "The red-footed tortoise has not been evaluated by the IUCN, but it is on CITES Appendix II and is declining in many areas. Across northern South America it is hunted for meat, and in parts of Venezuela and Colombia large numbers are eaten during Holy Week. Habitat loss to farming and the international pet trade add further pressure, though most pets are now captive-bred. Island populations introduced centuries ago are a reminder of how long people have moved this tortoise around.",
+    "weight": "Up to ~9 kg",
+    "population": "Unknown; widespread but declining locally",
+    "clutch": "2–15 eggs (usually ~5), several clutches per year",
+    "dietItems": [
+      "Fallen fruit",
+      "Flowers",
+      "Leaves",
+      "Fungi",
+      "Carrion",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Savanna",
+      "Dry forest",
+      "Forest edges",
+      "Gallery forest"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Habitat loss",
+      "Pet trade",
+      "Wildfires"
+    ]
+  },
+  "chelonoidis-denticulatus": {
+    "appearance": "A large forest tortoise with a long, high, somewhat flat-sided carapace, usually about 40 cm but occasionally reaching around 80 cm. The shell is brown to blackish with paler yellowish-brown scute centres, and the head and legs bear yellow to orange scales. Unlike the red-footed tortoise, its sides do not narrow into a waist, and its limb scales are yellow rather than red. Males have concave plastrons and longer tails, but females often grow larger.",
+    "behavior": "Yellow-footed tortoises live on the dim rainforest floor, spending much of their time resting under fallen trunks, roots and leaf litter. They are most active in the morning and after rain, and walk long distances between fruiting trees, where several tortoises may feed at once. Many swallowed seeds pass through intact, making the species an important seed disperser. Like red-foots, males identify one another by head-bobbing.",
+    "reproduction": "Breeding can occur year-round in the humid tropics. Females lay clutches of roughly 4–15 eggs, often in leaf litter rather than in deep nests, and may lay several times a year. Incubation lasts about 4–5 months, and age at maturity in the wild is not well known.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, the yellow-footed tortoise is one of the most heavily hunted reptiles in Amazonia. It is easy to carry and keeps alive for weeks, so it is widely traded as fresh meat in rural markets and cities. Deforestation for cattle ranching, soy and logging further shrinks its habitat. Well-enforced protected areas and indigenous territories hold its healthiest populations.",
+    "weight": "Typically 5–15 kg; rare giants much heavier",
+    "population": "Unknown; declining in hunted areas",
+    "clutch": "4–15 eggs, possibly several clutches per year",
+    "dietItems": [
+      "Fallen fruit",
+      "Leaves",
+      "Fungi",
+      "Flowers",
+      "Carrion"
+    ],
+    "habitats": [
+      "Tropical rainforest floor",
+      "Gallery forest",
+      "Forest clearings"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Deforestation",
+      "Wildlife trade"
+    ]
+  },
+  "chelonoidis-chilensis": {
+    "appearance": "The smallest South American tortoise, usually 20–30 cm long, with a yellowish-brown to dark brown carapace whose scutes have paler centres and distinct growth rings. The front legs are covered in large, pointed scales, and males have a forked gular projection under the chin. Unusually for a tortoise, females are larger than males. Southern animals in northern Patagonia tend to be bigger and darker than those of the Chaco.",
+    "behavior": "Chaco tortoises are active by day in the warm months and shelter from heat in shallow burrows or under thorny shrubs. In the cooler south of the range they hibernate through winter, something few tropical-origin tortoises do. They get much of their moisture from cactus pads and fruit. Males pursue and ram females and rivals during the breeding season.",
+    "reproduction": "Females lay small clutches of about 1–6 eggs in summer, roughly December to February. Incubation is long and highly variable, often lasting many months, and in the south eggs may overwinter before hatching. Age at maturity in the wild is poorly known.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, the Chaco tortoise was collected in huge numbers for the pet trade, and many thousands still circulate illegally within Argentina. Commercial export is now banned, and the species is protected throughout its range. Its habitat is under severe pressure, since the Gran Chaco has one of the highest deforestation rates on Earth as forest is cleared for soy and cattle. Rescue centres in Argentina receive large numbers of confiscated tortoises each year.",
+    "weight": "Usually 1–3 kg",
+    "population": "Unknown; declining",
+    "clutch": "1–6 eggs per clutch",
+    "dietItems": [
+      "Grasses",
+      "Cacti",
+      "Fruit",
+      "Herbs"
+    ],
+    "habitats": [
+      "Dry thorn scrub",
+      "Chaco woodland",
+      "Monte desert",
+      "Patagonian steppe"
+    ],
+    "threats": [
+      "Pet trade",
+      "Deforestation",
+      "Cattle grazing",
+      "Wildfires"
+    ]
+  },
+  "chelonoidis-becki": {
+    "appearance": "A medium-large Galápagos giant whose dark, fairly thin shell ranges from a moderately saddleback form to an intermediate dome, with the front edge raised above the neck. Like all Galápagos tortoises it lacks a nuchal scute over the neck. Males reach about 1 m and are much bigger than females, with longer tails and concave plastrons. Because many Wolf tortoises are hybrids, shell shapes on the volcano are unusually varied, and some animals look strikingly like the extinct Pinta or Floreana saddlebacks.",
+    "behavior": "Wolf Volcano tortoises live on the dry northern and western slopes of Isabela's highest volcano, moving seasonally between scrubby lowlands and slightly moister upper slopes as vegetation greens and dies back. They spend cool nights and hot middays resting in hollows or under shrubs, and feed on grasses, shrubs, cactus and fruit. Like other Galápagos giants they stretch their necks upright to let finches pick ticks from their skin. Their rugged home is reached by researchers only on long expeditions.",
+    "reproduction": "Little has been recorded about nesting on Volcán Wolf itself, but females, like other intermediate-shelled Galápagos tortoises, dig nests in soft lowland soil and lay small clutches of roughly 4–10 eggs. Incubation lasts around 4–8 months and, as in other Galápagos tortoises, warmer nests produce females. Maturity probably comes at about 20–25 years.",
+    "conservation": "Listed as Vulnerable, with a population of roughly 1,000–2,000, the Wolf tortoise is valued as much for its genes as for its numbers. Since 2008, studies have found tortoises here carrying ancestry from the extinct Pinta and Floreana species, likely descendants of animals jettisoned in Banks Bay by 19th-century ships. In 2015 a Galápagos National Park and Galápagos Conservancy expedition brought 32 such tortoises to Santa Cruz to found a breeding programme for the lost Floreana lineage. Like all Galápagos tortoises it is on CITES Appendix I, and the eradication of goats from northern Isabela in 2006 helped its habitat recover.",
+    "weight": "Males est. up to ~150 kg; females much smaller",
+    "population": "~1,000–2,000",
+    "clutch": "~4–10 eggs (est.), up to several clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads",
+      "Fruit"
+    ],
+    "habitats": [
+      "Dry volcanic slopes",
+      "Lowland scrub",
+      "Upper-slope grassland"
+    ],
+    "threats": [
+      "Introduced rats",
+      "Fire ants",
+      "Past feral goats",
+      "Volcanic eruptions",
+      "Small isolated range"
+    ]
+  },
+  "chelonoidis-chathamensis": {
+    "appearance": "A Galápagos giant with a somewhat flattened, intermediate shell, neither fully domed nor saddlebacked, with the front edge slightly raised. Males reach about 1 m and are far larger than females, with long, thick tails. The shell is dark grey-brown to black and, like other Galápagos tortoises, has no nuchal scute. Juveniles have paler scute centres that darken with age.",
+    "behavior": "San Cristóbal tortoises live in the arid northeast of the island, where they graze and browse among dry scrub and transition forest. They are most active in the warm, wet season, when plants flush green after rain, and spend much of the cool garúa season resting. They often wallow in seasonal pools and mud, which helps them cool down and keeps biting insects off. Fallen fruit, including that of introduced plants, is eagerly eaten.",
+    "reproduction": "Females dig nests in open, sun-warmed soil of the dry lowlands and lay clutches of up to about 10 eggs, sometimes more than once a season. Eggs incubate for roughly 4–8 months, and nest temperature sets the sex of the young. Juveniles grow slowly and mature at about 20–25 years.",
+    "conservation": "Listed as Endangered, the San Cristóbal tortoise was wiped out from the southwest of its island, the first in the Galápagos to be permanently settled, by hunting, farming and introduced animals. The surviving northeastern population has recovered to several thousand under protection by the Galápagos National Park. The Galapaguera de Cerro Colorado breeding centre raises young tortoises and educates visitors and residents. Continuing threats include introduced rats, feral cats and dogs, fire ants and invasive plants such as blackberry, and the species is on CITES Appendix I.",
+    "weight": "Males est. up to ~150–200 kg; females much smaller",
+    "population": "Several thousand; increasing",
+    "clutch": "Up to ~10 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Dry lowland scrub",
+      "Transition forest",
+      "Seasonal pools"
+    ],
+    "threats": [
+      "Introduced rats",
+      "Feral cats and dogs",
+      "Fire ants",
+      "Invasive plants",
+      "Farmland expansion"
+    ]
+  },
+  "chelonoidis-darwini": {
+    "appearance": "A Galápagos giant with an intermediate shell, moderately domed but somewhat raised at the front, which lets it reach a little higher than the fully domed species. Large males reach about 1 m in length; females are much smaller with shorter tails. The shell is dull black to dark brown and lacks a nuchal scute. Young Santiago tortoises are dark with lighter areas at the centre of each scute.",
+    "behavior": "Santiago tortoises range from the dry lowlands up into the humid highlands, shifting seasonally to follow the best grazing. They spend the cool garúa season more in the moist uplands and drop down to the lowlands when the rains arrive. Like other Galápagos giants they bask in the morning, rest during the heat of the day and drink from rain pools when available. Darwin himself watched them on Santiago and noted how they walked to springs to drink.",
+    "reproduction": "Females travel to dry lowland areas to nest, digging deep flask-shaped holes with their hind feet and laying clutches of up to about 10–15 eggs. Incubation takes roughly 4–8 months, and warmer nests produce more females. For decades feral pigs dug up almost every nest, so eggs were collected and raised at the Charles Darwin Research Station before release. Maturity takes about 20–25 years.",
+    "conservation": "Listed as Critically Endangered, the Santiago tortoise came close to disappearing as feral pigs destroyed its nests and goats stripped its vegetation. Pigs were finally eradicated in 2000 after a 30-year campaign, and some 80,000 goats were removed by 2006 as part of Project Isabela, one of the largest island restorations ever attempted. Head-started juveniles have been returned to the island, and the population now numbers roughly a thousand and is slowly growing. The species is on CITES Appendix I and fully protected within Galápagos National Park.",
+    "weight": "Males est. up to ~150–200 kg; females much smaller",
+    "population": "Roughly 1,000; slowly recovering",
+    "clutch": "Up to ~10–15 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads",
+      "Fruit",
+      "Sedges"
+    ],
+    "habitats": [
+      "Dry lowlands",
+      "Transition zone",
+      "Humid highlands"
+    ],
+    "threats": [
+      "Past feral pigs and goats",
+      "Introduced rats",
+      "Historic whaling harvest",
+      "Invasive plants"
+    ]
+  },
+  "chelonoidis-donfaustoi": {
+    "appearance": "A large Galápagos tortoise with a domed to slightly intermediate shell, lower and less rounded at the front than its western Santa Cruz neighbour. Big males approach 1 m in shell length. Outwardly it is very hard to tell from the western Santa Cruz tortoise, and DNA rather than appearance was what revealed it as a separate species. As in all Galápagos tortoises, there is no nuchal scute.",
+    "behavior": "Eastern Santa Cruz tortoises live in a small area of dry lowland and transition forest around Cerro Fatal, where they graze and browse on grasses, shrubs, cactus and fallen fruit. Their habitat is drier and less varied than the highland pastures used by western Santa Cruz tortoises. Their seasonal movements and behaviour have been studied far less than those of their famous neighbours. They are slow, solitary foragers that rest in the shade during the heat of the day.",
+    "reproduction": "Detailed nesting studies specific to this species are lacking. Females are thought to nest in open lowland soil like other domed Galápagos tortoises, laying clutches of roughly 5–15 eggs that incubate for several months, with temperature determining sex. Maturity probably comes at about 20–25 years.",
+    "conservation": "Described in 2015 and listed as Critically Endangered, this is one of the smallest populations of Galápagos tortoises, numbering only around 250 animals. Its home has been altered by past hunting, introduced rats and other mammals, and nearby human activity on Santa Cruz, the most populated island. Recognising it as a species means it can now be managed separately, protecting its unique genetic lineage. It honours ranger Fausto Llerena, and like other Galápagos tortoises it is on CITES Appendix I.",
+    "weight": "Males est. up to ~200 kg; females much smaller",
+    "population": "~250",
+    "clutch": "~5–15 eggs (est.)",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Dry lowland forest",
+      "Transition forest",
+      "Open scrub"
+    ],
+    "threats": [
+      "Tiny range",
+      "Introduced rats",
+      "Human disturbance",
+      "Invasive plants"
+    ]
+  },
+  "chelonoidis-duncanensis": {
+    "appearance": "One of the smallest Galápagos giants, with a thin, saddleback-shaped shell rising high above the neck, reaching only about 75 cm in large males. The long neck and slender legs reflect a life of reaching up to cactus pads and shrubs. The shell is dark brown to black, and males are noticeably larger than females, with longer tails. Young tortoises are lighter and more rounded than adults.",
+    "behavior": "Pinzón tortoises live on a small, arid island of only about 18 square kilometres, covered in lava, dry scrub and giant Opuntia cactus. They feed heavily on fallen cactus pads and fruit, which also supply much of their water. They are active mostly in the cooler hours and rest in shade during the heat. Because the island is so dry, adults move relatively little and stay near reliable food plants.",
+    "reproduction": "Females lay small clutches, typically of about 3–8 eggs, in nests dug in pockets of soil among the lava. Incubation lasts roughly 4–8 months, with warmer nests producing females. For more than a century almost no hatchlings survived because introduced black rats ate them, until rats were eradicated in 2012; young tortoises take about 20–25 years to mature.",
+    "conservation": "Listed as Vulnerable, the Pinzón tortoise was reduced to perhaps 100–200 ageing adults that had not successfully reproduced in the wild for over 100 years. From 1965 the Charles Darwin Research Station collected its eggs, raised the young until they were too big for rats to eat and returned hundreds to the island. In 2012 the Galápagos National Park and partners eradicated rats from Pinzón using aerial bait drops, and wild-born hatchlings were finally recorded in 2014. Its story is one of the clearest demonstrations that removing invasive predators can rescue an island species, and it is on CITES Appendix I.",
+    "weight": "Males est. ~50–80 kg; females smaller",
+    "population": "Several hundred; recovering",
+    "clutch": "~3–8 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Cactus pads",
+      "Cactus fruit",
+      "Grasses",
+      "Shrubs"
+    ],
+    "habitats": [
+      "Arid lava scrub",
+      "Opuntia cactus forest",
+      "Small volcanic island"
+    ],
+    "threats": [
+      "Introduced black rats",
+      "Historic whaling harvest",
+      "Drought",
+      "Tiny island range"
+    ]
+  },
+  "chelonoidis-guntheri": {
+    "appearance": "A large domed Galápagos tortoise with a relatively low, broad and flattened dome, reaching about 1.1 m in big males. The shell is black to dark brown and lacks a nuchal scute. Males are much heavier than females, with longer tails and more concave plastrons. Its flattened profile helps distinguish it from the more rounded Alcedo and Cerro Azul tortoises on neighbouring volcanoes.",
+    "behavior": "Sierra Negra tortoises range from the arid coastal lowlands of southern Isabela up the huge volcano to its humid highland slopes. Like other domed species they migrate seasonally, moving upslope in the dry season to reach greener vegetation and descending to nest in the lowlands. They graze grasses and shrubs, browse fruit, and wallow in rain pools. Much of their range now borders farmland around Puerto Villamil and the highland villages.",
+    "reproduction": "Females nest in the dry lowlands, laying clutches of roughly 5–15 eggs in holes dug with their hind feet, then sealing them with a plug of soil and urine-softened mud. Incubation takes roughly 4–8 months, with temperature deciding sex. Introduced pigs, rats and dogs have long preyed on nests and hatchlings. Maturity comes at about 20–25 years.",
+    "conservation": "Listed as Critically Endangered, the Sierra Negra tortoise suffered heavily from hunting by settlers on southern Isabela well into the 20th century, including for meat and oil, and from introduced animals that ate eggs and young. Its population now numbers in the hundreds and is supported by the Arnaldo Tupiza breeding centre near Puerto Villamil, which raises young for release. Remaining threats include feral animals, poaching, farmland encroachment and eruptions such as that of 2018. It is protected within Galápagos National Park and on CITES Appendix I.",
+    "weight": "Males est. up to ~200+ kg; females much smaller",
+    "population": "Several hundred",
+    "clutch": "~5–15 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads",
+      "Fruit"
+    ],
+    "habitats": [
+      "Dry coastal lowlands",
+      "Volcanic slopes",
+      "Humid highlands"
+    ],
+    "threats": [
+      "Historic hunting",
+      "Feral pigs and dogs",
+      "Introduced rats",
+      "Poaching",
+      "Volcanic eruptions"
+    ]
+  },
+  "chelonoidis-hoodensis": {
+    "appearance": "A small, classic saddleback with a thin shell that rises steeply at the front into a high arch above the neck, reaching about 80 cm in males. The long neck and long front legs allow it to reach upward with remarkable flexibility. The shell is dark brown to black, and males are larger than females, with longer tails. Young tortoises have a more rounded shell that develops its saddle shape as they grow.",
+    "behavior": "Española tortoises live on one of the oldest, driest islands in the archipelago, among scrub and tree-sized Opuntia cactus. Their saddleback shell lets them stretch their necks almost vertically to reach cactus pads, and males use the same posture in dominance contests, gaping and stretching up to see which can raise its head highest. They obtain much of their moisture from cactus and rarely find standing water. Activity peaks in the warm wet season.",
+    "reproduction": "Females lay small clutches, typically of about 2–10 eggs, in nests dug in the island's thin soils, and eggs incubate for around 4–8 months, with warmer nests producing females. Since the late 1960s eggs and young have been raised at the breeding centre on Santa Cruz, but wild-hatched young have also been found on Española since the 1990s, showing the population can sustain itself. Maturity takes about 20–25 years.",
+    "conservation": "Listed as Critically Endangered, the Española tortoise was reduced by whalers and feral goats to just 14 animals, 12 females and 2 males, which were taken into captivity between 1963 and 1974. Joined in 1976 by a male called Diego from the San Diego Zoo, the group produced over 2,000 young, and goats were removed from the island by 1978. In 2020, with more than 2,000 tortoises living on Española, the Galápagos National Park ended the captive breeding programme and returned the founders to the island. The recovering tortoises are now helping to restore Española's cactus forest, and the species is on CITES Appendix I.",
+    "weight": "Males est. ~50–80 kg; females smaller",
+    "population": "~2,000+ (from 14 in the 1960s)",
+    "clutch": "~2–10 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Cactus pads",
+      "Cactus fruit",
+      "Grasses",
+      "Shrubs"
+    ],
+    "habitats": [
+      "Arid lowland scrub",
+      "Opuntia cactus forest",
+      "Small volcanic island"
+    ],
+    "threats": [
+      "Historic whaling harvest",
+      "Past feral goats",
+      "Drought",
+      "Low genetic diversity"
+    ]
+  },
+  "chelonoidis-microphyes": {
+    "appearance": "One of the smaller Galápagos giants, with a somewhat thin, intermediate shell that is raised at the front but not fully saddlebacked, reaching around 80 cm in large males. The dark brown shell often shows prominent growth rings. Males are larger than females, with longer tails and concave plastrons. Its modest size is reflected in its scientific name, which means 'small in growth'.",
+    "behavior": "Volcán Darwin tortoises live on the dry western and southern slopes of their volcano, feeding on grasses, shrubs and cactus. They are most active after the wet-season rains, when vegetation grows quickly, and rest through the hot middays in the shade of shrubs. They make modest seasonal movements up and down the slope, though their dry volcano offers less highland grazing than larger neighbours. Like other Galápagos giants they allow finches and mockingbirds to pick parasites from their skin.",
+    "reproduction": "Nesting has been little studied on Volcán Darwin, but females are thought to lay small clutches of about 4–10 eggs in the lower dry zone, as other intermediate-shelled tortoises do. Incubation lasts several months, warmer nests produce females, and maturity probably takes 20–25 years.",
+    "conservation": "Listed as Endangered, the Volcán Darwin tortoise was heavily harvested by 19th-century whalers and later suffered as feral goats spread across northern Isabela and destroyed vegetation. Since goats were eradicated in 2006, its habitat has recovered and its population of several hundred to about a thousand appears stable. It remains vulnerable because it lives on a single volcano with a small range. It is protected within Galápagos National Park and listed on CITES Appendix I.",
+    "weight": "Males est. ~60–100 kg; females smaller",
+    "population": "Several hundred to ~1,000; stable",
+    "clutch": "~4–10 eggs (est.)",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads"
+    ],
+    "habitats": [
+      "Dry volcanic slopes",
+      "Lava scrub",
+      "Open grassland"
+    ],
+    "threats": [
+      "Historic whaling harvest",
+      "Past feral goats",
+      "Volcanic eruptions",
+      "Small range"
+    ]
+  },
+  "chelonoidis-phantasticus": {
+    "appearance": "The only known male, collected in 1906, has a spectacularly flared saddleback shell, with the front edge sweeping steeply upward and the side margins flaring outward, reaching close to 90 cm. The female found in 2019, nicknamed Fernanda, is much smaller and rounder, likely because she was stunted by living on scarce vegetation for a long time. Both have dark, thin shells and long necks typical of saddleback forms. With only two confirmed individuals, the species' normal range of variation is unknown.",
+    "behavior": "Almost nothing is known of its natural behaviour. Fernandina is one of the most volcanically active islands on Earth, with sparse vegetation patches among vast lava fields, and the species presumably fed on grasses, shrubs and cactus there. Fernanda was found in an isolated patch of vegetation cut off by lava flows. Since 2019 she has lived at the Galápagos National Park's breeding centre on Santa Cruz.",
+    "reproduction": "Breeding in the wild has never been observed. As a saddleback, females presumably laid small clutches of only a few eggs, but no nests or hatchlings have ever been documented. Unless another individual of the opposite sex is found, Fernanda cannot breed within her own species.",
+    "conservation": "Listed as Critically Endangered (Possibly Extinct in the wild), the Fernandina tortoise was thought lost for more than a century after scientist Rollo Beck collected a single male in 1906. In 2019 a Galápagos National Park and Galápagos Conservancy expedition found an elderly female, and in 2021 genetic analysis confirmed she belongs to the same species. Tracks and droppings found on later expeditions suggest a few more may survive. Lava flows rather than people are thought to have driven its decline, though like all Galápagos tortoises it is on CITES Appendix I.",
+    "weight": "Unknown; males probably ~50–100 kg",
+    "population": "Known from 2 individuals; a few more may survive",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads"
+    ],
+    "habitats": [
+      "Lava fields",
+      "Isolated vegetation patches",
+      "Volcanic island slopes"
+    ],
+    "threats": [
+      "Lava flows",
+      "Extremely small population",
+      "Inability to find mates"
+    ]
+  },
+  "chelonoidis-porteri": {
+    "appearance": "One of the largest Galápagos tortoises, with a massive, high-domed shell up to about 1.3 m long, and males that can weigh 250 kg or more. The shell is dark grey-brown to black and lacks a nuchal scute. Males are much larger than females, with long, thick tails and concave plastrons. Its huge, rounded dome distinguishes it from the saddlebacks of the drier islands.",
+    "behavior": "Western Santa Cruz tortoises are famous for seasonal migrations tracked by GPS: big adults move up to about 10 km from the lowlands into the lush, misty highlands during the cool, dry season and return in the warm, wet season when lowland plants flourish. They follow the same routes year after year, often along tortoise trails worn into the landscape. In the highlands they graze among farm pastures and wallow in muddy ponds, and they readily eat introduced fruit such as guava, dispersing its seeds. They spend long periods resting and digesting.",
+    "reproduction": "Females migrate down to the arid lowlands to nest, digging deep holes with their hind feet and laying clutches of about 5–16 eggs, sometimes several times a season. Eggs incubate for roughly 4–8 months, and warmer nests produce more females. Hatchlings weigh only about 70–80 g and take 20–25 years to reach maturity.",
+    "conservation": "Listed as Critically Endangered, the western Santa Cruz tortoise was heavily exploited by whalers and settlers, but its population of several thousand is now one of the largest remaining. It increasingly shares its migratory routes with farms, fences and roads, which can block movement and cause vehicle collisions. Projects such as the Galápagos Tortoise Movement Ecology Programme work with farmers to keep migratory corridors open. The species is protected in Galápagos National Park and on CITES Appendix I, and is the tortoise most visitors see at El Chato and the Charles Darwin Research Station.",
+    "weight": "Males up to 250+ kg; females ~100 kg or less",
+    "population": "Several thousand",
+    "clutch": "~5–16 eggs, 1–4 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Leaves",
+      "Fruit",
+      "Guava",
+      "Cactus pads"
+    ],
+    "habitats": [
+      "Humid highland pastures",
+      "Highland forest",
+      "Dry lowlands",
+      "Muddy ponds"
+    ],
+    "threats": [
+      "Farmland fencing",
+      "Road traffic",
+      "Introduced rats",
+      "Fire ants",
+      "Invasive plants"
+    ]
+  },
+  "chelonoidis-vandenburghi": {
+    "appearance": "A large, domed Galápagos tortoise reaching about 1.2 m, with a dark grey to black shell. Males are much bigger than females, with longer tails and concave plastrons. Like all Galápagos tortoises it lacks a nuchal scute. Its rounded dome is typical of species living in moister highland habitats.",
+    "behavior": "Alcedo tortoises are best known for gathering in the volcano's caldera during the cool garúa season, when fog drip feeds pools and mud wallows. Dozens sometimes wallow together for hours, which may help regulate temperature and deter parasites. They move seasonally between the rim, caldera floor and lower slopes, following plant growth. They graze on grasses and sedges and browse shrubs and cactus.",
+    "reproduction": "Females travel to lower, sunnier ground to nest, laying clutches of about 5–15 eggs in holes they dig with their hind feet. Incubation takes roughly 4–8 months, and nest temperature determines sex. As in other large domed Galápagos tortoises, maturity comes at around 20–25 years.",
+    "conservation": "Listed as Vulnerable, the Alcedo tortoise holds the largest surviving wild population of any Galápagos tortoise, estimated at several thousand animals. Its rugged volcano kept many whalers away, but in the 1980s and 1990s feral goats exploded on northern Isabela and stripped Alcedo's vegetation. Project Isabela removed the goats by 2006, allowing plant communities to recover. The species is protected within Galápagos National Park and listed on CITES Appendix I.",
+    "weight": "Males est. up to ~200+ kg; females much smaller",
+    "population": "Several thousand; largest wild population",
+    "clutch": "~5–15 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Sedges",
+      "Shrubs",
+      "Cactus pads"
+    ],
+    "habitats": [
+      "Volcanic slopes",
+      "Caldera floor",
+      "Seasonal pools",
+      "Mud wallows"
+    ],
+    "threats": [
+      "Past feral goats",
+      "Volcanic eruptions",
+      "Introduced rats",
+      "Climate change"
+    ]
+  },
+  "chelonoidis-vicina": {
+    "appearance": "A large domed Galápagos tortoise up to about 1.1 m long, with a broad, dark shell. Males are much bigger than females, with long tails and concave plastrons. As with all Galápagos tortoises, there is no nuchal scute. Shells of Cerro Azul tortoises can be somewhat variable, ranging toward a flatter dome in some individuals.",
+    "behavior": "Cerro Azul tortoises live on the slopes of one of the youngest and most active volcanoes in the archipelago, ranging from arid lowlands into moist upland vegetation. They move seasonally to follow the best grazing, as other domed species do. Their habitat is frequently reshaped by lava flows, which can trap or kill tortoises and divide populations. They feed mainly on grasses, shrubs and cactus.",
+    "reproduction": "Females nest in open soil in the lower slopes, laying clutches of about 5–15 eggs that incubate for several months, with warmer nests producing females. Introduced pigs and rats have historically destroyed many nests. Maturity probably takes about 20–25 years.",
+    "conservation": "Listed as Endangered, the Cerro Azul tortoise was heavily exploited by whalers and settlers, and has faced feral goats, pigs, rats and poaching for meat. Lava flows are an added danger: during the 1998 eruption park staff airlifted tortoises away from advancing lava. Its population is estimated at a few thousand and benefits from feral animal control on southern Isabela and the breeding centre at Puerto Villamil. It is protected in Galápagos National Park and listed on CITES Appendix I.",
+    "weight": "Males est. up to ~200 kg; females much smaller",
+    "population": "A few thousand (est.)",
+    "clutch": "~5–15 eggs, 1–3 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Shrubs",
+      "Cactus pads",
+      "Fruit"
+    ],
+    "habitats": [
+      "Arid volcanic slopes",
+      "Moist highlands",
+      "Lava fields"
+    ],
+    "threats": [
+      "Volcanic eruptions",
+      "Poaching",
+      "Feral pigs and goats",
+      "Introduced rats"
+    ]
+  },
+  "chelonoidis-abingdonii": {
+    "appearance": "A medium-sized saddleback with a thin, brownish-black shell that rose high above the neck, reaching about 1 m in males. Lonesome George, the last known individual, had a long neck and long legs adapted for reaching cactus and shrubs. Like other Galápagos tortoises it lacked a nuchal scute. Females were smaller than males, but no female was ever seen alive in modern times.",
+    "behavior": "Pinta tortoises lived on a dry island of scrub and Opuntia cactus, browsing pads and shrubs with outstretched necks. Little was recorded about their behaviour before they were wiped out. In captivity Lonesome George was a placid, slow animal with marked routines. He showed little interest in the females of related species placed with him for decades.",
+    "reproduction": "Breeding in the wild was never studied. As a saddleback, females probably laid small clutches of only a few eggs in the island's thin soils. In 2008 and 2009 females housed with Lonesome George laid eggs, but none hatched.",
+    "conservation": "Whalers and sealers took thousands of Pinta tortoises in the 19th century, and goats released on Pinta in 1959 multiplied into tens of thousands, stripping the island bare. When József Vágvölgyi found a lone male in 1971, he was taken into captivity at the Charles Darwin Research Station, where, as Lonesome George, he became a worldwide symbol of extinction until his death on 24 June 2012. Goats were removed from Pinta by the early 2000s, and in 2010 sterilised hybrid tortoises were released to restore grazing. Tortoises with partial Pinta ancestry found on Volcán Wolf may one day allow a tortoise of near-Pinta lineage to be bred and returned.",
+    "weight": "Lonesome George weighed ~88 kg",
+    "population": "Extinct (last individual died 2012)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Cactus pads",
+      "Grasses",
+      "Shrubs"
+    ],
+    "habitats": [
+      "Arid lowland scrub",
+      "Opuntia cactus forest",
+      "Small volcanic island"
+    ],
+    "threats": [
+      "Whaling harvest",
+      "Introduced goats",
+      "Habitat destruction"
+    ]
+  },
+  "chelonoidis-niger": {
+    "appearance": "A saddleback with a thin, high-fronted shell about 1 m long, known today mainly from a few museum specimens and bones from Floreana's caves. Its shape resembled that of other saddlebacked tortoises from dry islands, with a long neck and limbs for reaching vegetation. Males were larger than females, with longer tails. Ancient DNA from these bones confirmed it as a distinct lineage, and the same genetic signature was later found in living tortoises on Volcán Wolf.",
+    "behavior": "The Floreana tortoise lived in dry lowland scrub and cactus forest, where it fed on Opuntia pads, grasses and shrubs. Little was recorded about its behaviour, because it was already scarce when Darwin visited Floreana in 1835. It was on Floreana that the island's vice-governor, Nicholas Lawson, told Darwin he could tell which island a tortoise came from by its shell shape. That remark later became one of the seeds of Darwin's thinking on how species diverge on islands.",
+    "reproduction": "Its breeding was never studied. Like other saddlebacks, females probably laid small clutches of only a few eggs in soil pockets among the lava.",
+    "conservation": "The Floreana tortoise was among the first Galápagos tortoises lost, killed in their thousands by whalers who stacked them alive in ships' holds as fresh meat, and by settlers who arrived in 1832 with pigs, dogs and goats. It had disappeared by around 1850, just 15 years or so after Darwin's visit. Genetic studies since 2008 have found Floreana ancestry in tortoises on Volcán Wolf, and a captive breeding programme on Santa Cruz has bred young of largely Floreana lineage. With invasive rats and cats being cleared from Floreana, those tortoises have begun to be returned, showing how DNA can help restore an extinct species' role.",
+    "weight": "Unknown; probably ~50–100 kg",
+    "population": "Extinct (c. 1850)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Cactus pads",
+      "Grasses",
+      "Shrubs"
+    ],
+    "habitats": [
+      "Dry lowland scrub",
+      "Cactus forest",
+      "Highland springs"
+    ],
+    "threats": [
+      "Whaling harvest",
+      "Settler hunting",
+      "Introduced pigs and dogs",
+      "Introduced goats"
+    ]
+  },
+  "cylindraspis-inepta": {
+    "appearance": "A large saddle-backed tortoise of Mauritius, with a carapace probably 70 cm to 1 m long, known from bones and shell fragments. Like other Mascarene tortoises, its shell was remarkably thin and light, an armour it hardly needed on an island without native land predators. Cylindraspis was an ancient lineage found nowhere but the Mascarenes, unrelated to the giants of Aldabra or Galápagos. It is distinguished from the other Mauritian species by its raised, saddle-shaped front shell edge.",
+    "behavior": "Little direct observation survives, but early accounts of Mauritian tortoises describe them as abundant and slow, browsing on bushes and low branches and eating fallen fruit in dry lowland forest. Without native predators, adults had little reason to fear people, which made them easy to collect. They likely played a major role in shaping Mauritius's lowland vegetation and dispersing seeds.",
+    "reproduction": "Nothing was recorded about its breeding. Like other giant tortoises, females presumably dug nests in soft soil and laid clutches of eggs that took months to hatch.",
+    "conservation": "This species shared Mauritius with the dodo and vanished soon after people settled. Dutch colonists from 1638 and the French after 1715 harvested tortoises in large numbers, while introduced pigs, rats and crab-eating macaques destroyed eggs and young. It was extinct by about 1735. Its loss removed the island's main large herbivore, and today Aldabra giant tortoises are introduced to protected islets such as Île aux Aigrettes to restore that role.",
+    "weight": "Unknown",
+    "population": "Extinct (c. 1735)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Fruit",
+      "Low vegetation",
+      "Grasses"
+    ],
+    "habitats": [
+      "Dry lowland forest",
+      "Coastal plains"
+    ],
+    "threats": [
+      "Hunting by sailors and settlers",
+      "Introduced pigs",
+      "Introduced rats",
+      "Introduced macaques"
+    ]
+  },
+  "cylindraspis-triserrata": {
+    "appearance": "A large Mauritian tortoise with a domed shell, unlike its saddle-backed relative, reaching roughly 1 m in length. Like all Cylindraspis, its shell was thin and light, offering little armour. It is known from abundant bones, especially from the Mare aux Songes marsh. The domed shell distinguishes it from the saddle-backed C. inepta.",
+    "behavior": "Its behaviour was not recorded, but it likely grazed and browsed on low vegetation and fallen fruit in lowland forest and marsh edges. Early visitors to Mauritius described tortoises occurring in large numbers. Being unafraid and without predators, they were easy prey for people.",
+    "reproduction": "No observations of breeding survive. Females presumably nested in soft soil like other giant tortoises.",
+    "conservation": "The flat-shelled tortoise vanished from Mauritius within roughly a century of human settlement, gone by about 1735. Sailors and colonists collected tortoises for food in huge quantities, while introduced pigs, rats and macaques ate eggs and hatchlings. Excavations in the Mare aux Songes marsh have revealed vast numbers of its bones alongside those of the dodo, showing how abundant it once was. Its extinction illustrates how quickly predator-naive island species can collapse once humans and invasive mammals arrive.",
+    "weight": "Unknown",
+    "population": "Extinct (c. 1735)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Fruit",
+      "Ground vegetation",
+      "Grasses"
+    ],
+    "habitats": [
+      "Lowland forest",
+      "Marsh margins",
+      "Coastal plains"
+    ],
+    "threats": [
+      "Hunting by sailors and settlers",
+      "Introduced pigs",
+      "Introduced rats",
+      "Introduced macaques"
+    ]
+  },
+  "cylindraspis-indica": {
+    "appearance": "Réunion's giant tortoise had a domed shell up to roughly 1 m or more, quite variable in shape from individual to individual. Like other Mascarene tortoises, its shell was thin and lightweight. It is known from bones, shell fragments and a small number of museum specimens. Early descriptions mention both low and higher-domed shells.",
+    "behavior": "Early visitors described Réunion tortoises gathering in large herds along the coast, grazing and browsing on grasses, leaves and fruit. They were slow and unafraid of humans. As coastal herds were harvested, the last survivors lingered in the rugged interior.",
+    "reproduction": "Nothing was recorded about its breeding. It presumably nested in soft soil like other giant tortoises.",
+    "conservation": "Settlers on Réunion ate the tortoises, shipped them by the thousands as provisions, and introduced pigs that destroyed eggs and young. Coastal populations vanished first, while tortoises lingered in the remote interior, finally disappearing around 1840. It was the last Cylindraspis species to survive. Its fate shows how even species that once seemed inexhaustible can be driven to extinction by harvesting and invasive animals.",
+    "weight": "Unknown",
+    "population": "Extinct (c. 1840)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Grasses",
+      "Fruit"
+    ],
+    "habitats": [
+      "Coastal lowlands",
+      "Forested uplands",
+      "Rugged interior"
+    ],
+    "threats": [
+      "Hunting by settlers",
+      "Harvest for ship provisions",
+      "Introduced pigs"
+    ]
+  },
+  "cylindraspis-peltastes": {
+    "appearance": "The smaller of Rodrigues' two tortoises, with a rounded domed shell probably up to about 40–50 cm long. Its shell was thin and light, like those of all Mascarene tortoises. It is known from bones and shell fragments found in caves and sediments on Rodrigues. Its domed shape set it apart from the saddleback C. vosmaeri.",
+    "behavior": "François Leguat, who lived on Rodrigues from 1691 to 1693, described tortoises in herds of 2,000–3,000 that grazed and rested together in the shade. This species likely grazed low vegetation and fallen fruit while its saddleback relative browsed higher. Without predators, adults were remarkably tame.",
+    "reproduction": "No direct observations of breeding exist. Females presumably dug nests in soil and laid clutches of eggs, as other giant tortoises do.",
+    "conservation": "In the 18th century, ships stopping at Rodrigues took tens of thousands of tortoises, keeping them alive in their holds as fresh meat for voyages and for the population of Mauritius. The domed Rodrigues tortoise was extinct by about 1795. Its loss transformed the island's ecology. Today the François Leguat Giant Tortoise and Cave Reserve on Rodrigues keeps Aldabra and radiated tortoises to recreate some of the grazing and seed-dispersal role these tortoises once filled.",
+    "weight": "Unknown",
+    "population": "Extinct (c. 1795)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Low vegetation",
+      "Grasses",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Dry lowland forest",
+      "Open grassland"
+    ],
+    "threats": [
+      "Harvest for ship provisions",
+      "Introduced predators",
+      "Habitat destruction"
+    ]
+  },
+  "cylindraspis-vosmaeri": {
+    "appearance": "A tall saddleback tortoise up to about 85 cm, with a shell sharply raised at the front and a very long neck. The shell was thin and light like those of other Mascarene tortoises. Its shape closely resembled that of the Galápagos saddlebacks, an example of convergent evolution. It is known from bones and shells collected on Rodrigues.",
+    "behavior": "This tortoise likely browsed shrubs and low tree branches, stretching its long neck upward thanks to its raised shell, while the domed C. peltastes grazed near the ground. Leguat described large herds of tortoises on Rodrigues, and this species was likely among them. Being unafraid of humans made it easy to collect.",
+    "reproduction": "Nothing was recorded about its breeding. Females presumably dug nests in soil like other giant tortoises.",
+    "conservation": "The saddle-backed Rodrigues tortoise was harvested to extinction in the 18th century, as ships collected tortoises by the tens of thousands for food. Some were transported to Mauritius, which had already lost its own tortoises. It was gone by about 1795. Its story shows how unsustainable harvesting can erase even abundant island species within a few generations.",
+    "weight": "Unknown",
+    "population": "Extinct (c. 1795)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Shrub browse",
+      "Low tree leaves",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Dry forest",
+      "Scrub"
+    ],
+    "threats": [
+      "Harvest for ship provisions",
+      "Introduced predators",
+      "Habitat destruction"
+    ]
+  },
+  "aldabrachelys-abrupta": {
+    "appearance": "A giant tortoise with a high, rounded dome up to about 1.2 m long, closely resembling its living relative, the Aldabra giant tortoise. It is known from subfossil shells and bones dug from marsh and cave deposits in Madagascar. Its high dome distinguishes it at a glance from the broad, flat-shelled A. grandidieri, the island's other giant. Details such as colour and differences between the sexes are unknown.",
+    "behavior": "It was probably a grazer and browser, feeding on grasses, shrubs and fallen fruit in lowland forest and wooded savanna. It shared Madagascar with elephant birds, giant lemurs and pygmy hippos, forming part of a lost community of large herbivores. Like the Aldabra tortoise today, it likely cropped vegetation and dispersed the seeds of many plants. Its daily habits were never observed.",
+    "reproduction": "No eggs or nests have been described. Like other giant tortoises, it presumably laid clutches of eggs in soft soil that took several months to hatch.",
+    "conservation": "Radiocarbon dates show this tortoise survived until roughly 1,000 years ago, overlapping for centuries with people on Madagascar. Its disappearance is usually linked to hunting combined with landscape changes from burning and cattle herding, and possibly a drying climate. It vanished in the same extinction wave that took the elephant birds, giant lemurs and pygmy hippos. Ancient DNA shows the Madagascar giants were close relatives of the Aldabra tortoise, whose ancestors probably rafted from Madagascar, so Aldabra's tortoises are the best living window on what was lost.",
+    "weight": "Unknown (probably comparable to the Aldabra giant)",
+    "population": "Extinct (c. 1,000 years ago)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Browse",
+      "Fruit"
+    ],
+    "habitats": [
+      "Lowland forest",
+      "Wooded savanna",
+      "Marsh margins"
+    ],
+    "threats": [
+      "Human hunting",
+      "Habitat change",
+      "Climate shifts"
+    ]
+  },
+  "aldabrachelys-grandidieri": {
+    "appearance": "A huge Malagasy tortoise with an unusually broad, low and flattened shell up to about 1.2 m long, very different from the high dome of A. abrupta. It is known from subfossil shells and bones recovered mainly from marsh deposits in southwestern and central Madagascar. Why its shell was so flat is not known; it may reflect a different habitat or feeding style from its domed relative. Colour, sexual differences and juvenile appearance are unknown.",
+    "behavior": "It probably grazed on grasses and browsed shrubs and fallen fruit in open grassland and wooded savanna, perhaps in drier and more open country than A. abrupta. It shared its world with elephant birds, hippos and giant lemurs. Its daily and seasonal habits were never recorded.",
+    "reproduction": "No eggs or nests are known. It presumably dug nests in soil and laid clutches of eggs, as living giant tortoises do.",
+    "conservation": "Named after the French naturalist Alfred Grandidier, who explored Madagascar in the 1860s and 1870s, this tortoise was one of the largest of the Holocene. Radiocarbon dates show it survived until around 1,000 years ago, after people had settled the island. Hunting, burning and the spread of cattle pasture are thought to have finished it off, possibly helped by a drying climate. Its remains lie in the same marshes as those of hippos and elephant birds, a reminder of how much of Madagascar's megafauna vanished within the last two millennia.",
+    "weight": "Unknown (probably comparable to the Aldabra giant)",
+    "population": "Extinct (c. 1,000 years ago)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Browse",
+      "Fruit"
+    ],
+    "habitats": [
+      "Grassland",
+      "Wooded savanna",
+      "Marsh margins"
+    ],
+    "threats": [
+      "Human hunting",
+      "Habitat change",
+      "Climate shifts"
+    ]
+  },
+  "chelonoidis-alburyorum": {
+    "appearance": "A medium-sized tortoise with a carapace roughly 30–50 cm long, known from remarkably complete shells and skeletons. It belonged to the same genus as the Galápagos giants and the living red- and yellow-footed tortoises of South America, though it was far smaller than the Galápagos species. Specimens recovered from Sawmill Sink, some with skulls and limb bones still associated, are among the best-preserved fossil tortoises in the Caribbean. Its colour and pattern are unknown.",
+    "behavior": "It probably browsed leaves, fruit and other vegetation in dry coppice forest and pine woodland, much like its living South American relatives. It shared Abaco with the Cuban crocodile, the island's top predator, whose remains were found in the same blue hole. How so many tortoises ended up in the sinkhole, whether by falling in or being washed in, is still debated. Its daily habits were never observed.",
+    "reproduction": "No direct evidence of breeding is known. It presumably laid eggs in soil like its living relatives.",
+    "conservation": "The Abaco tortoise was discovered in 2004 when cave diver Brian Kakuk explored Sawmill Sink, a blue hole on Great Abaco, and found shells preserved in oxygen-poor water. Named after Nancy Albury and her family, it was described in 2009. Radiocarbon dating shows it survived until about 1,000 years ago, disappearing soon after the first people, the Lucayans, reached the Bahamas. Ancient DNA extracted from its shells confirmed its relationship to South American tortoises.",
+    "weight": "Unknown",
+    "population": "Extinct (c. 1,000 years ago)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Fruit",
+      "Other vegetation"
+    ],
+    "habitats": [
+      "Dry coppice forest",
+      "Pine woodland"
+    ],
+    "threats": [
+      "Human hunting",
+      "Habitat burning and change"
+    ]
+  },
+  "gopherus-agassizii": {
+    "appearance": "A medium-sized tortoise with a high-domed, brown to horn-coloured carapace 25–36 cm long, its scutes marked with conspicuous growth rings. The front legs are flattened and armoured with heavy scales for digging, while the hind legs are stumpy and elephant-like. Males have a longer gular horn under the chin, a concave plastron, a longer tail and enlarged chin glands. Hatchlings are only about 5 cm long and have soft shells for their first several years. It is almost identical to the Sonoran desert tortoise and is best told apart by location, west and north of the Colorado River.",
+    "behavior": "Mojave desert tortoises spend most of their lives underground, emerging mainly in spring when annual wildflowers bloom and again after summer storms. They brumate through the winter in burrows, which can be shared communally in some areas, and retreat underground in the heat of summer. When rain falls they drink deeply and may scrape shallow basins to catch water, storing it in a large bladder. Males fight by ramming with their gular horns and trying to flip rivals, and individuals communicate partly by scent from their chin glands.",
+    "reproduction": "Mating occurs mainly in spring and autumn, and females can store sperm for years. Between May and July females lay 1–3 clutches of about 1–10 eggs, usually 4–8, often in the mouth of a burrow. Eggs hatch after roughly 90–120 days, with warmer nests producing females, and females reach maturity at about 13–20 years.",
+    "conservation": "The Mojave desert tortoise is listed as Critically Endangered by the IUCN and as Threatened under the US Endangered Species Act since 1990. Surveys show steep declines in many recovery areas, driven by urban and solar-energy development, off-road vehicles, roads, livestock grazing, wildfire fuelled by invasive grasses, an upper respiratory tract disease and booming raven populations that prey on juveniles. It is on CITES Appendix II, and recovery efforts include protected tortoise conservation areas, road fencing, raven control and head-starting of juveniles. People can help by never picking up or releasing pet tortoises in the desert and by staying on established tracks.",
+    "weight": "4–7 kg",
+    "population": "Tens of thousands of adults; declining",
+    "clutch": "1–10 eggs (usually 4–8), 1–3 clutches per year",
+    "dietItems": [
+      "Desert grasses",
+      "Wildflowers",
+      "Cactus",
+      "Herbs"
+    ],
+    "habitats": [
+      "Creosote-bush scrub",
+      "Desert washes",
+      "Desert flats",
+      "Burrows"
+    ],
+    "threats": [
+      "Urban and solar development",
+      "Raven predation",
+      "Respiratory disease",
+      "Off-road vehicles",
+      "Invasive grasses and fire",
+      "Drought"
+    ]
+  },
+  "gopherus-morafkai": {
+    "appearance": "A medium-sized desert tortoise with a domed, brown to tan carapace 25–36 cm long and strong, scaly forelimbs built for digging and climbing. It looks nearly identical to the Mojave desert tortoise, though it tends to have a slightly flatter, wider shell. Males have longer gular horns, concave plastrons and longer tails. Hatchlings are small, soft-shelled and well camouflaged against gravelly soil.",
+    "behavior": "Sonoran desert tortoises live on rocky slopes and bajadas, sheltering in rock crevices, under boulders and in short burrows rather than in long tunnels dug in flat ground. They are most active during the late-summer monsoon, when rain brings fresh plant growth, and also emerge in spring. They brumate through the cooler months. Individuals return year after year to favourite shelters, and males compete by ramming and trying to overturn rivals.",
+    "reproduction": "Unlike the Mojave species, females typically lay a single clutch a year, timed around the start of the summer monsoon. Clutches contain about 1–12 eggs, usually around 5, and incubation lasts roughly 3–4 months. Maturity is reached at about 15–20 years.",
+    "conservation": "Recognised as a distinct species only in 2011, the Sonoran desert tortoise is listed as Vulnerable by the IUCN. In 2015 the US Fish and Wildlife Service decided it did not need listing under the Endangered Species Act, relying instead on a Candidate Conservation Agreement among state and federal agencies. Its main threats are urban sprawl around Phoenix and Tucson, roads, invasive buffelgrass that fuels wildfires in a desert not adapted to fire, drought and illegal collection. It is protected by Arizona law and in Mexico, and listed on CITES Appendix II.",
+    "weight": "4–7 kg",
+    "population": "Unknown; locally common but declining in places",
+    "clutch": "1–12 eggs (usually ~5), 1 clutch per year",
+    "dietItems": [
+      "Grasses",
+      "Wildflowers",
+      "Shrub leaves",
+      "Cactus"
+    ],
+    "habitats": [
+      "Rocky slopes",
+      "Bajadas",
+      "Desert foothills",
+      "Rock-crevice dens"
+    ],
+    "threats": [
+      "Urban sprawl",
+      "Buffelgrass and wildfire",
+      "Roads",
+      "Drought",
+      "Illegal collection"
+    ]
+  },
+  "gopherus-evgoodei": {
+    "appearance": "A medium-sized tortoise with a carapace up to about 30 cm, somewhat smaller and less domed than the Sonoran desert tortoise. The shell is brown to tan, often with lighter areas at the centre of the scutes. Males have a longer gular horn and a concave plastron. It is very hard to tell apart from its Sonoran relative by appearance alone and is mostly identified by its habitat and range.",
+    "behavior": "Goode's thornscrub tortoise lives in tropical deciduous forest and thornscrub, where it shelters in burrows, under rocks and among dense vegetation. It is most active during the summer rainy season, when the forest leafs out and food is abundant, and is much less active during the long dry season. It eats grasses, herbs, shrubs and fallen flowers. Its behaviour in the wild has been studied very little.",
+    "reproduction": "Breeding in the wild is poorly known. It is thought to nest during the summer rainy season and lay small clutches of eggs, similar to the Sonoran desert tortoise, but clutch size and incubation have not been documented in detail.",
+    "conservation": "Described in 2016, Goode's thornscrub tortoise is listed as Vulnerable by the IUCN. Its tropical dry forest is being cleared rapidly for cattle pasture planted with invasive buffelgrass and for agriculture. Collection for pets and food also occurs. It is protected under Mexican law as part of the desert tortoise complex and listed on CITES Appendix II.",
+    "weight": "Unknown; probably 2–5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Shrub leaves",
+      "Fallen flowers"
+    ],
+    "habitats": [
+      "Tropical deciduous forest",
+      "Thornscrub",
+      "Rocky hillsides"
+    ],
+    "threats": [
+      "Clearing for buffelgrass pasture",
+      "Agriculture",
+      "Collection for pets and food"
+    ]
+  },
+  "gopherus-berlandieri": {
+    "appearance": "The smallest North American tortoise, with a carapace 13–22 cm long that is yellowish-brown to dark brown, each scute showing growth rings around a paler centre. The head is yellowish and wedge-shaped, and the forelimbs are flattened for digging. Males have a forked gular projection under the chin and a concave plastron. It is told from other Gopherus by its small size, more rounded shell and range in southern Texas and northeastern Mexico.",
+    "behavior": "Texas tortoises rarely dig deep burrows; instead they scrape shallow resting pallets under shrubs or cacti, sometimes using the same spot for years. They are active mainly from spring to autumn, during the cooler parts of the day, and become inactive during winter cold snaps and the hottest periods. Prickly pear pads, flowers and fruit are major foods, supplying both nutrients and water. Males fight by ramming and trying to flip rivals with their gular forks.",
+    "reproduction": "Females lay one or two small clutches a year, usually of 1–4 eggs, in shallow nests dug in sandy soil. Incubation takes roughly 3–4 months. Age at maturity in the wild is poorly documented.",
+    "conservation": "Although listed as Least Concern by the IUCN, the Texas tortoise is protected as Threatened by the State of Texas, which banned its collection, and is listed as threatened in Mexico. Habitat conversion to agriculture and development, roads and the invasion of buffelgrass threaten some populations. It is on CITES Appendix II. Leaving wild tortoises where they are found helps protect this slow-breeding species.",
+    "weight": "Usually under 1 kg",
+    "population": "Unknown; locally common",
+    "clutch": "1–4 eggs, 1–2 clutches per year",
+    "dietItems": [
+      "Prickly pear pads",
+      "Prickly pear fruit",
+      "Grasses",
+      "Herbs",
+      "Flowers"
+    ],
+    "habitats": [
+      "Thorn scrub",
+      "Mesquite brushland",
+      "Sandy grassland"
+    ],
+    "threats": [
+      "Habitat conversion",
+      "Road mortality",
+      "Invasive grasses",
+      "Illegal collection"
+    ]
+  },
+  "gopherus-flavomarginatus": {
+    "appearance": "The largest North American tortoise, with a carapace up to about 46 cm long and weights of around 15 kg. The shell is brown, with the pale yellowish margins that give the species its name. The forelimbs are thick and spade-like for digging, and the head is broad. Males have longer tails and more developed gular horns. Its large size and yellow-edged shell distinguish it from all other Gopherus.",
+    "behavior": "Bolson tortoises dig long burrows in clay soils that stay cool and humid, and spend most of their time underground. They emerge mainly in the cooler hours of the day, especially in the summer rainy season when tobosa grass grows. They hibernate in winter and retreat underground during heatwaves. Burrows are spaced widely apart, and tortoises are fairly sedentary.",
+    "reproduction": "Mating occurs in spring and early summer, and females lay clutches of roughly 2–9 eggs, sometimes more than once a year. Eggs incubate for around 3–4 months. Maturity probably takes about 15–20 years.",
+    "conservation": "Listed as Critically Endangered by the IUCN, as Endangered under the US Endangered Species Act and on CITES Appendix I, the Bolson tortoise survives in a single basin in the Chihuahuan Desert. Much of its remaining range lies within the Mapimí Biosphere Reserve, created in 1977, but collection for food and conversion of grasslands to agriculture and grazing continue. Since 2006, the Turner Endangered Species Fund has raised Bolson tortoises on the Armendaris and Ladder ranches in New Mexico, returning the species to part of its prehistoric range. These are among the first deliberate rewilding projects for a North American reptile.",
+    "weight": "Up to ~15 kg",
+    "population": "Unknown; probably a few thousand",
+    "clutch": "2–9 eggs, 1–2 clutches per year",
+    "dietItems": [
+      "Tobosa grass",
+      "Other grasses",
+      "Herbs",
+      "Shrub leaves"
+    ],
+    "habitats": [
+      "Desert grassland basins",
+      "Tobosa grass flats",
+      "Clay-soil burrows"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Grassland conversion",
+      "Overgrazing",
+      "Tiny range"
+    ]
+  },
+  "gopherus-polyphemus": {
+    "appearance": "A medium-sized tortoise with a low, brown to grey carapace 23–38 cm long and stout, shovel-like front legs covered in heavy scales. The hind legs are thick and elephant-like. Males have a concave plastron and a longer gular projection, while females tend to be larger. Hatchlings are yellowish-orange with darker scute edges and gradually fade to the adult's dull colour.",
+    "behavior": "Gopher tortoises are master excavators, digging burrows that average around 4–5 m long and can reach 3 m deep and over 10 m in length. The burrow keeps a stable temperature and humidity and serves as a refuge from heat, cold and fire, and also for hundreds of other species. Tortoises are active by day from spring to autumn, grazing near their burrows, and retreat underground during winter. Each tortoise may use several burrows within its home range.",
+    "reproduction": "Mating takes place mainly from April to June, and females lay a single clutch of about 3–15 eggs, often in the sunny sandy apron in front of a burrow. Eggs hatch after around 80–110 days, with temperature deciding sex. Maturity comes late, at roughly 9–21 years depending on latitude.",
+    "conservation": "Listed as Critically Endangered by the IUCN, the gopher tortoise has lost most of its habitat, since the longleaf pine ecosystem it relies on has shrunk to only a few percent of its original extent. It is protected under the US Endangered Species Act as Threatened in the western part of its range, and is protected as Threatened by Florida, Georgia and other states. Fire suppression, development, roads and disease continue to threaten it, and in the past it was eaten widely as 'Hoover chicken'. Prescribed burning and land conservation programmes are key to its recovery.",
+    "weight": "4–7 kg",
+    "population": "Unknown; declining in many areas",
+    "clutch": "3–15 eggs (usually ~6), 1 clutch per year",
+    "dietItems": [
+      "Grasses",
+      "Legumes",
+      "Wiregrass",
+      "Fallen fruit",
+      "Herbs"
+    ],
+    "habitats": [
+      "Longleaf pine sandhills",
+      "Sand scrub",
+      "Dry grassland",
+      "Deep burrows"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Fire suppression",
+      "Development",
+      "Road mortality",
+      "Respiratory disease"
+    ]
+  },
+  "testudo-graeca": {
+    "appearance": "A rounded, high-domed tortoise usually 15–25 cm long, with a yellowish-brown to olive carapace often blotched with black. Its most reliable features are the conical spur on each thigh and a single, undivided scute above the tail. It lacks the horny tail spur of Hermann's tortoise. Shape and colour vary hugely between its many regional forms, from small, bright North African animals to larger, darker tortoises in Turkey and Iran. Males are smaller than females with longer tails.",
+    "behavior": "Greek tortoises bask in the morning and forage on herbs and flowers, then shelter in shade or burrows during the hottest hours. In cold winters they hibernate underground, and in hot, dry summers they may aestivate. Males pursue females, biting and ramming them during courtship. They can live in a wide range of habitats, from coastal dunes to mountain steppe.",
+    "reproduction": "Mating occurs in spring after hibernation, and females lay 1–4 clutches of about 2–7 eggs between April and July. Eggs hatch after roughly 60–100 days, with warmer nests producing females. Maturity is reached at about 8–12 years.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, the spur-thighed tortoise has been reduced by habitat loss, overgrazing and collection for the pet trade. For much of the 20th century millions were exported from North Africa to Europe as pets, most of which died within a year. Within the European Union it is strictly protected under the Habitats Directive and EU Wildlife Trade Regulations. Many national programmes aim to protect remaining populations and combat illegal trade.",
+    "weight": "Usually 1–2 kg",
+    "population": "Unknown; declining in many areas",
+    "clutch": "2–7 eggs, 1–4 clutches per year",
+    "dietItems": [
+      "Herbs",
+      "Grasses",
+      "Flowers",
+      "Leaves"
+    ],
+    "habitats": [
+      "Mediterranean scrub",
+      "Dry grassland",
+      "Steppe",
+      "Open woodland"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Overgrazing",
+      "Pet trade",
+      "Wildfires",
+      "Agricultural expansion"
+    ]
+  },
+  "testudo-hermanni": {
+    "appearance": "A classic European tortoise with a domed, yellow-and-black carapace 15–28 cm long and a horny spur on the tip of its tail. Unlike the Greek tortoise, it has no thigh spurs and usually a divided scute above the tail. The western subspecies is smaller and brightly patterned, with continuous black bands on the plastron, while the eastern subspecies is larger and duller. Males are smaller than females, with longer, thicker tails.",
+    "behavior": "Hermann's tortoises bask in the morning sun, then forage on herbs, flowers and fruit through the day. They hibernate from roughly November to March, often under leaf litter or in shallow burrows. Courting males chase females, bite their legs and make high-pitched squeaking calls. They have small home ranges and often return to the same hibernation sites.",
+    "reproduction": "Mating takes place in spring after hibernation, and females lay 1–3 clutches of about 2–12 eggs from May to July. Eggs hatch after roughly 60–90 days, with warmer nests producing females. Maturity comes at around 8–12 years.",
+    "conservation": "Listed as Vulnerable by the IUCN, with the western subspecies faring worst, Hermann's tortoise has lost much of its habitat to development, agriculture and wildfires. Its populations in France and Spain are fragmented and small, and it is fully protected under EU law and on CITES Appendix II. The SOPTOM Village des Tortues in southern France has bred and released tortoises since 1988. Wildfires and mechanised clearing of scrub are particular threats, and people can help by reporting wild tortoises and never collecting them.",
+    "weight": "Usually 0.5–3 kg",
+    "population": "Unknown; fragmented in the west",
+    "clutch": "2–12 eggs, 1–3 clutches per year",
+    "dietItems": [
+      "Herbs",
+      "Flowers",
+      "Leaves",
+      "Fruit",
+      "Snails"
+    ],
+    "habitats": [
+      "Mediterranean oak forest",
+      "Maquis scrub",
+      "Meadows"
+    ],
+    "threats": [
+      "Wildfires",
+      "Development",
+      "Agricultural mechanisation",
+      "Pet collection",
+      "Habitat fragmentation"
+    ]
+  },
+  "testudo-horsfieldii": {
+    "appearance": "A small, rounded tortoise with a low, flat-topped carapace almost as wide as it is long, 13–25 cm, yellowish to olive-brown with darker blotches on each scute. It has only four claws on each front foot, which gives it its other names, four-toed or Horsfield's tortoise. The forelimbs are broad, flattened and heavily scaled for digging. Females grow larger than males, which have longer, thicker tails. Its roundness and four front claws separate it from all other Testudo.",
+    "behavior": "Russian tortoises live by a tight seasonal clock: in much of their range they are active for only about three months in spring, spending the rest of the year dormant underground to escape freezing winters and scorching, dry summers. They are powerful diggers, excavating burrows up to about 2 m long, and also use rodent burrows. During the short active season they forage in the morning and late afternoon and eat as much as possible. Males are persistent, ramming and biting females during courtship.",
+    "reproduction": "Mating happens almost as soon as tortoises emerge in spring, and females lay 2–3 clutches of about 2–5 eggs between April and June. Eggs hatch after roughly 80–110 days, sometimes overwintering in the nest in the north. Females mature at around 10 years in the wild.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, the Russian tortoise has been one of the most heavily traded tortoises in the world, with very large numbers exported from Uzbekistan, Kazakhstan and neighbouring countries, many of them collected from the wild or 'ranched'. Irrigation agriculture, overgrazing and the drying of the Aral Sea region have destroyed or degraded large areas of its steppe and desert habitat. Export quotas and national protections now apply in several range states, but enforcement is uneven. Buying only verified captive-bred tortoises helps reduce pressure on wild populations.",
+    "weight": "Usually 0.5–1.5 kg",
+    "population": "Unknown; declining in many areas",
+    "clutch": "2–5 eggs, 2–3 clutches per year",
+    "dietItems": [
+      "Steppe grasses",
+      "Herbs",
+      "Flowers",
+      "Succulent annuals"
+    ],
+    "habitats": [
+      "Dry steppe",
+      "Sandy and clay deserts",
+      "Rocky foothills",
+      "Burrows"
+    ],
+    "threats": [
+      "Pet trade",
+      "Irrigation agriculture",
+      "Overgrazing",
+      "Habitat degradation"
+    ]
+  },
+  "testudo-kleinmanni": {
+    "appearance": "The smallest tortoise in the Northern Hemisphere, with a high-domed, pale yellow to ivory carapace up to about 14 cm in females and often under 10 cm in males. The scutes are usually edged in darker brown, and the yellowish plastron carries two dark, V-shaped triangles on the abdominal scutes. Its pale shell reflects heat and blends in with light desert sand. Females are clearly larger than males, which have longer tails. Tortoises from the Negev and northern Sinai are sometimes treated as a separate species, Werner's tortoise.",
+    "behavior": "Egyptian tortoises are active mainly in the cooler months, from autumn through spring, and at dawn and dusk, when they forage among scattered shrubs. During the hot summer they aestivate, often buried in sand or hiding in rodent burrows. They get almost all of their water from plants and dew. When threatened they withdraw into the shell and keep very still, relying on camouflage.",
+    "reproduction": "Mating takes place in spring, and females lay 1–3 clutches of usually 1–3 eggs, rarely up to 5. Eggs hatch after roughly 70–100 days. Age at maturity in the wild is poorly documented.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I, the Egyptian tortoise has lost most of its narrow coastal desert habitat to agriculture, overgrazing and development. Its global population was estimated at fewer than 7,500, mostly in Libya, and it may already be gone from the wild in Egypt. For decades tortoises were sold openly in Cairo's pet markets. Conservation work has included a community programme with Bedouin people in the Zaranik Protected Area of northern Sinai and efforts to repatriate confiscated animals.",
+    "weight": "Usually under 400 g",
+    "population": "Est. under 7,500, mostly in Libya",
+    "clutch": "1–3 eggs (rarely 5), 1–3 clutches per year",
+    "dietItems": [
+      "Desert annuals",
+      "Succulents",
+      "Dry grasses",
+      "Dew-soaked plants"
+    ],
+    "habitats": [
+      "Sandy desert",
+      "Gravel plains",
+      "Coastal desert scrub"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Overgrazing",
+      "Pet trade",
+      "Coastal development"
+    ]
+  },
+  "testudo-marginata": {
+    "appearance": "Europe's largest tortoise, with an elongated carapace up to about 35 cm whose rear edge flares outward like a skirt. Young animals are yellowish with large black patches, but the shell darkens with age until many old adults look almost entirely black. The plastron is yellowish with dark triangular markings. Males have a more strongly flared rear margin and longer tails. It is told from the Greek tortoise by its elongated shape and dramatic rear flare.",
+    "behavior": "Marginated tortoises live on rocky, scrubby hillsides from sea level up to about 1,600 m. They bask in the morning before foraging on herbs, flowers and leaves, and shelter in vegetation during the midday heat. They hibernate from late autumn to spring and may aestivate during the driest weeks of summer. Males are combative in the breeding season, ramming rivals and pursuing females.",
+    "reproduction": "Mating takes place mainly in spring and late summer, and females lay 1–3 clutches of about 3–11 eggs in early summer. Eggs hatch after roughly 60–100 days, with warmer nests producing females. Maturity is reached at about 10–15 years.",
+    "conservation": "Listed as Least Concern by the IUCN in an assessment now considered out of date, the marginated tortoise is still fairly common in parts of southern Greece. Wildfires, abandonment of traditional land use, road traffic and illegal collection are its main threats. It is strictly protected under the EU Habitats Directive and EU Wildlife Trade Regulations and listed on CITES Appendix II. A long-established population on Sardinia was probably introduced by people, possibly in ancient times.",
+    "weight": "Up to 5 kg",
+    "population": "Unknown; locally common in Greece",
+    "clutch": "3–11 eggs, 1–3 clutches per year",
+    "dietItems": [
+      "Herbs",
+      "Flowers",
+      "Grasses",
+      "Leaves"
+    ],
+    "habitats": [
+      "Rocky hillsides",
+      "Mediterranean scrub",
+      "Mountain slopes"
+    ],
+    "threats": [
+      "Wildfires",
+      "Illegal collection",
+      "Road mortality",
+      "Land-use change"
+    ]
+  },
+  "indotestudo-elongata": {
+    "appearance": "A long, relatively flat-topped tortoise up to about 30 cm, with a yellowish to olive carapace usually blotched with black in the centre of each scute. It has a long, narrow nuchal scute at the front of the shell, which separates it from its relatives Forsten's and Travancore tortoises. The head is pale yellow, and in the breeding season the skin around the eyes and nostrils flushes pink. Males have longer, thicker tails and concave plastrons.",
+    "behavior": "Elongated tortoises are most active around dawn and dusk and after rain, wandering the forest floor in search of food. They are true omnivores, eating fallen fruit, leaves, fungi, slugs, snails and carrion. In the hot dry season they become inactive, sheltering under leaf litter, logs or in dense undergrowth. They are mostly solitary, but males follow and ram females during courtship.",
+    "reproduction": "Mating occurs during the wet season, and females lay clutches of about 1–9 eggs, often 2–4, up to several times a year. Eggs incubate for roughly 100–150 days. Age at maturity in the wild is not well known.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, the elongated tortoise has collapsed across much of Southeast Asia after decades of harvest for meat and traditional medicine, much of it supplying markets in China. Hunters often burn the forest floor in the dry season to find tortoises, killing many more. Clearing of dry forest for agriculture adds further pressure. It is legally protected in most range countries, and seized animals are cared for by rescue centres in Thailand, Cambodia and Vietnam.",
+    "weight": "Up to ~3.5 kg",
+    "population": "Unknown; declining severely",
+    "clutch": "1–9 eggs (often 2–4), possibly several clutches per year",
+    "dietItems": [
+      "Fallen fruit",
+      "Leaves",
+      "Fungi",
+      "Slugs and snails",
+      "Carrion"
+    ],
+    "habitats": [
+      "Dry deciduous forest",
+      "Mixed forest",
+      "Bamboo thickets"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Traditional medicine trade",
+      "Forest loss",
+      "Dry-season burning"
+    ]
+  },
+  "indotestudo-forstenii": {
+    "appearance": "A yellowish to olive-brown forest tortoise up to about 30 cm, with dark blotches on the scutes and a fairly flat-topped, elongated carapace. Unlike the elongated tortoise, it lacks a nuchal scute at the front of the shell. The head is yellowish, and like its relatives it may flush pinkish around the eyes and nose. Males have longer tails and slightly concave plastrons.",
+    "behavior": "Forsten's tortoise is one of the least studied tortoises in Asia. It is thought to be most active at dawn and dusk and after rain, foraging on fallen fruit, leaves, fungi and invertebrates on the forest floor. It shelters in leaf litter, under logs and in dense vegetation during the day. Its presence east of Wallace's Line, far from its relatives, remains a biogeographic puzzle.",
+    "reproduction": "Breeding in the wild has hardly been documented. Captive females have laid small clutches of about 1–3 eggs, and incubation in captivity takes several months.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, Forsten's tortoise is threatened by collection for the international pet trade and local consumption, and by rapid loss of lowland forest on Sulawesi and Halmahera. Its wild population size is unknown. Indonesia permits limited export under quotas, but monitoring is weak and illegal trade continues. Better field surveys are urgently needed to know how many remain.",
+    "weight": "Unknown; probably 2–4 kg",
+    "population": "Unknown",
+    "clutch": "1–3 eggs (captive data)",
+    "dietItems": [
+      "Fallen fruit",
+      "Leaves",
+      "Fungi",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Lowland tropical forest",
+      "Forest edges"
+    ],
+    "threats": [
+      "Pet trade",
+      "Forest loss",
+      "Hunting for food"
+    ]
+  },
+  "indotestudo-travancorica": {
+    "appearance": "A brownish tortoise up to about 33 cm, with a fairly flat-topped, elongated carapace and irregular dark blotches on the scutes. Like Forsten's tortoise, it lacks a nuchal scute, which helps distinguish it from the elongated tortoise. The head and limbs are yellowish-brown. Males have longer, thicker tails and concave plastrons.",
+    "behavior": "Travancore tortoises are secretive, active mainly at dawn and dusk and especially after heavy monsoon rains. They spend the day hidden under leaf litter, fallen logs and dense undergrowth. They are omnivorous, eating grasses, fallen fruit, fungi, snails and carrion. They become much less active in the dry season, when many retreat into deep litter or under rocks.",
+    "reproduction": "Females lay small clutches of about 1–5 eggs, mainly in the late monsoon and early dry season. Incubation in the wild is poorly documented.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, the Travancore tortoise is threatened by hunting for food, often with dogs, by forest fires, and by fragmentation of the Western Ghats forests for plantations, roads and dams. It is protected under India's Wildlife (Protection) Act. Many of its populations survive within protected areas such as tiger reserves and wildlife sanctuaries. Keeping forest corridors intact and reducing fires are key to its survival.",
+    "weight": "Unknown; probably 2–4 kg",
+    "population": "Unknown; declining",
+    "clutch": "1–5 eggs per clutch",
+    "dietItems": [
+      "Grasses",
+      "Fallen fruit",
+      "Fungi",
+      "Snails",
+      "Carrion"
+    ],
+    "habitats": [
+      "Moist deciduous forest",
+      "Evergreen forest",
+      "Leaf litter"
+    ],
+    "threats": [
+      "Hunting",
+      "Forest fires",
+      "Forest fragmentation",
+      "Plantations"
+    ]
+  },
+  "manouria-emys": {
+    "appearance": "The largest tortoise of mainland Asia, with a broad, rather flattened dark brown to black carapace up to about 60 cm long and weights up to 37 kg. Large, spur-like scales on the backs of the thighs can look like a second pair of legs, giving it the nickname 'six-legged tortoise'. The northern subspecies (M. e. phayrei) is larger and darker than the southern M. e. emys. Its pectoral scutes are reduced and often widely separated on the plastron, an ancient trait of this lineage. Males have longer tails.",
+    "behavior": "Asian forest tortoises need high humidity and are often found soaking in streams or buried in wet leaf litter. They are most active at dawn and dusk and after rain, and tolerate cooler temperatures than most tortoises. They eat leaves, shoots, fruit, fungi and occasional invertebrates, and will feed on fresh vegetation in shallow water. Despite their size they are generally docile and rely on their bulk and armour rather than hiding.",
+    "reproduction": "Females scrape together mounds of leaf litter up to about a metre across and lay clutches of roughly 20–50 eggs inside them. They then guard the nest for several days, sitting on it and charging at intruders, behaviour unknown in any other tortoise. Eggs hatch after about 60–75 days.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, the Asian forest tortoise has been hunted out of large parts of its range to supply food markets in Southeast Asia and China. Logging, clearing of hill forest and fires add further pressure. Captive breeding is now well established at zoos and centres such as those run by the Turtle Survival Alliance in Myanmar, and some range countries have begun releasing head-started tortoises into protected forest. Its ancient lineage makes it especially valuable for understanding tortoise evolution.",
+    "weight": "Up to 37 kg",
+    "population": "Unknown; declining severely",
+    "clutch": "~20–50 eggs in a guarded mound nest",
+    "dietItems": [
+      "Leaves",
+      "Shoots",
+      "Fruit",
+      "Fungi",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Humid tropical forest",
+      "Montane forest",
+      "Forest streams"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Logging and forest clearing",
+      "Forest fires"
+    ]
+  },
+  "manouria-impressa": {
+    "appearance": "A striking golden-brown to orange tortoise up to about 30 cm, with scutes that are sunken or concave, giving the flat carapace a dished, 'impressed' look. The front and rear edges of the shell are flared and strongly serrated. The head is yellowish with a darker crown, and the legs bear large scales. Males have longer, thicker tails than females. Its colour and dished scutes make it unmistakable among Asian tortoises.",
+    "behavior": "Impressed tortoises live in cool, humid mountain forests, typically between about 600 and 2,000 m. They are most active at dawn and dusk and after rain, and are thought to specialise heavily on mushrooms and other fungi, along with bamboo shoots and leaves. They drink from rainwater and dew. Their reluctance to accept anything but natural foods makes them notoriously difficult to keep alive in captivity.",
+    "reproduction": "Wild nesting is poorly documented. Females are thought to lay relatively large clutches, with reports of up to around 20 eggs.",
+    "conservation": "Listed as Endangered by the IUCN and on CITES Appendix II, the impressed tortoise is hunted for food and collected for the pet trade across Southeast Asia, while its montane forests are cleared for agriculture. Because it has proved so difficult to maintain and breed in captivity, protecting wild populations is the only realistic way to save it. Several protected areas in Thailand, Laos and Vietnam hold important populations. Better enforcement against hunting and trade is urgently needed.",
+    "weight": "Unknown; probably 2–4 kg",
+    "population": "Unknown; declining",
+    "clutch": "Unknown; reported up to ~20 eggs",
+    "dietItems": [
+      "Mushrooms",
+      "Other fungi",
+      "Bamboo shoots",
+      "Leaves"
+    ],
+    "habitats": [
+      "Montane evergreen forest",
+      "Bamboo forest"
+    ],
+    "threats": [
+      "Hunting",
+      "Habitat loss",
+      "Pet trade"
+    ]
+  },
+  "geochelone-elegans": {
+    "appearance": "A high-domed tortoise whose black carapace is covered in bold yellow stars radiating from each raised, often pyramid-shaped scute. Females are much larger than males, reaching 25–38 cm, while males usually remain under about 20 cm. Hatchlings are dark with a bright yellow centre on each scute, from which the star pattern develops. It is told from the radiated tortoise by its smaller size, knobbly scutes and range in South Asia.",
+    "behavior": "Indian star tortoises are most active in the early morning and late afternoon, especially during the monsoon, when they feed on grasses, herbs, fruit and flowers. They shelter in dense vegetation during the hottest part of the day. Unusually for tortoises, males do not fight over females, and several individuals often feed peacefully together. The star pattern breaks up their outline among grass and shadows.",
+    "reproduction": "Mating takes place during the monsoon, and females lay several clutches of about 3–10 eggs in the following months. Incubation takes roughly 3–6 months, with temperature affecting the sex of hatchlings. Maturity is reached at about 8–12 years.",
+    "conservation": "Listed as Vulnerable by the IUCN, the Indian star tortoise was moved to CITES Appendix I in 2019 after a proposal by India, Sri Lanka, Bangladesh and Senegal. It is one of the most trafficked tortoises in the world: tens of thousands are taken from the wild each year, and seizures in airports across Asia often involve thousands of animals. Habitat loss to agriculture and development also threatens it. It is protected under the wildlife laws of India and Sri Lanka, and buying star tortoises as pets fuels poaching.",
+    "weight": "Usually 1–3 kg; large females more",
+    "population": "Unknown; declining",
+    "clutch": "3–10 eggs, several clutches per year",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Fruit",
+      "Flowers"
+    ],
+    "habitats": [
+      "Scrub forest",
+      "Dry grassland",
+      "Semi-desert"
+    ],
+    "threats": [
+      "Illegal pet trade",
+      "Habitat loss",
+      "Agricultural expansion"
+    ]
+  },
+  "geochelone-platynota": {
+    "appearance": "A close relative of the Indian star tortoise, with a flatter-topped dome and fewer but broader, bolder yellow star rays on a black background. The carapace reaches about 30 cm. Males are smaller than females, with longer tails. It is told from the Indian star tortoise by its flatter top, wider rays and range in Myanmar.",
+    "behavior": "Burmese star tortoises live in the dry zone of central Myanmar, where they are most active during the wet season, feeding on grasses, herbs, fruit and flowers. In the long dry season they shelter in thickets, leaf litter and beneath bushes. They are mostly solitary and active in the cooler parts of the day.",
+    "reproduction": "Females lay clutches of about 2–7 eggs, sometimes several times a year. Incubation takes roughly 100–150 days.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I since 2013, the Burmese star tortoise was considered functionally extinct in the wild by the early 2000s, after massive collection for food and the pet trade. A captive breeding programme run by the Turtle Survival Alliance, the Wildlife Conservation Society and Myanmar's Forest Department has bred over 10,000 tortoises from a few hundred founders. Since the mid-2010s, tortoises have been released into protected sanctuaries such as Minsontaung, where they are now breeding. It is one of the most successful tortoise recovery programmes in Asia.",
+    "weight": "Unknown; probably 2–5 kg",
+    "population": "Several thousand in reintroduced populations",
+    "clutch": "2–7 eggs, sometimes several clutches per year",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Fruit",
+      "Flowers"
+    ],
+    "habitats": [
+      "Dry deciduous forest",
+      "Thorn scrub"
+    ],
+    "threats": [
+      "Collection for food",
+      "Pet trade",
+      "Habitat conversion"
+    ]
+  },
+  "stigmochelys-pardalis": {
+    "appearance": "A large, high-domed tortoise, usually 40–50 cm long but occasionally reaching about 70 cm and over 40 kg, with a cream to yellowish carapace splashed with black spots and streaks like a leopard's coat. It has no nuchal scute above the neck, and the head and limbs are yellowish-buff. Males have longer, thicker tails and a concave plastron. Hatchlings are 4–5 cm long and boldly patterned, with each scute marked by a dark-edged pale centre. It is told from the African spurred tortoise by its spotted, steeply domed shell and lack of thigh spurs.",
+    "behavior": "Leopard tortoises are wide-ranging grazers that may walk several kilometres in a day across savanna and Karoo, rarely digging their own burrows but sheltering in thickets or in old aardvark, springhare and jackal holes. They are active by day and become inactive during cold winters in the south or the hottest, driest months in the north. They gnaw old bones and even dried hyena droppings to obtain calcium, a habit called osteophagy. Unusually for a tortoise, they can swim and will cross rivers and pans, holding their heads above water.",
+    "reproduction": "Males fight by ramming and trying to overturn each other, and then pursue females with grunting noises. Females lay 5–7 clutches a season of about 5–30 eggs, usually 6–15, in flask-shaped nests. Incubation is extraordinarily variable, from about 4 months to more than a year, often timed so that hatchlings emerge with the rains. Wild tortoises mature at about 12–15 years.",
+    "conservation": "Listed as Least Concern by the IUCN and on CITES Appendix II, the leopard tortoise is the most widespread tortoise in Africa and still common in many protected areas. Locally it is eaten, used in traditional medicine and collected for the pet trade. In South Africa, electrified game and livestock fences are a significant cause of death, since tortoises that touch the low strands retract into their shells and are shocked repeatedly; raising the lowest strand or adding barriers prevents this. Veld fires and road traffic also kill many.",
+    "weight": "Usually 8–20 kg; giants 40+ kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "5–30 eggs (usually 6–15), 5–7 clutches per season",
+    "dietItems": [
+      "Grasses",
+      "Succulents",
+      "Herbs",
+      "Fruit",
+      "Bones (for calcium)"
+    ],
+    "habitats": [
+      "Savanna",
+      "Grassland",
+      "Semi-arid scrub",
+      "Karoo"
+    ],
+    "threats": [
+      "Electric fences",
+      "Veld fires",
+      "Road mortality",
+      "Local harvest",
+      "Pet trade"
+    ]
+  },
+  "malacochersus-tornieri": {
+    "appearance": "A bizarre, wafer-thin tortoise with a flat carapace up to about 17 cm long but only 3–4 cm high. The bony plates under the scutes are reduced and have openings, so the shell is light and flexible to the touch. The scutes are brown to tan with variable yellowish rays radiating from each centre, giving excellent camouflage on rock. Females grow slightly larger than males, which have longer, thicker tails.",
+    "behavior": "Pancake tortoises live on rocky outcrops called kopjes, where they shelter in deep, narrow crevices. Rather than withdrawing into its shell when threatened, a pancake tortoise runs remarkably fast for a tortoise and wedges itself into a crack, bracing with its legs and inflating its lungs so it is almost impossible to pull out. It is an agile climber and can right itself quickly if flipped. Several tortoises often share the same crevice, and they forage mainly in the cooler morning hours.",
+    "reproduction": "Females usually lay a single egg, occasionally two, at a time, but may nest several times over a season. Eggs take roughly 4–6 months to hatch. With such tiny clutches, populations recover only very slowly from collection.",
+    "conservation": "Listed as Critically Endangered by the IUCN, the pancake tortoise has been devastated by collection for the international pet trade, combined with the loss of its kopje habitat to farming and overgrazing. Kenya banned exports in 1981, and Tanzania stopped live wildlife exports in 2016, but smuggling continues. In 2019 the species was moved to CITES Appendix I, banning commercial international trade. Captive breeding by zoos and projects in Kenya and Tanzania aims to supply legitimate demand and support possible reintroductions.",
+    "weight": "Usually 300–550 g",
+    "population": "Unknown; severely declined",
+    "clutch": "1 egg (rarely 2), several clutches per season",
+    "dietItems": [
+      "Dry grasses",
+      "Succulents",
+      "Leaves",
+      "Herbs"
+    ],
+    "habitats": [
+      "Rocky kopjes",
+      "Dry savanna",
+      "Thornbush"
+    ],
+    "threats": [
+      "Pet trade",
+      "Smuggling",
+      "Habitat loss",
+      "Overgrazing"
+    ]
+  },
+  "pyxis-arachnoides": {
+    "appearance": "A tiny, high-domed tortoise only about 15 cm long, with a black or dark brown carapace on which yellow lines radiate from each scute, forming a spider's-web pattern. The plastron is plain yellow. Three subspecies are recognised, and in two of them the front of the plastron has a movable hinge that can close over the head and forelegs, while the northern subspecies lacks a hinge. Females are slightly larger than males, which have longer tails.",
+    "behavior": "Spider tortoises are active only during the short rainy season, from about November to March, when they emerge to feed on young leaves, grasses and occasional insect larvae. During the long dry season they bury themselves in sand beneath shrubs and remain inactive for months. They are active mostly in the cooler parts of the day. Their small size and camouflage make them hard to spot among leaf litter.",
+    "reproduction": "Females usually lay a single, relatively large egg per clutch, occasionally two, and may lay up to about four clutches in a season. Incubation is very long, often around 7–8 months, so that hatchlings emerge with the following rains. Age at maturity in the wild is not well documented.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I, the spider tortoise is confined to a narrow coastal strip of southwestern Madagascar, rarely more than 50 km wide. Its spiny forest is being cleared for charcoal, maize and grazing, and it is collected for the pet trade and eaten locally. Populations have fallen steeply, and models project continued declines. Protected areas such as Tsimanampetsotsa National Park and community-managed forests offer refuge, and rescue centres care for confiscated tortoises.",
+    "weight": "Usually 300–500 g",
+    "population": "Unknown; declining steeply",
+    "clutch": "1 egg (rarely 2), up to ~4 clutches per season",
+    "dietItems": [
+      "Young leaves",
+      "Grasses",
+      "Insect larvae",
+      "Herbs"
+    ],
+    "habitats": [
+      "Dry spiny forest",
+      "Coastal scrub",
+      "Sandy soils"
+    ],
+    "threats": [
+      "Habitat clearing",
+      "Charcoal production",
+      "Pet trade",
+      "Hunting for food"
+    ]
+  },
+  "pyxis-planicauda": {
+    "appearance": "A small tortoise with a notably flattened carapace up to about 13 cm, brown with dark-bordered scutes that have yellow or tan centres and faint radiating lines. Its short tail is broad and flattened, which gives the species its name. Unlike some populations of the spider tortoise, it has no plastral hinge. Females are slightly larger than males, which have longer, thicker tails.",
+    "behavior": "Flat-tailed tortoises live on the floor of dry deciduous forest, where they are active only during the brief rainy season, roughly December to March. They feed on fallen fruits, flowers and young leaves. During the long dry season they remain motionless beneath deep leaf litter for months. Their flattened shell helps them slip under litter and fallen branches.",
+    "reproduction": "Females lay a single egg per clutch, and up to about three clutches a season. Incubation is long, likely more than six months, so that hatchlings emerge with the following rains. Age at maturity in the wild is unknown.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I, the flat-tailed tortoise lives only in a narrow strip of dry forest in the Menabe region near Morondava. Its forest is being destroyed by slash-and-burn agriculture for maize and peanuts, and by illegal logging, even inside the Menabe Antimena Protected Area. Collection for the pet trade has also removed many tortoises. Protecting the remaining forest, including Kirindy Forest, is critical to its survival.",
+    "weight": "Usually 300–600 g",
+    "population": "Unknown; confined to a few forest blocks",
+    "clutch": "1 egg, up to ~3 clutches per season",
+    "dietItems": [
+      "Fallen fruit",
+      "Flowers",
+      "Young leaves"
+    ],
+    "habitats": [
+      "Dry deciduous forest",
+      "Deep leaf litter"
+    ],
+    "threats": [
+      "Slash-and-burn agriculture",
+      "Illegal logging",
+      "Pet trade"
+    ]
+  },
+  "chersina-angulata": {
+    "appearance": "A small, elongated tortoise usually 15–30 cm long, with a domed carapace that is straw-coloured to yellowish with dark-edged scutes and triangular dark markings. Its single gular shield projects forward like a forked plate beneath the chin, especially in males. Unusually among tortoises, males are larger than females. Some western populations have a bright red plastron, giving rise to the Afrikaans name 'rooipens'.",
+    "behavior": "Angulate tortoises are active by day for much of the year, tolerating the cool, wet winters of the Western Cape better than many tortoises. They forage on grasses, herbs and succulents and shelter in dense vegetation. Males fight vigorously, using their gular projection to lever rivals onto their backs. In the rain they raise their hindquarters so water runs down the shell to their mouth.",
+    "reproduction": "Females lay a single egg, rarely two, per clutch but may lay up to about six clutches a year. Incubation takes roughly 3–7 months, depending on temperature. Maturity is reached at about 8–12 years.",
+    "conservation": "Listed as Least Concern by the IUCN and on CITES Appendix II, the angulate tortoise is common in coastal fynbos and dune vegetation, with especially dense populations on Dassen Island. It is protected under South African provincial law. Main threats include road traffic, fires, development and predation by pied crows, whose numbers have increased greatly. Driving carefully in tortoise areas and never collecting wild tortoises help protect it.",
+    "weight": "Usually 0.5–2 kg",
+    "population": "Unknown; common",
+    "clutch": "1 egg (rarely 2), up to ~6 clutches per year",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Succulents",
+      "Flowers"
+    ],
+    "habitats": [
+      "Fynbos",
+      "Coastal dunes",
+      "Succulent Karoo scrub"
+    ],
+    "threats": [
+      "Road mortality",
+      "Wildfires",
+      "Pied crow predation",
+      "Development"
+    ]
+  },
+  "homopus-areolatus": {
+    "appearance": "A tiny tortoise with a flattened carapace up to about 12 cm, whose scutes have deeply sunken, often orange-brown centres surrounded by darker, olive or black growth rings. Its sharply hooked upper jaw gives it a parrot-like beak and its common name. During the breeding season males develop a bright orange-red flush on the nose. Females are larger than males, which have concave plastrons and longer tails. It is told from the greater padloper by its smaller size, sunken scutes and lack of large thigh spurs.",
+    "behavior": "Parrot-beaked tortoises live among dense fynbos, renosterveld and thicket, moving along narrow runways beneath shrubs. They are active by day for much of the year and tolerate cool, wet Cape winters better than many tortoises, retreating mainly during the hottest, driest weeks. They are selective feeders, picking flowers, succulent leaves and herbs from low-growing plants. Being so small, they fall prey to crows, birds of prey, mongooses and baboons, and many die in fires.",
+    "reproduction": "Mating takes place mainly in spring, and females lay small clutches of 1–3 eggs, often two, several times between spring and early summer. Eggs take roughly 3–7 months to hatch, depending on temperature. Age at maturity in the wild is not well documented.",
+    "conservation": "Listed as Least Concern by the IUCN and on CITES Appendix II, the parrot-beaked tortoise is widespread across the Western and Eastern Cape, though thinly spread and easily overlooked. Its habitats are being broken up by farming, urban expansion and roads, and frequent fires and booming pied crow numbers take a toll on small tortoises. It is protected by provincial nature conservation law, and collecting it from the wild is illegal. Conserving fynbos and renosterveld remnants, including on private farmland, is important to its future.",
+    "weight": "Usually 100–250 g",
+    "population": "Unknown; widespread but thinly spread",
+    "clutch": "1–3 eggs, several clutches per season",
+    "dietItems": [
+      "Flowers",
+      "Succulent leaves",
+      "Herbs",
+      "Low-growing plants"
+    ],
+    "habitats": [
+      "Fynbos",
+      "Renosterveld",
+      "Coastal thicket"
+    ],
+    "threats": [
+      "Habitat fragmentation",
+      "Wildfires",
+      "Pied crow predation",
+      "Road mortality"
+    ]
+  },
+  "homopus-femoralis": {
+    "appearance": "The largest of the padlopers, with a fairly flat, olive-brown to reddish-brown carapace up to about 17 cm, usually rather plain or with darker scute borders. Large conical spurs on the backs of its thighs give it its scientific name, femoralis. It has the hooked beak typical of padlopers. Females are larger than males, which have longer tails and concave plastrons. It is told from the parrot-beaked tortoise by its larger size, plainer, less sculpted shell and prominent thigh spurs.",
+    "behavior": "Greater padlopers live in cool upland grasslands and on rocky escarpments and Karoo slopes, often above 1,000 m, where they shelter in rock crevices and under dense grass tussocks. They cope with frosty winters by becoming inactive in the coldest months and emerge in spring as the grass greens. They forage mainly in the morning and after summer thunderstorms. They are among the most cold-tolerant tortoises in Africa.",
+    "reproduction": "Females lay small clutches of about 1–4 eggs, usually 2–3, in spring and summer. Incubation takes roughly 3–6 months. Age at maturity in the wild is not well documented.",
+    "conservation": "Listed as Least Concern by the IUCN and on CITES Appendix II, the greater padloper is widespread across South Africa's upland grasslands, though it is secretive and seldom seen. Overgrazing, commercial forestry plantations, too-frequent burning and predation by pied crows reduce local populations, and it is sometimes collected illegally. It is protected under South African provincial law. Well-managed grazing that leaves dense tussocks helps it persist on farmland.",
+    "weight": "Usually 300–600 g",
+    "population": "Unknown; widespread",
+    "clutch": "1–4 eggs (usually 2–3) per clutch",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Flowers"
+    ],
+    "habitats": [
+      "Montane grassland",
+      "Rocky escarpments",
+      "Karoo slopes"
+    ],
+    "threats": [
+      "Overgrazing",
+      "Plantation forestry",
+      "Pied crow predation",
+      "Illegal collection"
+    ]
+  },
+  "chersobius-boulengeri": {
+    "appearance": "A tiny, flat tortoise with a carapace up to about 11 cm, usually plain reddish-brown to olive-brown, sometimes with faint darker scute edges. The shell is low and smooth, suited to squeezing into narrow rock crevices. Like other padlopers it has a slightly hooked beak. Females are larger than males, which have longer tails and slightly concave plastrons.",
+    "behavior": "Karoo padlopers live on rocky dolerite ridges and koppies, spending much of their lives wedged deep in crevices and under boulders. They emerge mainly after rain, when succulents and small shrubs put on new growth, and are rarely seen at other times. Their secretiveness made the species so hard to find that it went unrecorded at many known sites for years. Researchers now use trained detection dogs to locate them among the rocks.",
+    "reproduction": "Females lay a single egg at a time, probably several times a year in good seasons. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "Listed as Endangered by the IUCN in 2018 and on CITES Appendix II, the Karoo padloper appears to have declined sharply since the 1990s, though its secretive habits make numbers hard to measure. Recurrent drought linked to climate change, overgrazing by livestock and predation by pied crows are thought to be the main drivers. It is protected under South African provincial law. Survey work by South African researchers and the Turtle Conservancy, including detection-dog surveys, aims to locate surviving populations and understand the causes of decline.",
+    "weight": "Usually 50–150 g",
+    "population": "Unknown; apparently declining",
+    "clutch": "1 egg per clutch",
+    "dietItems": [
+      "Succulents",
+      "Small shrubs",
+      "Herbs"
+    ],
+    "habitats": [
+      "Dolerite ridges",
+      "Rocky koppies",
+      "Nama Karoo",
+      "Succulent Karoo"
+    ],
+    "threats": [
+      "Drought and climate change",
+      "Overgrazing",
+      "Pied crow predation",
+      "Illegal collection"
+    ]
+  },
+  "chersobius-signatus": {
+    "appearance": "The world's smallest tortoise, with a flat carapace usually 6–10 cm long; males weigh under about 100 g and females rarely more than 170 g. The shell is salmon, tan or orange speckled with tiny black spots, blending perfectly with lichen-covered granite. Unlike other padlopers, it has five toes on its front feet rather than four. Females are larger and higher-shelled than males, which have longer tails.",
+    "behavior": "Speckled padlopers live among granite and gneiss outcrops in the Succulent Karoo, sheltering in narrow crevices and under rock slabs to escape heat, cold and predators. They are mainly active in late winter and spring, after the winter rains, when small succulents and annuals are green. They forage in the cooler parts of the day and rarely move far from their crevices. Their small size and camouflage make them very hard to find.",
+    "reproduction": "Females lay a single, relatively large egg at a time, occasionally two, and may nest several times in spring and early summer. Eggs hatch after roughly 3–4 months in captivity. Age at maturity in the wild is not well documented.",
+    "conservation": "Listed as Endangered by the IUCN and on CITES Appendix II, the speckled padloper is threatened by increasingly severe droughts in Namaqualand, overgrazing, mining and road building. Its tiny size has also made it a prized target for smugglers, and several travellers have been caught leaving South Africa with dozens hidden in their luggage. It is protected under South African provincial law. The Turtle Conservancy maintains an assurance colony and supports field research to monitor wild populations.",
+    "weight": "Under 200 g (males ~100 g)",
+    "population": "Unknown; declining",
+    "clutch": "1 egg (rarely 2), several clutches per season",
+    "dietItems": [
+      "Small succulents",
+      "Annual flowers",
+      "Herbs",
+      "Low plants"
+    ],
+    "habitats": [
+      "Granite outcrops",
+      "Rock crevices",
+      "Succulent Karoo"
+    ],
+    "threats": [
+      "Drought and climate change",
+      "Smuggling",
+      "Overgrazing",
+      "Mining"
+    ]
+  },
+  "chersobius-solus": {
+    "appearance": "A tiny, flat padloper with a carapace up to about 11 cm, plain tan to reddish-brown, sometimes with faint darker scute margins. Its low, smooth shell is ideal for slipping into rock crevices. It looks very like the Karoo padloper and was long confused with it. Females are larger than males.",
+    "behavior": "Nama padlopers live on rocky hillsides and ridges in the arid south of Namibia, sheltering deep in crevices for most of the year. They emerge mainly after rare rains to feed on succulents and small shrubs. Their activity patterns and home ranges are almost unstudied. They are rarely seen outside the short period after rain.",
+    "reproduction": "Very little is known about its breeding. Like other padlopers, females are thought to lay a single egg per clutch, possibly several times a year.",
+    "conservation": "Described in 2007 and listed as Vulnerable by the IUCN, the Nama padloper is found only in southern Namibia, where it is protected under Namibian law and listed on CITES Appendix II. Its small range, slow reproduction and the increasing frequency of drought make it vulnerable. Illegal collection for the pet trade is a risk because of its rarity. Most of its range lies on private farmland, so cooperation with landowners is important.",
+    "weight": "Usually 50–150 g",
+    "population": "Unknown",
+    "clutch": "Probably 1 egg per clutch",
+    "dietItems": [
+      "Succulents",
+      "Small shrubs",
+      "Herbs"
+    ],
+    "habitats": [
+      "Rocky hillsides",
+      "Rock outcrops",
+      "Nama Karoo"
+    ],
+    "threats": [
+      "Drought and climate change",
+      "Illegal collection",
+      "Small range"
+    ]
+  },
+  "psammobates-geometricus": {
+    "appearance": "A small, high-domed tortoise whose black carapace is decorated with bright yellow lines radiating from yellow centres on each raised scute, forming a striking geometric pattern. Females reach about 15 cm, while males are much smaller, often under 12 cm. The plastron is yellow with dark markings. It is told from the tent tortoise by its more regular, symmetrical pattern and its restricted range in the lowlands of the southwestern Cape.",
+    "behavior": "Geometric tortoises live in lowland renosterveld and fynbos shrubland, where they forage on grasses, herbs and low shrubs. They are active by day, mainly in the cooler months and after rain, and shelter in dense vegetation during the heat. Their small home ranges make them vulnerable to local habitat loss. Fires can kill many tortoises at once.",
+    "reproduction": "Females lay clutches of about 1–5 eggs, often 2–3, in spring and early summer, possibly more than once a season. Incubation is long, roughly 5–7 months, and hatchlings emerge with the autumn rains. Age at maturity in the wild is not well documented.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I, the geometric tortoise is one of the rarest tortoises in the world, with probably no more than a few thousand and possibly under 1,000 left. More than 90% of its lowland renosterveld habitat has been converted to wheat fields and vineyards, leaving small, isolated fragments. Wildfires, predation by pied crows and illegal collection add further pressure. CapeNature, private reserves such as Elandsberg and a preserve established by the Turtle Conservancy protect key populations.",
+    "weight": "Usually 200–450 g",
+    "population": "Possibly under 1,000; estimates vary",
+    "clutch": "1–5 eggs (often 2–3) per clutch",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Low shrubs"
+    ],
+    "habitats": [
+      "Lowland renosterveld",
+      "Fynbos shrubland"
+    ],
+    "threats": [
+      "Habitat conversion",
+      "Wildfires",
+      "Pied crow predation",
+      "Illegal collection"
+    ]
+  },
+  "psammobates-oculifer": {
+    "appearance": "A small tortoise with a domed carapace up to about 14 cm, each scute marked by a yellowish centre from which dark and yellow lines radiate. The front and rear margins of the shell are strongly serrated, like the teeth of a saw, which gives it its common name. The yellowish plastron carries dark radiating markings. Females are larger than males, which have longer tails. It is told from the tent tortoise by its saw-toothed margins and flatter, less peaked scutes.",
+    "behavior": "Serrated tent tortoises live in the hot, dry Kalahari and Karoo, sheltering from heat in the burrows of other animals, in shallow scrapes in the sand or beneath bushes. They become active mainly after summer rains, when fresh grasses, succulents and herbs sprout, and are largely inactive during drought and cold winter spells. They forage in the cooler parts of the day. Predators include honey badgers, crows and birds of prey, and the serrated shell edges may make them harder to grip.",
+    "reproduction": "Females lay small clutches of about 1–3 eggs, mainly in the warm summer months. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "Listed as Least Concern by the IUCN and on CITES Appendix II, the serrated tent tortoise is fairly widespread across the arid interior of South Africa, Botswana and Namibia. Local threats include overgrazing, roads, predation by expanding pied crow populations and occasional illegal collection. It is protected under national and provincial wildlife law throughout its range. Its secretive habits mean that population trends are poorly known.",
+    "weight": "Usually 200–400 g",
+    "population": "Unknown; fairly widespread",
+    "clutch": "1–3 eggs per clutch",
+    "dietItems": [
+      "Grasses",
+      "Succulents",
+      "Herbs",
+      "Annual flowers"
+    ],
+    "habitats": [
+      "Arid savanna",
+      "Kalahari sandveld",
+      "Karoo scrub"
+    ],
+    "threats": [
+      "Overgrazing",
+      "Road mortality",
+      "Pied crow predation",
+      "Illegal collection"
+    ]
+  },
+  "psammobates-tentorius": {
+    "appearance": "A small tortoise, up to about 14 cm, whose scutes rise into raised, tent-like peaks, each decorated with yellow and black radiating rays. It is extremely variable, and three subspecies are recognised: the southern P. t. tentorius with tall peaks and bold patterns, the western P. t. trimeni of Namaqualand with bright, contrasting rays, and the northern P. t. verroxii, which is often duller and flatter. Females are larger than males, which have longer tails. It is told from the geometric tortoise by its more irregular pattern and drier, more inland range.",
+    "behavior": "Tent tortoises live in Karoo scrub and arid shrubland, where they shelter under bushes and in rodent burrows during the heat of the day. They are most active in the mornings and late afternoons and after rain, foraging on grasses, succulents and herbs. In dry spells and cold winters they may remain inactive for long periods. They are solitary, secretive and well camouflaged among dry vegetation.",
+    "reproduction": "Females lay small clutches of about 1–3 eggs, possibly several times a year. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "Listed as Near Threatened by the IUCN in 2018 and on CITES Appendix II, the tent tortoise appears to be declining in parts of its range. Overgrazing by livestock, habitat degradation, predation by pied crows and longer, more severe droughts linked to climate change are the main concerns. It is protected under South African and Namibian law. Its striking variation between regions means that losing local populations could erase distinctive forms.",
+    "weight": "Usually 200–400 g",
+    "population": "Unknown; possibly declining",
+    "clutch": "1–3 eggs per clutch",
+    "dietItems": [
+      "Grasses",
+      "Succulents",
+      "Herbs"
+    ],
+    "habitats": [
+      "Karoo scrub",
+      "Succulent Karoo",
+      "Arid shrubland"
+    ],
+    "threats": [
+      "Overgrazing",
+      "Pied crow predation",
+      "Drought and climate change",
+      "Habitat degradation"
+    ]
+  },
+  "kinixys-belliana": {
+    "appearance": "A medium-sized hinge-back with an elongated, moderately domed carapace up to about 22 cm, brown to yellowish with darker scute borders and often lighter scute centres. Adults have a hinge across the rear of the carapace, between the fourth and fifth costal scutes, which lets them close the back of the shell over the hind legs and tail. The hinge is not functional in hatchlings and develops as they grow. Males have longer, thicker tails and slightly concave plastrons.",
+    "behavior": "Bell's hinge-backs live in moist and dry savanna and woodland, where they are most active during the rainy season. During the dry season they aestivate in burrows, under leaf litter or in dense vegetation. They are opportunistic omnivores, eating plants, fruit, fungi, millipedes, snails and insects. When threatened, they withdraw into the shell and close the hinge.",
+    "reproduction": "Females lay small clutches of about 2–7 eggs, usually during the rainy season, and may lay more than once a year. Incubation takes roughly 3–5 months. Age at maturity in the wild is not well documented.",
+    "conservation": "Bell's hinge-back has not been evaluated by the IUCN under its current, narrower definition, after a 2012 taxonomic revision split off several former subspecies. It is listed on CITES Appendix II and is collected in large numbers for food and the pet trade in parts of its range. Habitat loss to agriculture and frequent burning also affect it. Better information on its distribution and numbers is needed to assess its status.",
+    "weight": "Usually 0.5–1.5 kg",
+    "population": "Unknown",
+    "clutch": "2–7 eggs, possibly several clutches per year",
+    "dietItems": [
+      "Plants",
+      "Fruit",
+      "Fungi",
+      "Millipedes",
+      "Snails",
+      "Insects"
+    ],
+    "habitats": [
+      "Moist savanna",
+      "Dry savanna",
+      "Woodland",
+      "Grassland"
+    ],
+    "threats": [
+      "Collection for food",
+      "Pet trade",
+      "Habitat loss",
+      "Burning"
+    ]
+  },
+  "kinixys-erosa": {
+    "appearance": "The largest hinge-back, with a carapace up to about 32 cm, brown to dark brown, often with lighter scute centres. The rear marginal scutes are strongly serrated and curl upward, giving the shell an eroded, saw-edged look. Males are larger than females and have a projecting gular scute under the chin. Like other hinge-backs, it has a hinge across the rear of the carapace in adults.",
+    "behavior": "Forest hinge-backs live on the damp floor of African rainforest, where they forage on fruit, fungi, leaves, snails, worms and carrion. Unusually for a tortoise, they readily wade and even swim in forest streams and swamps. They are most active at dawn and dusk and after rain. During drier periods they shelter in leaf litter and under logs.",
+    "reproduction": "Females lay small clutches of about 2–4 eggs, possibly several times a year. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "Listed as Data Deficient by the IUCN, the forest hinge-back is heavily hunted as bushmeat across West and Central Africa. Deforestation for logging and agriculture further reduces its habitat. It is listed on CITES Appendix II, and some range countries restrict trade. Specialists believe it is threatened and that a new assessment is urgently needed.",
+    "weight": "Up to ~4 kg",
+    "population": "Unknown; declining in hunted areas",
+    "clutch": "2–4 eggs per clutch",
+    "dietItems": [
+      "Fruit",
+      "Fungi",
+      "Leaves",
+      "Snails",
+      "Worms",
+      "Carrion"
+    ],
+    "habitats": [
+      "Humid lowland rainforest",
+      "Swamp forest",
+      "Stream banks"
+    ],
+    "threats": [
+      "Bushmeat hunting",
+      "Deforestation",
+      "Pet trade"
+    ]
+  },
+  "kinixys-homeana": {
+    "appearance": "A small rainforest hinge-back up to about 22 cm, whose carapace drops abruptly at the rear in an almost vertical wall, as though sliced off. The shell is brown to reddish-brown with darker markings, and the scutes are angular. The rear hinge allows the back of the shell to close. Males have longer tails and slightly concave plastrons. Its sliced-off rear end makes it unmistakable among African tortoises.",
+    "behavior": "Home's hinge-backs live on the floor of humid lowland rainforest and swampy forest, where their brown, angular shells blend in perfectly with dead leaves. They are most active at dawn and dusk and after rain, foraging on fungi, fruit, snails, millipedes and carrion. During drier periods they shelter in leaf litter and under logs. When threatened, they withdraw and close the hinge.",
+    "reproduction": "Females lay small clutches of about 1–4 eggs, possibly several times a year. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "Listed as Critically Endangered by the IUCN, Home's hinge-back has declined dramatically across West Africa because of bushmeat hunting and rainforest destruction. It is often sold in local markets and collected for the international pet trade. It is listed on CITES Appendix II. Protecting remaining rainforest and reducing hunting pressure are essential for its survival.",
+    "weight": "Usually 0.5–1.5 kg",
+    "population": "Unknown; declined dramatically",
+    "clutch": "1–4 eggs per clutch",
+    "dietItems": [
+      "Fungi",
+      "Fruit",
+      "Snails",
+      "Millipedes",
+      "Carrion"
+    ],
+    "habitats": [
+      "Humid lowland rainforest",
+      "Swamp forest"
+    ],
+    "threats": [
+      "Bushmeat hunting",
+      "Deforestation",
+      "Pet trade"
+    ]
+  },
+  "kinixys-lobatsiana": {
+    "appearance": "A savanna hinge-back with a long, rather low carapace up to about 20 cm, brown to yellowish-brown with darker scute borders and often a faint pattern of radiating lines. Like other hinge-backs, adults have a hinge across the rear of the carapace that lets them close the back of the shell. Males have longer, thicker tails and slightly concave plastrons. It is best told from the similar Speke's hinge-back by its more elongated shell and its small range centred on southeastern Botswana and the adjoining parts of South Africa.",
+    "behavior": "Lobatse hinge-backs live on rocky, bush-covered hills in dry savanna, where they shelter among boulders, in crevices and in dense thickets. They become active with the summer rains, when they forage on plants, fungi, millipedes and snails, and spend the dry winter largely inactive. Little else is recorded about their daily routine, movements or social behaviour. They are one of the least studied of all African tortoises.",
+    "reproduction": "Its breeding has hardly been studied. Females probably lay small clutches of a few eggs during the summer rainy season, as other southern African savanna hinge-backs do.",
+    "conservation": "The Lobatse hinge-back is listed as Vulnerable by the IUCN and has a small range in southeastern Botswana and the Limpopo, North West and Gauteng provinces of South Africa. Its rocky bushveld is being affected by urban sprawl around Gaborone and Gauteng, mining, roads and agriculture, and some animals are collected illegally. It is listed on CITES Appendix II and protected under Botswanan and South African law. Basic surveys are needed to track its status.",
+    "weight": "Usually 0.5–1 kg",
+    "population": "Unknown",
+    "clutch": "Unknown; probably a few eggs",
+    "dietItems": [
+      "Plants",
+      "Fungi",
+      "Millipedes",
+      "Snails"
+    ],
+    "habitats": [
+      "Rocky bushveld",
+      "Dry savanna hills"
+    ],
+    "threats": [
+      "Urban sprawl",
+      "Mining and roads",
+      "Agriculture",
+      "Illegal collection"
+    ]
+  },
+  "kinixys-natalensis": {
+    "appearance": "The smallest hinge-back, with a domed, rather short carapace up to about 15 cm, brown to yellowish with conspicuous concentric growth rings on each scute that give the shell a textured look. Adults have the rear carapace hinge typical of the genus. Males have longer tails and slightly concave plastrons. Its small size, rounded outline and ringed scutes help separate it from Speke's and the southeastern hinge-backs, which overlap with it in places.",
+    "behavior": "Natal hinge-backs live among rocks on dry, often north-facing hillsides in bushveld and thicket, sheltering in crevices and dense vegetation. They are rarely seen and emerge mainly after summer rains to forage on plants, fungi, snails and millipedes. During the cool dry winter they are largely inactive, tucked deep among rocks. Their secretive habits make them hard to survey.",
+    "reproduction": "Females are thought to lay small clutches of about 1–3 eggs in the summer months. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "Listed as Vulnerable by the IUCN, the Natal hinge-back has a small range in KwaZulu-Natal, Mpumalanga, Eswatini and southern Mozambique. Its rocky hillside habitat is being lost to settlements, agriculture and timber plantations, and it suffers from too-frequent fires and illegal collection. It is listed on CITES Appendix II and protected under national and provincial law. Many populations lie outside protected areas, so its long-term outlook depends on land-use decisions in the region.",
+    "weight": "Usually 200–500 g",
+    "population": "Unknown",
+    "clutch": "1–3 eggs per clutch",
+    "dietItems": [
+      "Plants",
+      "Fungi",
+      "Snails",
+      "Millipedes"
+    ],
+    "habitats": [
+      "Rocky hillsides",
+      "Bushveld",
+      "Thicket"
+    ],
+    "threats": [
+      "Habitat loss",
+      "Plantations",
+      "Collection",
+      "Fires"
+    ]
+  },
+  "kinixys-nogueyi": {
+    "appearance": "A savanna hinge-back with an elongated, moderately domed carapace up to about 20 cm, brown to yellowish with darker scute borders and often paler scute centres. Adults have the rear carapace hinge typical of the genus. It closely resembles Bell's hinge-back of central and eastern Africa, and the two were long treated as one species until genetic and morphological studies separated them. Males have longer tails and slightly concave plastrons.",
+    "behavior": "Western hinge-backs live in the Guinea and Sudan savannas and dry woodlands of West Africa. They spend the long dry season aestivating in burrows, under leaf litter or in dense vegetation, and emerge when the rains return to feed and breed. They eat plants, fruit, fungi and invertebrates such as millipedes and snails. Savanna fires during the dry season can kill tortoises that are not deeply sheltered.",
+    "reproduction": "Mating and nesting take place in the rainy season, and females lay small clutches of a few eggs. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "The western hinge-back has not been evaluated by the IUCN. It is one of the most frequently exported tortoises in the international pet trade, with large numbers shipped from Ghana, Togo and Benin, many labelled as Bell's hinge-back or as 'ranched' animals. It is listed on CITES Appendix II. Habitat conversion to farmland and dry-season burning also affect wild populations, and better trade monitoring is needed to keep exports sustainable.",
+    "weight": "Usually 0.5–1.5 kg",
+    "population": "Unknown",
+    "clutch": "A few eggs per clutch",
+    "dietItems": [
+      "Plants",
+      "Fruit",
+      "Fungi",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Guinea savanna",
+      "Sudan savanna",
+      "Dry woodland"
+    ],
+    "threats": [
+      "Pet trade",
+      "Habitat loss",
+      "Bushfires"
+    ]
+  },
+  "kinixys-spekii": {
+    "appearance": "A savanna hinge-back with a notably flattened, rather broad carapace up to about 20 cm, brown to yellowish with darker scute borders and sometimes a faint radiating pattern. Adults have a rear carapace hinge that can close over the hind legs and tail. Males have longer tails and slightly concave plastrons. Its flat shell, which helps it wedge into rock crevices, distinguishes it from the more domed Bell's and southeastern hinge-backs.",
+    "behavior": "Speke's hinge-backs live in dry savanna, rocky bushveld and woodland, where they wedge themselves into rock crevices, under logs or into old termite mounds. Studies in southern Africa show they spend much of the dry season dormant and become active only after the first summer rains, foraging on plants, fungi, snails, millipedes and insects. They are widespread and fairly adaptable, persisting in some farmed landscapes. When threatened, they withdraw and close the hinge.",
+    "reproduction": "Females lay small clutches of about 2–6 eggs during the rainy season, possibly more than once. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "Speke's hinge-back has not been evaluated by the IUCN and is widespread across eastern and southern Africa, from Kenya to northern South Africa. It is listed on CITES Appendix II and collected for the pet trade and local consumption. Frequent fires and habitat loss are local threats. Its wide range and adaptability suggest it is not currently at high risk, though trends are unmonitored.",
+    "weight": "Usually 0.5–1.5 kg",
+    "population": "Unknown; widespread",
+    "clutch": "2–6 eggs per clutch",
+    "dietItems": [
+      "Plants",
+      "Fungi",
+      "Snails",
+      "Millipedes",
+      "Insects"
+    ],
+    "habitats": [
+      "Dry savanna",
+      "Rocky bushveld",
+      "Woodland"
+    ],
+    "threats": [
+      "Pet trade",
+      "Habitat loss",
+      "Fires"
+    ]
+  },
+  "kinixys-zombensis": {
+    "appearance": "A hinge-back of coastal lowlands with a moderately domed carapace up to about 20 cm, brown to yellowish with darker scute borders and often lighter scute centres. Adults have the rear carapace hinge typical of the genus. Males have longer tails and slightly concave plastrons. The population in northwestern Madagascar is sometimes recognised as a separate subspecies, K. z. domerguei.",
+    "behavior": "Southeastern hinge-backs live in coastal bush, dry forest and savanna, sheltering in thick bush, leaf litter and under logs. They are most active in the warm rainy season, foraging on plants, fungi, snails and millipedes, and become largely inactive in the dry season. In Madagascar they live in dry deciduous forest, far from other hinge-backs. When threatened, they withdraw and close the hinge.",
+    "reproduction": "Females lay small clutches of a few eggs during the rainy season. Incubation and age at maturity in the wild are poorly documented.",
+    "conservation": "The southeastern hinge-back has not been evaluated by the IUCN and is widespread in coastal southeastern Africa, from Kenya and Tanzania to northeastern South Africa. It is listed on CITES Appendix II and collected for food and the pet trade. Coastal development, charcoal production and habitat loss are local threats. Its Madagascar population, probably carried across the Mozambique Channel by people centuries ago, is an intriguing example of ancient human-assisted dispersal.",
+    "weight": "Usually 0.5–1.5 kg",
+    "population": "Unknown; widespread",
+    "clutch": "A few eggs per clutch",
+    "dietItems": [
+      "Plants",
+      "Fungi",
+      "Snails",
+      "Millipedes"
+    ],
+    "habitats": [
+      "Coastal bush",
+      "Dry forest",
+      "Savanna"
+    ],
+    "threats": [
+      "Coastal development",
+      "Habitat loss",
+      "Collection"
+    ]
+  }
+}

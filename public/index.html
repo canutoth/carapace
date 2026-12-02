@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carapace · Which Turtle Are You?</title>
+  <meta name="description" content="A 67-question personality quiz that matches you with one of every turtle species that has ever lived — plus a field guide where you can read and talk about each one.">
+  <meta name="theme-color" content="#0d3b3a">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Carapace home">
+      <img src="/img/favicon.svg" alt="" width="36" height="36">
+      <span>Carapace</span>
+    </a>
+    <nav class="nav">
+      <a href="#/quiz" data-nav="quiz">Take the quiz</a>
+      <a href="#/catalog" data-nav="catalog">Field guide</a>
+      <a href="#/about" data-nav="about">How it works</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="footer-waves" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <p><strong>Carapace</strong>: every turtle that ever lived, and the one that lives in you.</p>
+      <p class="muted">Photos come from Wikipedia and Wikimedia Commons; credits are on each species page. Conservation statuses follow the IUCN Red List as best we know. Comments are anonymous, so please be kind.</p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

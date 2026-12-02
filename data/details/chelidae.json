@@ -1,0 +1,1545 @@
+{
+  "acanthochelys-macrocephala": {
+    "appearance": "The largest of the four spiny swamp turtles, reaching about 25 cm, with a low, dark brown to black carapace that bears a shallow groove along the midline. Its most striking feature is the head, which becomes disproportionately broad and heavy as the turtle grows, giving adults a bull-headed look. The plastron is yellowish with dark blotches along the seams, and the backs of the thighs carry the enlarged conical spurs typical of the genus. It can be told from the smaller Chaco side-necked turtle, which shares part of its range, by its much bigger head and darker, blotched underside.",
+    "behavior": "This is a turtle of seasonal water: it becomes active when summer rains flood the Pantanal and Chaco lowlands and forages in shallow ponds, marshes and inundated grassland. As the water retreats it digs into the mud or hides under vegetation and aestivates, sometimes for months, until the next floods. Its massive jaws are an adaptation for durophagy, crushing apple snails and other hard-shelled prey that many other turtles cannot handle. Like other side-necks it protects its head by folding the neck sideways under the rim of the shell.",
+    "reproduction": "Nesting in the wild is poorly documented, but it appears to coincide with the wetter months, when soils are soft. Clutches are small, consisting of a few hard-shelled, elongated eggs, as in its relatives. Incubation length, sex-determination mechanism and age at maturity have not been reliably measured in the wild.",
+    "conservation": "The IUCN lists it as Near Threatened, an assessment that reflects a fairly wide range but limited knowledge of its numbers. It is not listed on CITES. Its seasonal wetlands are being drained, burned and converted to cattle pasture and soy, and large wildfires in the Pantanal in 2020 and 2024 burned through much of its habitat. Protecting the natural flood pulse of the Pantanal, which is threatened by waterway and dam projects upstream, is the most important long-term measure for this and many other wetland species.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown; locally common in suitable wetlands",
+    "clutch": "A few eggs per clutch (poorly documented)",
+    "dietItems": [
+      "Apple snails",
+      "Aquatic insects",
+      "Tadpoles",
+      "Small fish",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Seasonal ponds",
+      "Flooded grasslands",
+      "Marshes",
+      "Pantanal wetlands"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Wildfires",
+      "Conversion to pasture and soy",
+      "Altered flood regimes",
+      "Drought"
+    ]
+  },
+  "acanthochelys-pallidipectoris": {
+    "appearance": "A small swamp turtle with a carapace up to about 17 cm, flattened and brown to grey-brown with a faint midline groove. True to its name (\"pale breast\"), the plastron is yellow, though in many individuals it carries broad dark seams. The head is moderate in size, and the back of each thigh carries strikingly large, pointed conical spurs, among the biggest in the genus. Its much smaller head separates it from the big-headed Pantanal swamp turtle.",
+    "behavior": "It lives in one of the most seasonal environments any turtle uses: the dry Chaco, where rain-filled ponds may last only a few months. During the wet season it is active in temporary pools and flooded savanna, hunting insects, snails and tadpoles. When the water evaporates it buries itself in the soil or under vegetation and aestivates through the long dry season, often for most of the year. Because it is hidden for so long, it is rarely seen and its daily habits are poorly known.",
+    "reproduction": "Very little is known about its reproduction in the wild. Nesting is thought to take place during the rainy season, and clutches are small, as in other spiny swamp turtles. Incubation period, sex determination and age at maturity are undocumented.",
+    "conservation": "The IUCN lists it as Endangered because its small, patchy range in the Gran Chaco is being cleared rapidly. The Argentine and Paraguayan Chaco has some of the highest deforestation rates in the world, driven by cattle ranching and soy farming, which alters the ponds the turtle depends on. It is not listed on CITES and is only occasionally seen in the pet trade. Protected areas in the Chaco and better knowledge of where populations remain are the main conservation needs.",
+    "weight": "Unknown; probably a few hundred grams",
+    "population": "Unknown; rarely encountered",
+    "clutch": "Small clutches (few data)",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Tadpoles",
+      "Worms"
+    ],
+    "habitats": [
+      "Temporary ponds",
+      "Flooded savanna",
+      "Dry Chaco woodland"
+    ],
+    "threats": [
+      "Deforestation for ranching",
+      "Soy agriculture",
+      "Drought",
+      "Pond drainage"
+    ]
+  },
+  "acanthochelys-radiolata": {
+    "appearance": "A modest, olive-brown to dark brown swamp turtle with a carapace up to about 20 cm and a well-marked groove running down the centre of the shell. Juveniles show fine lines radiating from the growth centre of each scute, the \"sunburst\" pattern that gives the species its name; these wear away in older adults. The plastron is yellow to brownish, and the neck is smoother than in the black spiny-necked swamp turtle. Like all Acanthochelys it has conical spurs on the backs of its thighs.",
+    "behavior": "It is a slow, bottom-dwelling forager of shallow, heavily vegetated water in the coastal lowlands of the Atlantic Forest. It searches among water plants and leaf litter for insects, snails and worms and occasionally takes small fish. It basks infrequently and is easily overlooked. When ponds shrink in dry spells it can shelter in mud or nearby vegetation.",
+    "reproduction": "Wild nesting has rarely been documented. In captivity females lay small clutches of a few elongated, hard-shelled eggs, and incubation lasts several months. Age at maturity and sex determination are not known.",
+    "conservation": "The IUCN lists it as Near Threatened. Its home, Brazil's Atlantic Forest, has lost most of its original cover to farms, plantations and cities, and the coastal wetlands it uses are frequently drained or polluted. It is not listed on CITES. Populations within protected areas such as reserves along the Bahia and Espírito Santo coast are its best hope, and restoring lowland wetlands would help it directly.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown",
+    "clutch": "A few eggs per clutch (captive data)",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Worms",
+      "Small fish"
+    ],
+    "habitats": [
+      "Shallow ponds",
+      "Swamps",
+      "Slow vegetated streams",
+      "Atlantic Forest lowlands"
+    ],
+    "threats": [
+      "Atlantic Forest loss",
+      "Wetland drainage",
+      "Urban expansion",
+      "Water pollution"
+    ]
+  },
+  "acanthochelys-spixii": {
+    "appearance": "A small, almost entirely black turtle with a carapace up to about 17 cm, flattened and marked by a central groove. The neck is studded with pointed, conical tubercles that give it a spiky, armoured look, and the thighs bear the enlarged spurs of the genus. The plastron is also dark, often black, which helps distinguish it from the Chaco side-necked turtle. Hatchlings are dark with a slightly lighter, sometimes mottled underside.",
+    "behavior": "It inhabits shallow marshes, grassy ponds and wetlands in the subtropical and temperate south of South America, where winters are cool enough to slow it down. It forages on the bottom among dense vegetation for insects, worms, snails and tadpoles. When ponds dry out it burrows into mud or hides in thick plant cover until rain returns. It is secretive and rarely basks in the open.",
+    "reproduction": "Nesting in southern Brazil and Uruguay has been reported in the cooler months, which is unusual for a turtle. Clutches are small, typically a handful of elongated eggs, and incubation is long. Age at maturity and sex determination are not well known.",
+    "conservation": "The IUCN lists it as Near Threatened. Its wetlands in southern Brazil, Uruguay and northeastern Argentina are being drained for rice farming, cattle and forestry plantations, and road mortality affects turtles moving between ponds. It occurs in some protected areas, including parts of the Pampas wetlands, and is not listed on CITES. Conserving small grassland wetlands, which are often overlooked in land-use planning, is key for this species.",
+    "weight": "Unknown; probably a few hundred grams",
+    "population": "Unknown; patchily distributed",
+    "clutch": "A few eggs per clutch",
+    "dietItems": [
+      "Aquatic insects",
+      "Worms",
+      "Snails",
+      "Tadpoles"
+    ],
+    "habitats": [
+      "Marshes",
+      "Grassy ponds",
+      "Pampas wetlands"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Rice farming",
+      "Tree plantations",
+      "Road mortality"
+    ]
+  },
+  "chelodina-burrungandjii": {
+    "appearance": "A large-headed long-necked turtle with a carapace up to about 32 cm, oval and fairly flat, dark brown to grey. Its broad, flattened head and very long neck mark it as a member of the fish-eating Chelydera group, which also includes the northern snake-necked turtle. The plastron is pale cream to yellow. It closely resembles the northern snake-necked turtle, from which it is best separated by locality, generally smaller size and genetics.",
+    "behavior": "It lives in the deep, clear pools and gorges of the Arnhem Land sandstone plateau and escarpment, habitats that persist through the long dry season. It is a sit-and-wait and stalking predator that shoots its long neck forward and gapes to suck in fish and crustaceans. It is largely aquatic and seldom seen basking. Where escarpment streams reach the lowland floodplains it meets the northern snake-necked turtle, and hybrids have been confirmed genetically.",
+    "reproduction": "Its breeding biology has barely been studied. Nesting is presumed to take place in sandy or gravelly soils near rock pools, and clutch size, incubation period and age at maturity are unknown.",
+    "conservation": "It has not been evaluated by the IUCN. Much of its range lies within Kakadu National Park and Aboriginal-owned land in western Arnhem Land, where its rugged habitat is relatively secure. Potential threats include changed fire regimes, feral pigs and buffalo around pool margins, and climate change reducing dry-season refuges. Its recent description, in 2000, shows how much basic survey work remains to be done even in Australia's best-known parks.",
+    "weight": "Unknown; probably 1–3 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Freshwater crayfish",
+      "Shrimp",
+      "Aquatic insects"
+    ],
+    "habitats": [
+      "Sandstone gorges",
+      "Rock plunge pools",
+      "Escarpment streams"
+    ],
+    "threats": [
+      "Feral pigs and buffalo",
+      "Altered fire regimes",
+      "Climate change",
+      "Hybridisation"
+    ]
+  },
+  "chelodina-canni": {
+    "appearance": "A medium-sized snake-necked turtle with a broad, oval carapace up to about 25 cm, brown to dark grey and widest towards the rear. Its neck is long and slender but shorter relative to the shell than in the fish-eating large-headed species, and the head is small and narrow. The plastron is cream to yellow, often with dark seams. It looks very similar to the eastern long-necked turtle, but has a broader, more flared shell and a narrower plastron.",
+    "behavior": "It lives in tropical billabongs, swamps, lagoons and slow rivers and is active mainly during the warmer months. It hunts by stalking and striking with its long neck, taking fish, frogs, insects and crustaceans. When waterholes dry it can walk overland to new water or bury itself to wait out the dry season. If handled it may release a strong musk, like its eastern relative.",
+    "reproduction": "Females nest in soil near water, laying clutches of elongated hard-shelled eggs, but reliable data on clutch size and incubation from wild populations are scarce. It is believed to resemble the eastern long-necked turtle, which lays around 10 eggs. In eastern Queensland the two species interbreed where their ranges meet.",
+    "conservation": "It has not been evaluated by the IUCN and is generally considered secure because of its wide range across northern Australia. Australian law prohibits commercial export of native reptiles taken from the wild, which limits trade pressure. Local threats include drying wetlands, feral pigs, cattle trampling of waterholes and road deaths during overland movements. It was described in 2002 and named after John Cann, whose decades of fieldwork shaped knowledge of Australian turtles.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown; widespread",
+    "clutch": "Probably ~10 eggs (few data)",
+    "dietItems": [
+      "Small fish",
+      "Frogs",
+      "Aquatic insects",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Billabongs",
+      "Swamps",
+      "Lagoons",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Wetland drying",
+      "Feral pigs",
+      "Cattle trampling",
+      "Road mortality"
+    ]
+  },
+  "chelodina-expansa": {
+    "appearance": "Australia's largest snake-necked turtle, with a broad, flattened, oval carapace that reaches about 48 cm in big females, brown to olive and often slightly flared at the rear. The neck is extremely long, sometimes as long as the carapace, and the head is broad and flat with small eyes set near the top. The plastron is pale cream to yellow and relatively narrow. Its huge size and broad head separate adults from the eastern long-necked turtle, which shares the Murray–Darling but has a narrow head and rarely exceeds 25 cm.",
+    "behavior": "It is a secretive deep-water species that spends long periods on the bottom of rivers, lakes and large lagoons and rarely basks. It feeds by ambush or slow stalking, then shoots its head forward and opens its throat to suck in fish, yabbies and shrimp; it also scavenges carrion. It travels overland less often than the eastern long-necked turtle, mainly when water levels fall. It remains active at lower levels through the cooler months in the southern part of its range.",
+    "reproduction": "Unusually, it nests in late summer and autumn, mostly from March to May, laying roughly 5–28 eggs in banks up to some distance from the water. The embryos then enter a period of arrested development through winter, and hatchlings emerge the following spring or summer, so incubation commonly takes 300 days or more, one of the longest of any turtle. Maturity is late, probably at well over 10 years in females.",
+    "conservation": "It has not been globally assessed by the IUCN, but it is listed as threatened in Victoria and South Australia, where river regulation and fox predation have hit it hard. Introduced foxes dig up a large proportion of nests, and drowning in fishing nets and yabby traps, loss of deep refuge pools in droughts and altered flows in the Murray–Darling add to the pressure. Citizen science projects such as TurtleSAT and the 1 Million Turtles programme now map sightings and protect nests. Reporting turtle sightings and using turtle-safe yabby traps are practical ways to help.",
+    "weight": "Large females up to about 5–6 kg",
+    "population": "Unknown; declining in parts of the Murray–Darling",
+    "clutch": "5–28 eggs, one clutch per year",
+    "dietItems": [
+      "Fish",
+      "Yabbies",
+      "Freshwater shrimp",
+      "Carrion"
+    ],
+    "habitats": [
+      "Deep rivers",
+      "Lakes",
+      "Permanent lagoons",
+      "Murray–Darling basin"
+    ],
+    "threats": [
+      "Fox nest predation",
+      "River regulation",
+      "Drowning in nets and traps",
+      "Drought",
+      "Habitat loss"
+    ]
+  },
+  "chelodina-gunaleni": {
+    "appearance": "A snake-necked turtle with an oval carapace up to about 25 cm, brown to dark grey, and a long neck typical of the genus. Its head is moderately broad, intermediate between the slender-headed and large-headed groups of Chelodina. The plastron is pale with darker seams. It was separated from related New Guinea species in 2007 on details of shell shape and head proportions, and field identification without locality data is difficult.",
+    "behavior": "Its natural history is almost entirely undocumented. Like other Chelodina it is presumed to be a stalking or ambush predator that captures fish and invertebrates with a neck strike and suction. It is thought to inhabit lowland swamps, lakes and slow rivers, and probably reduces activity when water levels fall.",
+    "reproduction": "Nothing has been published on its reproduction in the wild. Clutch size, nesting season and incubation period are unknown.",
+    "conservation": "It has not been evaluated by the IUCN, and its population size and trend are unknown. It was described in 2007 by McCord and Joseph-Ouni from animals that reached the international pet trade, and specimens continue to appear in trade from Indonesian Papua. Field surveys to establish its precise range and abundance are the first conservation need. Buyers can help by avoiding wild-caught turtles of unclear origin.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Aquatic insects",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Lowland swamps",
+      "Lakes",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Pet trade collection",
+      "Habitat conversion"
+    ]
+  },
+  "chelodina-kuchlingi": {
+    "appearance": "Known from very little material, it is a long-necked turtle of the large-headed Chelydera group, with a broad, flattened head and an oval carapace estimated at around 30 cm. The original specimen showed a brown carapace and pale plastron, and its distinctiveness was based on shell proportions and plastral shape. It is very hard to separate from the Kimberley snake-necked turtle, and genetic evidence suggests the two may be one species.",
+    "behavior": "Its behaviour in the wild has never been studied directly. If it is the same animal as the Kimberley snake-necked turtle, it is a fish and crustacean predator of permanent river pools that hunts with a fast neck strike. It probably reduces activity in the dry season, sheltering in the remaining deep water.",
+    "reproduction": "Nothing is known about its reproduction. Clutch size, nesting season and incubation have never been recorded.",
+    "conservation": "It has not been evaluated by the IUCN. It was described by John Cann in 1997 from a single museum specimen with vague locality data from the Kimberley, and for decades no further animals could be confidently assigned to it. Genetic work on the type specimen has since suggested close links to the Kimberley snake-necked turtle named in 2007, and a 2025 revision (Kehlmaier and colleagues) has synonymised that species with this older name. The case shows how taxonomic uncertainty can hinder conservation, since a species cannot be assessed until it is clearly defined.",
+    "weight": "Unknown",
+    "population": "Known from very few specimens; status unclear",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Aquatic insects"
+    ],
+    "habitats": [
+      "Rivers",
+      "Permanent waterholes",
+      "Kimberley gorges"
+    ],
+    "threats": [
+      "Taxonomic uncertainty",
+      "Feral livestock",
+      "Altered fire regimes"
+    ]
+  },
+  "chelodina-longicollis": {
+    "appearance": "A small to medium snake-necked turtle with a broad, oval carapace up to about 25 cm, brown to black and sometimes with darker scute edges. The neck is more than half the carapace length and folds sideways under the shell rim. The plastron is cream to yellow with distinct black seams, a feature that helps separate it from the broad-shelled turtle, which also has a much larger, broader head. Hatchlings are about 3 cm long, dark above, with bright orange-red spots on the underside that fade with age.",
+    "behavior": "It is famous for overland travel: individuals regularly walk hundreds of metres, sometimes kilometres, between dams, swamps and creeks, particularly after rain or when their wetland dries. It favours shallow, ephemeral wetlands with few fish and hunts by stalking and darting its head forward to suck in insects, tadpoles, crustaceans and small fish. In southern areas it becomes inactive in winter, sheltering in mud or leaf litter. When picked up it releases a pungent musk from glands near the bridge, giving it the nickname \"stinker\".",
+    "reproduction": "Females nest from late spring to early summer, often after rain, laying about 2–24 eggs (typically around 10) and sometimes two clutches a season. Incubation takes roughly three to five months depending on temperature, and sex is determined genetically rather than by nest temperature. Males mature at about 7 years and females at around 10.",
+    "conservation": "The IUCN lists it as Least Concern, and it remains common across much of eastern Australia, including farm dams and suburban wetlands. Long-term studies, such as one at Booderee National Park, have nonetheless shown sharp drops during droughts, and many populations suffer heavy nest predation by introduced foxes and road deaths during overland treks. Australia bans commercial export of wild native reptiles. People can help by slowing down for turtles on roads, keeping farm dams vegetated and logging sightings with citizen science apps such as TurtleSAT.",
+    "weight": "Up to about 1 kg",
+    "population": "Widespread and common; exact numbers unknown",
+    "clutch": "2–24 eggs (usually ~10), 1–2 clutches per season",
+    "dietItems": [
+      "Aquatic insects",
+      "Tadpoles",
+      "Small fish",
+      "Crustaceans",
+      "Carrion"
+    ],
+    "habitats": [
+      "Swamps",
+      "Farm dams",
+      "Lagoons",
+      "Slow streams"
+    ],
+    "threats": [
+      "Fox nest predation",
+      "Road mortality",
+      "Drought",
+      "Wetland drainage"
+    ]
+  },
+  "chelodina-mccordi": {
+    "appearance": "A medium-sized snake-necked turtle with an oval, moderately flattened carapace up to about 24 cm, light to chocolate brown and sometimes slightly wider at the rear. The neck is long and slender and the head narrow, as in the eastern long-necked turtle group to which it belongs. The plastron is cream to pale yellow, often without the bold dark seams of Australian relatives. Two subspecies are recognised, one on Rote Island and one on Timor (including Lake Iralalaro in Timor-Leste), differing slightly in colour and shell shape; on Rote it is the only freshwater turtle, so identification there is straightforward.",
+    "behavior": "It lives in small lakes, swamps and rice paddies on islands with a long, harsh dry season. It hunts by stalking slowly through shallow water and then shooting its neck forward to suck in small fish, insects, tadpoles and crustaceans. When water bodies shrink it is thought to shelter in mud or move to remaining pools. Its behaviour in the wild is poorly documented because it became so rare so soon after it was named.",
+    "reproduction": "Wild nesting has hardly been observed. In captivity females lay clutches of about eight to fourteen elongated, hard-shelled eggs, up to three times a year, and incubation takes three to four months. Age at maturity in the wild is unknown.",
+    "conservation": "Listed as Critically Endangered by the IUCN, it was described by Anders Rhodin in 1994 and then collected so heavily for the international pet trade that it was effectively extinct in the wild on Rote within about a decade. Indonesia halted commercial export and it was listed on CITES Appendix II, but by then very few wild turtles remained. Captive populations in zoos and private collections now far outnumber wild ones, and captive-bred turtles have been repatriated to Rote to restock protected lakes, with local communities involved in guarding release sites. A small population also survives at Lake Iralalaro in Timor-Leste, which makes protecting that wetland important.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Possibly extinct in the wild on Rote; small population in Timor-Leste; several hundred in captivity",
+    "clutch": "8–14 eggs, up to 3 clutches per year (captive data)",
+    "dietItems": [
+      "Small fish",
+      "Aquatic insects",
+      "Tadpoles",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Small lakes",
+      "Swamps",
+      "Rice paddies"
+    ],
+    "threats": [
+      "Pet trade collection",
+      "Wetland conversion",
+      "Tiny island range",
+      "Drought"
+    ]
+  },
+  "chelodina-novaeguineae": {
+    "appearance": "A compact snake-necked turtle with a broad, oval carapace up to about 22 cm, brown to dark grey and slightly widened at the back. The neck is long but not as extreme as in the fish-eating large-headed species, and the head is small and narrow. The plastron is pale yellow with darker seams. It closely resembles Cann's snake-necked turtle of northern Australia, populations of which were included in this species until 2002, and is told apart mainly by shell proportions and locality.",
+    "behavior": "It inhabits shallow, weedy swamps, lagoons and floodplain grasslands in the savanna lowlands of southern New Guinea. It is an ambush and stalking predator that strikes with a sudden lunge of the neck while opening its throat to create suction, swallowing insects, tadpoles, shrimp and small fish whole. As floodplains dry during the dry season it probably buries itself in mud or retreats to permanent water. It may walk overland between wetlands, as its Australian relatives do.",
+    "reproduction": "Its breeding has not been studied in detail in the wild. Females are believed to nest in soil near water and lay clutches of elongated, hard-shelled eggs, but clutch size, nesting season and incubation time have not been reliably recorded.",
+    "conservation": "The IUCN lists it as Least Concern because it is fairly widespread across the Trans-Fly lowlands of Papua New Guinea and Indonesian Papua. It is occasionally eaten locally and appears in the pet trade, but neither is thought to threaten the species overall. Large-scale agricultural development in the Merauke region and the spread of invasive species such as rusa deer and pigs in its floodplains could become problems. Field surveys are needed because its population size and trend are unknown.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; widespread in suitable habitat",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic insects",
+      "Tadpoles",
+      "Freshwater shrimp",
+      "Small fish"
+    ],
+    "habitats": [
+      "Swamps",
+      "Lagoons",
+      "Flooded grasslands",
+      "Savanna floodplains"
+    ],
+    "threats": [
+      "Agricultural development",
+      "Local harvest",
+      "Pet trade collection"
+    ]
+  },
+  "chelodina-oblonga": {
+    "appearance": "A long-necked turtle with a narrow, oblong carapace up to about 30 cm in large females, dark brown to black and often coated with algae. The neck is very long, close to the length of the carapace, and the head is slightly flattened with small eyes set near the top. The plastron is cream to pale yellow and fairly narrow, and males have longer, thicker tails and a slightly concave plastron. It is the only snake-necked turtle in southwestern Australia, so within its range it cannot be confused with any other native species.",
+    "behavior": "It lives in permanent and seasonal lakes, swamps and wetlands around Perth and across the southwest, including many suburban lakes and drains. It hunts fish, tadpoles, crustaceans and insects with a rapid neck strike, and also scavenges. When seasonal swamps dry in the hot summer it buries itself in mud or leaf litter and aestivates, or walks overland to find permanent water. Nesting females are often seen crossing roads, footpaths and gardens around Perth's lakes.",
+    "reproduction": "Females nest in two pulses, in spring (September–October) and again in early summer (December–January), laying clutches of roughly 3–16 elongated eggs in sandy soil, often well away from the water. Incubation is long, around 200 days, so hatchlings emerge in winter when the wetlands refill. Like other Chelodina, its sex is determined genetically rather than by nest temperature.",
+    "conservation": "The IUCN lists it as Near Threatened. Around Perth its wetlands are being drained, polluted and isolated by urban growth, while a drying climate is shortening the time seasonal swamps hold water. Large numbers of nesting females are killed on roads and many nests are dug up by foxes, ravens and dogs. Community programmes such as Perth's Turtle Watch and the TurtleSAT app help map nesting sites, and residents can help by driving carefully near wetlands in spring and early summer and helping turtles cross roads in the direction they are heading.",
+    "weight": "Up to about 1.5 kg",
+    "population": "Unknown; declining in urban Perth",
+    "clutch": "3–16 eggs, up to 2 clutches per season",
+    "dietItems": [
+      "Small fish",
+      "Tadpoles",
+      "Freshwater crayfish",
+      "Aquatic insects",
+      "Carrion"
+    ],
+    "habitats": [
+      "Lakes",
+      "Seasonal swamps",
+      "Urban wetlands",
+      "Drains and creeks"
+    ],
+    "threats": [
+      "Road mortality",
+      "Urbanisation",
+      "Fox and dog nest predation",
+      "Drying climate",
+      "Wetland pollution"
+    ]
+  },
+  "chelodina-parkeri": {
+    "appearance": "A robust long-necked turtle with an oval carapace up to about 27 cm, brown to grey and fairly smooth in adults. The head is broad and flattened, and the head and neck are usually patterned with distinctive pale yellowish reticulations or spots on a darker background, a feature that separates it from the plain-headed northern snake-necked turtle. The plastron is pale cream to yellow. Like other members of the large-headed Chelydera group it has a very long, thick neck.",
+    "behavior": "It is confined to the swamps, lakes and seasonally flooded grasslands of the Fly River floodplain and the Lake Murray region of southwestern Papua New Guinea, and adjacent Indonesian Papua. It spends most of its time in shallow, densely vegetated water, where it lies in wait or slowly stalks prey before striking. Its diet includes fish, snails and crustaceans. How it copes with dry-season retreat of the floodplain waters has not been studied.",
+    "reproduction": "Its reproduction is essentially undocumented in the wild. Whether it shares the unusual underwater nesting of its close relative, the northern snake-necked turtle, is not known, and clutch size and incubation are unrecorded.",
+    "conservation": "The IUCN lists it as Near Threatened, based on its restricted range and harvest pressure. It is eaten by local communities and has been collected for the pet trade, and the Fly River has been affected by sediment and pollution from upstream mining at Ok Tedi. It is not listed on CITES. It was described in 1976 by Anders Rhodin and Russell Mittermeier and named after Fred Parker, who collected many reptiles in the region, and more fieldwork is needed to judge its true status.",
+    "weight": "Unknown; probably 1–2 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Snails",
+      "Crustaceans",
+      "Aquatic insects"
+    ],
+    "habitats": [
+      "Swamps",
+      "Lakes",
+      "Seasonally flooded grasslands",
+      "Fly River floodplain"
+    ],
+    "threats": [
+      "Local harvest",
+      "Pet trade collection",
+      "Mining pollution",
+      "Restricted range"
+    ]
+  },
+  "chelodina-pritchardi": {
+    "appearance": "A small snake-necked turtle with a broad, oval carapace up to about 22 cm, dark brown and somewhat flattened. Its neck is long and slender and its head small and narrow, typical of the Chelodina longicollis group. The plastron is pale with darker seams. It is very similar to the New Guinea snake-necked turtle and was distinguished mainly by details of shell and plastron proportions, so locality is the best field guide.",
+    "behavior": "It is known only from a small area of the Port Moresby region, where it lives in lagoons, swamps and seasonal wetlands of the savanna lowlands. Like its close relatives it is presumed to stalk invertebrates, tadpoles and small fish and seize them with a neck strike and suction. During the dry season, when many wetlands shrink, it probably buries itself in mud or gathers in remaining pools. Detailed field studies have not been published.",
+    "reproduction": "Nothing reliable has been recorded on its reproduction in the wild. Clutch size, nesting season and incubation are unknown, though they are probably similar to those of other small Chelodina.",
+    "conservation": "The IUCN lists it as Vulnerable because it is known only from a very small range in Central Province, Papua New Guinea, close to the country's largest city. Its savanna wetlands face drainage, frequent burning and pollution as Port Moresby grows, and it has been collected for the pet trade. It was described in 1994 by Anders Rhodin and named after Peter Pritchard, a leading turtle biologist. Surveys to find out whether it survives in protected land, and how many remain, are urgently needed.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; very restricted range",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic insects",
+      "Crustaceans",
+      "Tadpoles",
+      "Small fish"
+    ],
+    "habitats": [
+      "Lagoons",
+      "Swamps",
+      "Savanna wetlands"
+    ],
+    "threats": [
+      "Urban expansion",
+      "Wetland drainage",
+      "Frequent fires",
+      "Pet trade collection"
+    ]
+  },
+  "chelodina-reimanni": {
+    "appearance": "An atypical snake-necked turtle with an oval carapace up to about 21 cm, brown to dark grey, and a strikingly short neck for its genus. Its head is broad and robust, with powerful jaws, rather than slim like that of the fish-catching species. The plastron is yellowish with dark seams. The short neck and heavy head separate it immediately from the long-necked New Guinea snake-necked turtle that shares its region.",
+    "behavior": "It lives in the swamps and seasonally flooded grasslands of the Trans-Fly lowlands around Merauke in Indonesian Papua and adjacent Papua New Guinea. Instead of lunging at fish it forages slowly along the bottom, crushing snails and other slow-moving invertebrates with its broad jaws. Its activity probably follows the wet and dry seasons, with retreat into mud or permanent water as the floodplains dry. It is rarely observed in the wild.",
+    "reproduction": "Very little is known about its breeding. Captive females lay small clutches of elongated, hard-shelled eggs, but wild nesting season, clutch size and incubation time have not been documented.",
+    "conservation": "The IUCN lists it as Near Threatened because of its small range and collection for trade. It was described in 1990 by Philippen and Grossmann, based largely on animals exported through the pet trade, and it is still traded in small numbers. Large agricultural schemes planned or under way in the Merauke region, including rice and oil-palm projects, threaten to transform its floodplain habitat. Its natural history and population status remain poorly known.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Small clutches (captive data); wild data lacking",
+    "dietItems": [
+      "Snails",
+      "Freshwater mussels",
+      "Aquatic insects",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Swamps",
+      "Seasonally flooded grasslands",
+      "Trans-Fly lowlands"
+    ],
+    "threats": [
+      "Agricultural development",
+      "Pet trade collection",
+      "Wetland drainage"
+    ]
+  },
+  "chelodina-rugosa": {
+    "appearance": "A large long-necked turtle with an oval, rather flattened carapace up to about 40 cm, dark brown to black and often rough or wrinkled in texture, which gives the species its name (rugosa means wrinkled). The head is broad and flat and the neck is massive and very long, often roughly as long as the carapace. The plastron is cream to yellow. Its large size, broad head and lack of bold head markings distinguish it from Cann's snake-necked turtle and from the reticulated-headed Parker's snake-necked turtle.",
+    "behavior": "It lives in billabongs, swamps and floodplain wetlands across tropical northern Australia and southern New Guinea, many of which dry out each year. It hunts fish, crustaceans and frogs with a rapid strike and suction, often lying in ambush among vegetation. As the dry season advances it buries itself in the drying mud and aestivates for months until the wet season refills the swamps. Aboriginal hunters traditionally find aestivating turtles by probing the dry mud with their feet or a stick.",
+    "reproduction": "It has one of the most unusual nesting strategies of any reptile: females dig nests and lay eggs underwater in the mud of flooded swamps late in the wet season. The embryos stay in arrested development until the water recedes and the soil warms, then complete development, so the total time from laying to hatching is highly variable and can exceed several months. Clutches typically hold about 10–20 elongated eggs.",
+    "conservation": "The IUCN lists it as Least Concern because of its wide range and secure populations, many within Kakadu and other protected areas. It remains an important traditional food in Arnhem Land and Cape York, and harvests have been studied in collaboration with Aboriginal communities to keep them sustainable. Feral pigs, which root out aestivating turtles and nests, and buffalo that damage wetlands are the main local threats, and invasive cane toads may poison some turtles. Climate change and saltwater intrusion into coastal floodplains are emerging concerns.",
+    "weight": "Up to about 3 kg",
+    "population": "Unknown; widespread and locally common",
+    "clutch": "About 10–20 eggs, laid underwater",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Frogs",
+      "Aquatic insects"
+    ],
+    "habitats": [
+      "Billabongs",
+      "Floodplain swamps",
+      "Seasonal wetlands",
+      "Lagoons"
+    ],
+    "threats": [
+      "Feral pigs",
+      "Buffalo wetland damage",
+      "Saltwater intrusion",
+      "Cane toads"
+    ]
+  },
+  "chelodina-steindachneri": {
+    "appearance": "A small snake-necked turtle with a remarkably flat, almost circular carapace up to about 20 cm, which earned it the nickname dinner-plate turtle. The shell is pale to mid brown, and the neck, though long, is relatively shorter than in most Chelodina. The head is small and narrow, and the plastron is cream to yellow. Its round, plate-like shell and its desert range make it unmistakable among Australian turtles.",
+    "behavior": "It inhabits the arid Pilbara, Gascoyne and Murchison regions of Western Australia, where rivers flow only after cyclonic or winter rains and otherwise shrink to isolated pools or disappear. When water vanishes it buries itself in sand or mud of the riverbed and stays dormant, possibly for more than a year, until the next flow. Once floods arrive it emerges quickly to feed on insects, tadpoles and crustaceans and to breed. It can also travel overland across claypans and between river pools after rain.",
+    "reproduction": "Its reproduction in the wild is poorly known, but breeding appears to be timed opportunistically around rain and river flow. Females lay small clutches of elongated, hard-shelled eggs in banks near water. Incubation length and age at maturity are not documented.",
+    "conservation": "The IUCN lists it as Least Concern, as much of its huge, sparsely populated range remains intact. Local threats include groundwater extraction and dewatering for iron-ore mining, which can lower or dry permanent pools, along with trampling of pools by cattle and feral camels. Climate change could alter the timing and reliability of the rains it depends on. Because it is so seldom seen, basic monitoring of its populations is limited.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; widespread but rarely seen",
+    "clutch": "Small clutches (few data)",
+    "dietItems": [
+      "Aquatic insects",
+      "Tadpoles",
+      "Freshwater shrimp",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Ephemeral river pools",
+      "Claypans",
+      "Desert riverbeds"
+    ],
+    "threats": [
+      "Mining dewatering",
+      "Groundwater extraction",
+      "Livestock trampling",
+      "Climate change"
+    ]
+  },
+  "chelodina-walloyarrina": {
+    "appearance": "A large-headed long-necked turtle with an oval, moderately flattened carapace up to about 30 cm, brown to grey-brown. Its broad, flattened head and thick, very long neck mark it as part of the fish-eating Chelydera group, alongside the northern and sandstone snake-necked turtles. The plastron is pale cream to yellow. It is extremely similar to those relatives and to Kuchling's long-necked turtle, so identification relies on locality and genetics rather than field marks.",
+    "behavior": "It inhabits rivers and permanent pools in the rugged sandstone country of the Kimberley, where water may persist only in deep gorges and rock pools through the long dry season. It is a sit-and-wait predator that strikes at passing fish and freshwater crayfish with a fast neck lunge and suction. It rarely leaves the water and is seldom seen basking. Its seasonal movements and activity patterns have not been studied.",
+    "reproduction": "Its breeding biology is unknown. Clutch size, nesting season and incubation time have never been recorded in the wild.",
+    "conservation": "It has not been evaluated by the IUCN. It was described in 2007 by McCord and Joseph-Ouni, but its status as a separate species is disputed, and a 2025 revision synonymised it with Kuchling’s long-necked turtle, an older name that takes priority. Its remote range is relatively undisturbed, though feral cattle, donkeys and pigs, changed fire regimes and future water development in the Kimberley could affect its pools. Resolving its taxonomy is the first step toward any formal assessment.",
+    "weight": "Unknown; probably 1–3 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Freshwater crayfish",
+      "Shrimp"
+    ],
+    "habitats": [
+      "Rivers",
+      "Permanent pools",
+      "Sandstone gorges"
+    ],
+    "threats": [
+      "Feral livestock",
+      "Altered fire regimes",
+      "Water development"
+    ]
+  },
+  "chelus-fimbriata": {
+    "appearance": "An unmistakable turtle with a rough, knobbly carapace up to about 45 cm, brown to dark grey, bearing three lumpy keels and often coated with algae. The head is huge, flat and triangular, fringed with flaps and frills of skin, and ends in a long, tubular snout used as a snorkel; the eyes are tiny. The neck is thick, long and covered in fleshy tubercles, and the limbs are small. Hatchlings are pinkish or tan with a rough, scalloped shell, and the similar Orinoco mata mata differs mainly in subtle shell shape and head proportions.",
+    "behavior": "It lives in slow, muddy and blackwater streams, swamps and flooded forest across the Amazon basin, where it rests motionless on the bottom looking like a pile of leaves and bark. It breathes by stretching its snorkel to the surface rather than swimming up. When a fish swims close, detected partly by the skin flaps that sense water movement, it opens its enormous mouth and expands its throat in a fraction of a second, sucking the prey in; it then expels the water and swallows the fish whole, since it cannot chew. It is a weak swimmer that mostly walks along the bottom and is largely nocturnal.",
+    "reproduction": "Females nest from roughly October to December, laying clutches of about 12–28 nearly spherical, brittle-shelled eggs. Incubation is long, around 200 days in captivity. Age at maturity in the wild is unknown.",
+    "conservation": "The IUCN lists it as Least Concern and it is still widespread, but it is one of the most heavily smuggled turtles in South America, with thousands of hatchlings seized in Peru, Colombia and Brazil each year. In 2022 both mata mata species were added to CITES Appendix II to regulate international trade. Habitat loss from Amazon deforestation and river pollution add local pressure. Choosing only legal, captive-bred animals, or better still not buying wild turtles at all, helps reduce the illegal trade.",
+    "weight": "Up to about 15 kg",
+    "population": "Unknown; widespread",
+    "clutch": "About 12–28 eggs",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates",
+      "Tadpoles"
+    ],
+    "habitats": [
+      "Blackwater streams",
+      "Swamps",
+      "Flooded forest",
+      "Muddy pools"
+    ],
+    "threats": [
+      "Illegal pet trade",
+      "Deforestation",
+      "River pollution"
+    ]
+  },
+  "chelus-orinocensis": {
+    "appearance": "Like its Amazonian twin, it has a rough, three-keeled brown carapace up to about 45 cm, a broad, flat triangular head fringed with skin flaps, a tubular snorkel snout and a thick, tuberculate neck. The two species are separated mainly by subtle differences: the Orinoco mata mata tends to have a more rectangular carapace outline, a differently proportioned head and differences in plastron and hatchling colouration. In the field the most reliable guide is locality, since the two occupy separate river basins. Hatchlings are tan to pinkish with fringed, scalloped shells.",
+    "behavior": "It lives in slow blackwater rivers, flooded forest and swampy pools of the Orinoco and Rio Negro basins, lying camouflaged on the bottom among leaf litter. It is a pure ambush predator, waiting motionless until a fish swims close and then gaping and expanding its throat to suck the prey in. It breathes by raising its snorkel-like snout to the surface without moving its body. It is a poor swimmer, largely nocturnal, and walks rather than swims along the bottom.",
+    "reproduction": "Its reproduction has not been studied separately from the Amazon mata mata, but it is thought to be similar, with clutches of a dozen or more nearly spherical, brittle eggs and a long incubation of several months. Nesting season in the Orinoco basin is not well documented.",
+    "conservation": "It was recognised as a separate species in 2020 by Mario Vargas-Ramírez and colleagues, whose DNA analysis showed the Orinoco and Amazon lineages split roughly 13 million years ago. It has not yet been evaluated by the IUCN. Large numbers of mata matas are trafficked from Colombia and Venezuela, and in 2022 both Chelus species were placed on CITES Appendix II. Because it has a smaller range than once assumed for the mata mata as a whole, researchers have called for a separate assessment and better control of illegal trade.",
+    "weight": "Unknown; probably similar to the Amazon mata mata (up to ~15 kg)",
+    "population": "Unknown",
+    "clutch": "Probably 12+ eggs (few data)",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates"
+    ],
+    "habitats": [
+      "Blackwater rivers",
+      "Flooded forest",
+      "Swampy pools"
+    ],
+    "threats": [
+      "Illegal pet trade",
+      "Habitat degradation",
+      "Oil and mining pollution"
+    ]
+  },
+  "elseya-albagula": {
+    "appearance": "A large short-necked river turtle with a smooth, oval carapace up to about 45 cm, brown to dark grey, often flared and slightly serrated at the rear in younger animals. Its head is large, with a hard, horny shield on top, strong jaws and two short barbels under the chin. Adult females develop a bright white or cream throat and lower jaw that give the species its name, while males and juveniles have darker heads. Hatchlings have strongly serrated shells, and the white throat and large size help separate adults from Krefft's turtle, which shares its rivers.",
+    "behavior": "It lives in deep, flowing pools of the Fitzroy, Burnett and Mary rivers in Queensland and spends long periods submerged. It can absorb a large share of its oxygen through the lining of its cloaca, which lets it stay underwater for long periods in well-oxygenated flowing water but makes it vulnerable when dams create stagnant, low-oxygen water. It is mainly herbivorous as an adult, feeding on fallen fruits, leaves, flowers and algae, plus some invertebrates. It seldom basks and rarely leaves the water except to nest.",
+    "reproduction": "Unusually for an Australian turtle, it nests from late autumn into winter, laying clutches of roughly 10–20 hard-shelled eggs in riverbanks. Development is slow through the cool months, so incubation lasts several months. It is long-lived and slow to mature, probably taking more than 15 years.",
+    "conservation": "It has not been assessed by the IUCN, but it is listed as Critically Endangered under Australia’s EPBC Act, because populations have become dominated by old adults with very few juveniles. Nests are dug up by foxes, pigs and goannas and trampled by cattle, and in some areas almost no eggs survive. Dams and weirs drown riffles, flood nesting banks and block movements. Local groups and agencies now fence nesting banks, protect clutches and remove predators, but recovery will take decades because the turtle matures so slowly.",
+    "weight": "Up to about 5 kg",
+    "population": "Unknown; few juveniles, ageing populations",
+    "clutch": "About 10–20 eggs, one clutch per year",
+    "dietItems": [
+      "Fallen fruit",
+      "Leaves",
+      "Algae",
+      "Aquatic plants",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Deep river pools",
+      "Flowing rivers",
+      "Sandy or rocky riverbeds"
+    ],
+    "threats": [
+      "Nest predation",
+      "Cattle trampling",
+      "Dams and weirs",
+      "Reduced water quality",
+      "Drought"
+    ]
+  },
+  "elseya-branderhorsti": {
+    "appearance": "A large, robust snapping turtle with a broad, oval carapace up to about 40 cm, dark brown to black and fairly smooth in adults. It has a big head with strong, sharp-edged jaws, a horny head shield and short chin barbels. The plastron is pale yellow to cream. It resembles the New Guinea snapping turtle but has been treated as separate based on shell shape and its southern lowland distribution.",
+    "behavior": "It lives in the rivers, swamps and lagoons of the Merauke region of Indonesian Papua and adjacent southern lowlands. It is a powerful omnivore that eats large amounts of fallen fruit and plant material, along with snails, insects and other invertebrates. Like other Elseya it spends most of its time in the water and is probably capable of extended dives. Details of its daily and seasonal activity are not documented.",
+    "reproduction": "Its reproduction in the wild has not been studied. Like other Elseya it presumably lays hard-shelled eggs in riverbanks, but clutch size, nesting season and incubation time are unknown.",
+    "conservation": "The IUCN lists it as Vulnerable, in part because of the Asian turtle trade, and its population size and trend are unknown. It is hunted locally for meat and eggs, and large agricultural developments around Merauke are converting lowland habitats. It was described by Ouwens in 1914 and named after Branderhorst, who collected the original specimens, and its distinctness from other New Guinea snapping turtles has been debated since. Basic surveys are needed before its status can be judged.",
+    "weight": "Unknown; probably several kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fallen fruit",
+      "Aquatic plants",
+      "Snails",
+      "Insects"
+    ],
+    "habitats": [
+      "Lowland rivers",
+      "Swamps",
+      "Lagoons"
+    ],
+    "threats": [
+      "Local harvest",
+      "Agricultural development",
+      "Egg collection"
+    ]
+  },
+  "elseya-dentata": {
+    "appearance": "A sturdy short-necked turtle with a broad, oval, rather high carapace up to about 35 cm, brown to olive and smooth in adults, serrated at the rear in juveniles. The head is broad with a hard, horny shield on top, powerful sharp-edged jaws and a pair of short chin barbels. The plastron is pale yellow to cream. It can be told from the Emydura turtles of the same rivers by its larger head shield, heavier jaws and lack of a bright facial stripe.",
+    "behavior": "It inhabits large permanent rivers and deep pools such as the Victoria and Daly in the Northern Territory and rivers of the eastern Kimberley. It feeds heavily on figs, pandanus fruits and other fruits that drop from riverside trees, gathering beneath them during fruiting, and also takes leaves, aquatic plants and invertebrates. It spends most of its time underwater and seldom basks in the open. Activity continues year round in the warm tropics, though movements are limited during the dry season.",
+    "reproduction": "Nesting appears to take place mainly in the dry season, with females laying modest clutches of hard-shelled eggs in sandy banks. As in some other tropical Elseya, embryos may pause development before completing incubation. Detailed clutch sizes, incubation times and age at maturity are poorly documented.",
+    "conservation": "It has not been evaluated by the IUCN and is generally considered secure, with much of its range in remote country. Potential threats include feral pigs and buffalo damaging riverbanks and eating eggs, weeds such as para grass and mimosa altering riverbanks, and future water extraction or damming of northern rivers. It is taken in small numbers as traditional food. Several populations once included in this species have recently been described as separate species, so its true range is smaller than once thought.",
+    "weight": "Unknown; large adults probably 3–5 kg",
+    "population": "Unknown; locally common",
+    "clutch": "Modest clutches (poorly documented)",
+    "dietItems": [
+      "Figs",
+      "Pandanus fruit",
+      "Leaves",
+      "Aquatic plants",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Large permanent rivers",
+      "Deep pools",
+      "Riparian forest margins"
+    ],
+    "threats": [
+      "Feral pigs and buffalo",
+      "Invasive weeds",
+      "Water extraction",
+      "Dam proposals"
+    ]
+  },
+  "elseya-flaviventralis": {
+    "appearance": "A short-necked snapping turtle with an oval brown carapace up to about 30 cm and, as its name says, a bright yellow plastron and undersides. Like other Elseya it has a broad head with a horny shield on top, strong jaws and short chin barbels. Juveniles have serrated rear shell edges that smooth with age. Its vivid yellow belly and range in Arnhem Land help distinguish it from the closely related northern snapping turtle.",
+    "behavior": "It lives in permanent rivers and spring-fed pools of Arnhem Land, including streams on the edge of the sandstone escarpment. It eats a lot of fruit falling from riverside trees, especially figs and pandanus, plus leaves, aquatic plants and invertebrates. It spends most of its time underwater, emerging rarely, and is mostly active in clear, flowing water. Its behaviour has been little studied.",
+    "reproduction": "Its reproduction has not been described in detail. Nesting is presumed to occur in sandy banks along its rivers, but clutch size, nesting season and incubation time have not been documented.",
+    "conservation": "It was formally described in 2016 by Scott Thomson and Arthur Georges and has not yet been evaluated by the IUCN. Much of its range lies on Aboriginal land in Arnhem Land, where it is relatively remote from development. Possible threats include feral pigs and buffalo, weeds, and altered fire regimes affecting riverbanks. Working with Indigenous rangers to survey its rivers is the main way to learn more about its status.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Figs",
+      "Pandanus fruit",
+      "Aquatic plants",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Permanent rivers",
+      "Spring-fed pools",
+      "Escarpment streams"
+    ],
+    "threats": [
+      "Feral pigs and buffalo",
+      "Invasive weeds",
+      "Altered fire regimes"
+    ]
+  },
+  "elseya-irwini": {
+    "appearance": "A short-necked river turtle with an oval brown to dark grey carapace up to about 30 cm. Adult females often have strikingly pale heads, from cream to almost white, sometimes with pinkish tones, while males usually have darker heads with lighter markings. The head carries a horny shield on top and strong jaws, with short chin barbels. Juveniles have serrated rear shell edges, and the pale-headed females are distinctive within the Burdekin system.",
+    "behavior": "It lives in clear, flowing rivers with sandy and rocky beds in the Burdekin catchment of north Queensland, including the Burdekin, Bowen and Broken rivers. It can take up oxygen through its cloaca, allowing long dives in well-oxygenated water. It is an omnivore that eats aquatic plants, fruit, insects and snails. It spends most of its time in deep pools and riffles and is rarely seen basking.",
+    "reproduction": "Its breeding biology is poorly documented, with only scattered records of nesting in sandy riverbanks. Clutch size, incubation time and age at maturity have not been reliably measured in the wild.",
+    "conservation": "It has not been evaluated by the IUCN. It was described by John Cann in 1997 and named after the Irwin family after Bob Irwin collected specimens in the Burdekin system. The Burdekin Falls Dam drowned stretches of river habitat, and further water infrastructure, agricultural runoff, cattle trampling and feral pigs digging up nests are concerns. More survey work is needed to understand its distribution and how well populations are recruiting.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fallen fruit",
+      "Insects",
+      "Snails"
+    ],
+    "habitats": [
+      "Clear flowing rivers",
+      "Rocky pools",
+      "Sandy riverbeds"
+    ],
+    "threats": [
+      "Dams and weirs",
+      "Agricultural runoff",
+      "Cattle trampling",
+      "Feral pigs"
+    ]
+  },
+  "elseya-lavarackorum": {
+    "appearance": "A short-necked snapping turtle with an oval, brown to dark grey carapace up to about 35 cm, often coated with algae. The head is broad with a horny shield, powerful jaws and short chin barbels, and adults may have pale or yellowish areas on the side of the head. The plastron is pale yellow to cream. It is the only Elseya in its Gulf rivers, where it can be told from the Emydura species by its heavier head and lack of a bright facial stripe.",
+    "behavior": "It lives in clear, spring-fed rivers such as Lawn Hill Creek and the Gregory and Nicholson rivers, lined with pandanus and paperbarks, where the water stays permanent through the dry season. It feeds largely on fruit and leaves that fall from riverside trees, especially figs and pandanus, along with aquatic plants and invertebrates. It is often visible to visitors in the clear gorge pools of Boodjamulla (Lawn Hill) National Park. It is active year round in the warm tropics.",
+    "reproduction": "Its breeding biology has been little studied. Females nest in sandy or gravelly banks during the dry season, and clutches are believed to be modest, but clutch size and incubation time have not been well documented.",
+    "conservation": "It has not been assessed by the IUCN, but it is listed as Endangered under Australia’s EPBC Act and Vulnerable under Queensland law. It was first described in 1994 by Arthur White and Mike Archer from Pleistocene fossils at Riversleigh, and only later matched to living turtles in nearby rivers, making it a rare case of a species named from fossils that turned out to be alive. Its range is small and confined to a few spring-fed systems, so it is vulnerable to water extraction, mining, feral pigs and cattle damaging riverbanks and nests, and weeds. Boodjamulla National Park protects key habitat, and nest protection and monitoring with Traditional Owners are under way.",
+    "weight": "Unknown; probably several kg",
+    "population": "Unknown; small range",
+    "clutch": "Unknown (probably modest)",
+    "dietItems": [
+      "Figs",
+      "Pandanus fruit",
+      "Leaves",
+      "Aquatic plants",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Spring-fed rivers",
+      "Gorge pools",
+      "Pandanus-lined creeks"
+    ],
+    "threats": [
+      "Water extraction",
+      "Mining",
+      "Feral pigs",
+      "Cattle trampling",
+      "Invasive weeds"
+    ]
+  },
+  "elseya-novaeguineae": {
+    "appearance": "A medium to large snapping turtle with an oval carapace up to about 30 cm, dark brown to black, with serrated rear edges in juveniles. It has a broad head with a hard horny shield on top, strong jaws and short chin barbels. The plastron is pale yellowish, sometimes with darker blotches. Within its range in western New Guinea it can be told from the Emydura turtles by its broader head and heavier jaws, and from other Elseya mainly by range.",
+    "behavior": "It lives in rivers, streams and lakes of the Bird’s Head and Bomberai peninsulas and Waigeo Island in western New Guinea. It is an opportunistic omnivore that eats fallen fruit, leaves and aquatic plants as well as insects, snails and carrion. It spends most of its time in the water and basks infrequently. Little else is documented about its behaviour.",
+    "reproduction": "Its reproduction is poorly documented. Females lay hard-shelled eggs in sandy or soil banks, but clutch size, nesting season and incubation time in the wild have not been reliably recorded.",
+    "conservation": "The IUCN lists it as Least Concern, though that assessment predates the 2015 taxonomic revision. It is commonly hunted for food in parts of its range, and eggs are also taken. Its taxonomy was revised in 2015, when several populations once assigned to it were recognised as separate species, so its true range and abundance need reassessment. Deforestation, logging and mining in New Guinea are growing pressures on its rivers.",
+    "weight": "Unknown; probably several kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fallen fruit",
+      "Aquatic plants",
+      "Insects",
+      "Snails",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Streams",
+      "Lakes"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Egg collection",
+      "Logging",
+      "Mining"
+    ]
+  },
+  "elseya-rhodini": {
+    "appearance": "A short-necked snapping turtle with an oval brown carapace up to about 30 cm and the typical Elseya head: broad, with a horny shield on top, strong jaws and short chin barbels. Juveniles have serrated rear shell margins. It differs from neighbouring Elseya mainly in skull and shell details and genetics rather than obvious colour features. Locality is the most practical guide to identification.",
+    "behavior": "It lives in forested rivers and streams draining the southern slopes of New Guinea's central ranges. Like its relatives it is believed to be an omnivore that eats fallen fruit and plant matter as well as invertebrates. It is probably largely aquatic and rarely basks. Its ecology has hardly been studied.",
+    "reproduction": "Nothing has been published about its reproduction. Clutch size, nesting season and incubation are unknown.",
+    "conservation": "The IUCN lists it as Least Concern. It was described in 2015 by Scott Thomson and colleagues during a genetic and morphological revision of New Guinea's Elseya and named after Anders Rhodin, founder of the Chelonian Research Foundation. Its population size and trend are unknown. Mining, logging and hunting in southern New Guinea are potential threats that have not yet been assessed for this species.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fallen fruit",
+      "Aquatic plants",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Forested rivers",
+      "Mountain-slope streams"
+    ],
+    "threats": [
+      "Logging",
+      "Mining",
+      "Hunting for food"
+    ]
+  },
+  "elseya-schultzei": {
+    "appearance": "A short-necked snapping turtle with an oval, brown to dark grey carapace up to about 30 cm. It has the broad head, horny head shield, strong jaws and chin barbels of its genus, and juveniles show serrated rear shell edges. The plastron is pale. It is difficult to separate from other New Guinea Elseya without genetic or detailed anatomical study.",
+    "behavior": "It inhabits the large river systems of northern New Guinea, including the Sepik and its oxbow lakes and tributary streams. It feeds heavily on fallen fruit and plant matter, adding insects, snails and other invertebrates. It is largely aquatic and seldom seen out of the water. Its behaviour has not been studied in detail.",
+    "reproduction": "Its reproduction is undocumented in the scientific literature. Nesting is presumed to occur on riverbanks, but clutch size, season and incubation are unknown.",
+    "conservation": "It has not been evaluated by the IUCN. Named by Vogt in 1911 after the German collector Leonhard Schultze, it was long lumped with the New Guinea snapping turtle until DNA studies published in 2015 showed it to be distinct, reviving the old name after about a century. It is eaten by communities along the Sepik and other rivers. Its population status is unknown, and surveys are needed.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fallen fruit",
+      "Aquatic plants",
+      "Insects",
+      "Snails"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Oxbow lakes",
+      "Streams"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Egg collection",
+      "Logging"
+    ]
+  },
+  "elusor-macrurus": {
+    "appearance": "A large river turtle with a smooth, elongated brown to olive carapace up to about 50 cm, often carrying long green strands of algae on the shell and head that look like a punk hairdo. The head is relatively small with large chin barbels. Males have an enormous, thick tail, up to about two-thirds the length of the carapace, which is among the longest relative to body size of any turtle and gives the species its name macrurus, meaning big tail. Hatchlings are small and dark, and the huge tail of adult males is unlike any other Australian turtle.",
+    "behavior": "It lives only in the Mary River catchment in southeastern Queensland, favouring flowing, well-oxygenated reaches with riffles, deep pools and plenty of underwater cover. Using a highly developed cloacal respiration system, it can stay submerged for long periods, reportedly up to about three days, drawing oxygen from the water flowing through its cloaca. It feeds on algae, aquatic plants, insect larvae and molluscs, foraging mostly on the riverbed. It rarely basks and is shy and difficult to observe.",
+    "reproduction": "Females nest from about October to January on sandy banks along the river, laying clutches of roughly 10–25 eggs, typically around 14. Incubation takes around two months. Maturity comes very late, at around 25 years or more, which makes populations slow to recover.",
+    "conservation": "The IUCN lists it as Endangered, and it is listed as Endangered under Australia's EPBC Act. In the 1960s and 1970s thousands of hatchlings a year were collected from nesting banks and sold as penny turtles before scientists described the species in 1994, and populations are now dominated by old adults. Fox, dog and goanna predation of nests, cattle trampling, sand extraction and changed river flows add to the pressure. In 2009 the federal government rejected the Traveston Crossing Dam on the Mary River partly to protect this turtle, and local groups such as the Tiaro and District Landcare Group fence and guard nests each season.",
+    "weight": "Several kg; large males heaviest",
+    "population": "Unknown; few juveniles in most reaches",
+    "clutch": "About 10–25 eggs (average ~14)",
+    "dietItems": [
+      "Algae",
+      "Aquatic plants",
+      "Insect larvae",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Flowing river reaches",
+      "Riffles",
+      "Deep pools",
+      "Sandy nesting banks"
+    ],
+    "threats": [
+      "Nest predation",
+      "Historic pet collection",
+      "Cattle trampling",
+      "Sand extraction",
+      "River regulation"
+    ]
+  },
+  "emydura-macquarii": {
+    "appearance": "A medium-sized short-necked turtle with a smooth, oval carapace that is usually up to about 30 cm, though some coastal and river populations grow larger. The shell is brown to olive or dark grey, and the plastron is cream to pale yellow. A pale yellow to cream stripe runs from the corner of the mouth along the side of the head, and the head has fine yellow markings in young animals. Females grow larger than males, and the short neck and facial stripe separate it from the long-necked Chelodina turtles of the same rivers.",
+    "behavior": "It is a familiar sight basking in groups on logs, rocks and banks along the Murray, Darling and coastal rivers of eastern Australia. Juveniles are mostly carnivorous, eating insects and small invertebrates, but adults switch increasingly to algae, aquatic plants and filamentous algae, plus carrion. In the south it becomes largely inactive in winter, resting on the bottom or under banks. It is a strong swimmer and can move considerable distances along rivers.",
+    "reproduction": "Females nest in spring and early summer, mainly October to December, often in sandy banks within a short walk of the water, and lay one or two clutches of about 10–30 elongated eggs. Incubation takes around 50–80 days depending on temperature, and sex is determined genetically (an XY system) rather than by nest temperature. Males mature earlier and at a smaller size than females, which may take around 10 years.",
+    "conservation": "The IUCN lists it as Least Concern, and it is still widespread, but many populations are ageing because so few young survive. Introduced foxes have been recorded destroying more than 90% of nests along parts of the Murray, and drowning in fishing nets, river regulation and drought add to losses. Citizen science projects such as TurtleSAT and the 1 Million Turtles programme, run with Western Sydney University, recruit volunteers to map nests and build protected nesting sites. Reporting nests and turtle sightings, and protecting nesting banks from foxes, all help.",
+    "weight": "Up to about 4 kg in large females",
+    "population": "Unknown; widespread but declining in parts of the Murray–Darling",
+    "clutch": "About 10–30 eggs, 1–2 clutches per season",
+    "dietItems": [
+      "Filamentous algae",
+      "Aquatic plants",
+      "Insects",
+      "Snails",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Billabongs",
+      "Farm dams"
+    ],
+    "threats": [
+      "Fox nest predation",
+      "River regulation",
+      "Drowning in nets",
+      "Drought",
+      "Road mortality"
+    ]
+  },
+  "emydura-subglobosa": {
+    "appearance": "A colourful short-necked turtle with a fairly high, rounded dark grey to brown carapace up to about 25 cm. Its plastron and the underside of the marginals are washed with bright red, pink or salmon, especially vivid in juveniles. A yellow stripe runs from the snout through the eye along the side of the head, with another along the jaw, often edged with red. Older adults can lose much of the red colouring, but the facial stripes and rounded shell remain good identifiers.",
+    "behavior": "It lives in rivers, lagoons, swamps and lakes in southern New Guinea and the Jardine River area of northern Cape York. It is a keen basker, often seen on logs and banks in the sun. It is omnivorous, eating fruit and aquatic plants as well as insects, snails and small fish, with juveniles more carnivorous than adults. It is active year round in the tropics.",
+    "reproduction": "In captivity females lay several clutches a year, each of roughly 5–15 elongated eggs, which hatch after about 50–75 days. Wild nesting in its native habitat has been little studied, and sex determination and age at maturity in the wild are not well documented.",
+    "conservation": "The IUCN lists it as Least Concern. It is widely bred in captivity and is one of the most popular side-necked turtles in the pet trade, where it is often called the pink-bellied side-neck, which reduces the need for wild collection. In New Guinea it is eaten locally and some wild animals are exported. Its small Australian population, confined to the Jardine River area, deserves monitoring.",
+    "weight": "Up to about 1.5 kg",
+    "population": "Unknown; common in parts of its range",
+    "clutch": "About 5–15 eggs, several clutches per year (captive data)",
+    "dietItems": [
+      "Fruit",
+      "Aquatic plants",
+      "Insects",
+      "Snails",
+      "Small fish"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lagoons",
+      "Swamps",
+      "Lakes"
+    ],
+    "threats": [
+      "Pet trade collection",
+      "Local harvest",
+      "Habitat degradation"
+    ]
+  },
+  "emydura-tanybaraga": {
+    "appearance": "A short-necked turtle with an oval, brown to olive carapace up to about 30 cm and a pale plastron. Its most obvious feature is a yellow stripe running from behind the eye along the side of the head, which gives it the common name yellow-faced turtle. The head is relatively narrow compared with the snapping turtles of the genus Elseya, and it lacks their heavy horny head shield. The yellow rather than red facial stripe distinguishes it from the northern red-faced turtle.",
+    "behavior": "It frequents floodplain lagoons, billabongs and slow river reaches across northern Australia from the Northern Territory to the Gulf of Carpentaria. It basks openly on logs and banks, often in groups. It eats a mixed diet of aquatic plants, fallen fruit and invertebrates. It is active year round, though movement is restricted when floodplain waters retreat in the dry season.",
+    "reproduction": "Its breeding biology is poorly known. Nesting probably occurs in the dry season in sandy banks near water, but clutch size and incubation time have not been documented in detail.",
+    "conservation": "It has not been evaluated by the IUCN. It was described by John Cann in 1997, and much of its range lies in remote country with relatively little development. Potential threats include feral pigs and buffalo damaging nesting banks, invasive weeds, and water extraction from northern rivers. Its population size and trend are unknown.",
+    "weight": "Unknown; probably 1–2 kg",
+    "population": "Unknown; locally common",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fallen fruit",
+      "Insects",
+      "Snails"
+    ],
+    "habitats": [
+      "Floodplain lagoons",
+      "Billabongs",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Feral pigs and buffalo",
+      "Invasive weeds",
+      "Water extraction"
+    ]
+  },
+  "emydura-victoriae": {
+    "appearance": "A short-necked turtle with an oval, brown to grey carapace up to about 26 cm and a pale plastron. It is named for the vivid red to orange stripe that runs from behind the eye along the side of the face, often with a second stripe along the jaw. The head is moderately sized without the heavy shield of Elseya. The red facial stripe separates it from the yellow-faced turtle, though colours can fade in preserved or very old animals.",
+    "behavior": "It lives in rivers, billabongs and waterholes of the Victoria and Daly river systems in the Northern Territory and adjacent parts of the Kimberley. It basks readily on logs and rocks in the sun. It eats aquatic plants, fruit, insects and snails, foraging both on the bottom and among vegetation. It is active year round in its tropical range.",
+    "reproduction": "Little is published on its reproduction. Like other Emydura it is presumed to lay elongated, hard-shelled eggs in sandy riverbanks, but clutch size, season and incubation are poorly documented.",
+    "conservation": "It has not been evaluated by the IUCN and is considered common in suitable habitat. Its rivers are fairly remote, but feral pigs, buffalo and cattle degrade banks and eat or trample nests, and future water extraction or dams on northern rivers could affect it. It is sometimes taken as traditional food. Its taxonomy within Emydura has been debated, and genetic studies continue to refine the species boundaries.",
+    "weight": "Unknown; probably 1–2 kg",
+    "population": "Unknown; common in suitable habitat",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Insects",
+      "Snails"
+    ],
+    "habitats": [
+      "Rivers",
+      "Billabongs",
+      "Waterholes"
+    ],
+    "threats": [
+      "Feral pigs and buffalo",
+      "Cattle trampling",
+      "Water extraction"
+    ]
+  },
+  "flaviemys-purvisi": {
+    "appearance": "A small to medium short-necked turtle with an oval, smooth, dark brown carapace up to about 25 cm and a pale plastron. The head carries a hard, horny shield, the helmet of its common name, and there are barbels under the chin; the genus name Flaviemys means yellow turtle. It is separated from other short-necked turtles in its catchment, including the introduced Murray River turtle, by its helmet-like head shield and lack of a bold pale facial stripe.",
+    "behavior": "It lives in clear, rocky streams and pools of the Manning River catchment on the mid-north coast of New South Wales. It is largely aquatic and forages on the bottom for algae, aquatic plants and invertebrates. It seems to prefer flowing, well-oxygenated water and is rarely seen basking. Little else is known about its seasonal activity.",
+    "reproduction": "Its reproduction is poorly documented in the wild. Nesting is thought to take place in sandy or gravelly banks near the river, but clutch size and incubation time have not been well recorded.",
+    "conservation": "The IUCN lists it as Data Deficient, an old assessment, although its entire known natural range is a single river catchment, so drought, bushfire, disease or a pollution event could affect the whole species. Since the 2015 virus outbreak that devastated the closely related Bellinger River turtle, managers in New South Wales have treated disease as a major risk and monitor its populations closely. It was named in 1985 and given its own genus, Flaviemys, in 2013, although most recent checklists place it in Myuchelys.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown; single catchment",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Algae",
+      "Aquatic plants",
+      "Insect larvae",
+      "Snails"
+    ],
+    "habitats": [
+      "Clear rocky streams",
+      "River pools"
+    ],
+    "threats": [
+      "Disease outbreaks",
+      "Drought",
+      "Bushfire",
+      "Water extraction",
+      "Fox nest predation"
+    ]
+  },
+  "hydromedusa-maximiliani": {
+    "appearance": "A small, long-necked turtle with an oval, dark brown carapace up to about 20 cm, often with a slightly rough texture. Its long, slender neck and narrow, pointed head give it a snake-like look, and like other Hydromedusa its nuchal scute is set back behind the first pair of marginals, a unique feature of the genus. The plastron is pale with darker markings. It is smaller than the related South American snake-necked turtle and lives in cooler mountain streams rather than lowland marshes.",
+    "behavior": "It inhabits cool, clear streams in montane rainforest of Brazil's Atlantic Forest, often at elevations of several hundred metres or more. It forages among stones and leaf litter on the stream bed, taking aquatic insect larvae, crustaceans and small fish with quick neck strikes. It is secretive, spending much time hidden under rocks, roots and leaf packs, and seldom basks. Long-term studies in reserves such as Carlos Botelho State Park in São Paulo have shown that individuals keep small home ranges along streams.",
+    "reproduction": "Females lay very small clutches, often of just one to three hard-shelled eggs, in the forest floor near streams. Incubation is long, lasting several months. Growth is slow and maturity is reached late.",
+    "conservation": "The IUCN lists it as Vulnerable. It depends on intact forest streams, and the Atlantic Forest has lost most of its original cover, leaving populations in fragmented reserves. Deforestation, siltation, dams and water pollution degrade the clear, cool streams it needs. Protected areas in the Serra do Mar and Serra da Mantiqueira hold key populations, and long-term monitoring by Brazilian researchers has made it one of the better studied small chelids.",
+    "weight": "Unknown; probably under 500 g",
+    "population": "Unknown; fragmented",
+    "clutch": "1–3 eggs",
+    "dietItems": [
+      "Aquatic insect larvae",
+      "Crustaceans",
+      "Small fish",
+      "Snails"
+    ],
+    "habitats": [
+      "Montane forest streams",
+      "Rocky stream beds",
+      "Atlantic Forest"
+    ],
+    "threats": [
+      "Deforestation",
+      "Stream siltation",
+      "Water pollution",
+      "Dams"
+    ]
+  },
+  "hydromedusa-tectifera": {
+    "appearance": "A medium-sized long-necked turtle with an oval, brown to grey carapace up to about 28 cm, marked by a ridge along the midline and roughened, slightly ridged scutes. The neck is very long and the head small, narrow and pointed, ending in an elongated snout. A pale stripe often runs along the side of the head and neck. As in all Hydromedusa, the nuchal scute sits behind the first marginals, and its larger size and lowland habitat separate it from Maximilian's snake-necked turtle.",
+    "behavior": "It lives in shallow ponds, marshes and slow streams with soft muddy bottoms in southern Brazil, Uruguay, Paraguay and northeastern Argentina. It often lies buried in the mud with only its head showing, stretching its long neck up so its nostrils reach the surface. From this position it ambushes passing fish, snails, insects and frogs with a fast strike. In the cooler southern parts of its range it becomes less active in winter.",
+    "reproduction": "Females nest in soil near the water, laying elongated, hard-shelled eggs; reported clutch sizes range from a few eggs to around 20. Incubation is long, often several months, and timing varies across its temperate and subtropical range. Age at maturity in the wild is not well known.",
+    "conservation": "It has not been evaluated by the IUCN and is considered fairly widespread. Draining of wetlands for agriculture, rice fields and urban expansion, as well as pollution, reduce its habitat in parts of its range. It is sometimes kept as a pet and collected locally. It occurs in a number of protected areas, but its population trends are unknown.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown; widespread",
+    "clutch": "A few to about 20 eggs",
+    "dietItems": [
+      "Fish",
+      "Snails",
+      "Aquatic insects",
+      "Frogs",
+      "Tadpoles"
+    ],
+    "habitats": [
+      "Shallow ponds",
+      "Marshes",
+      "Slow muddy streams"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Water pollution",
+      "Pet collection"
+    ]
+  },
+  "mesoclemmys-dahli": {
+    "appearance": "A medium-sized toad-headed turtle with an oval, brown to grey carapace up to about 23 cm, often with a shallow keel. Its head is broad and flattened, with a wide mouth and a pale stripe or light markings on the side of the head. The plastron is yellowish, and two barbels hang under the chin. It is the only Mesoclemmys in the dry Caribbean lowlands of northern Colombia, where it can be told from the larger Magdalena river turtle by its broad, toad-like head.",
+    "behavior": "It lives in small, isolated ponds, streams and swamps within tropical dry forest in the Caribbean lowlands of northern Colombia. When these water bodies dry in the dry season, it buries itself in mud or hides in leaf litter and becomes inactive until the rains return. It is an omnivore that leans toward animal food, taking insects, fish and tadpoles along with some plants. It is secretive and most active at dawn, dusk and night.",
+    "reproduction": "Its reproduction is poorly known. Females lay small clutches of a few hard-shelled eggs in soil near water, and nesting is thought to occur in the dry season. Incubation time and age at maturity have not been documented.",
+    "conservation": "The IUCN lists it as Critically Endangered, and it is one of the most threatened turtles in South America. More than 90% of Colombia's tropical dry forest has been cleared, mostly for cattle pasture and agriculture, leaving its populations tiny and isolated, and genetic studies have found low diversity and signs of inbreeding. Colombian researchers and conservation groups are surveying remaining populations, working with landowners to protect ponds and developing a national conservation plan. Protecting and reconnecting dry-forest wetlands is essential for its survival.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; small, isolated populations",
+    "clutch": "A few eggs per clutch",
+    "dietItems": [
+      "Aquatic insects",
+      "Small fish",
+      "Tadpoles",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Seasonal ponds",
+      "Streams",
+      "Dry-forest swamps"
+    ],
+    "threats": [
+      "Dry-forest clearance",
+      "Cattle ranching",
+      "Agriculture",
+      "Inbreeding",
+      "Pond drainage"
+    ]
+  },
+  "mesoclemmys-gibba": {
+    "appearance": "A small, dark toad-headed turtle with an oval carapace up to about 23 cm, dark brown to black, often with a shallow central keel. The head is broad and flattened, dark grey to black, sometimes with fine paler markings, and two chin barbels are present. The plastron is usually dark, often with a paler yellowish border, and hatchlings show more contrast than adults. Its small size and very dark colouring help distinguish it from other toad-headed turtles in its range.",
+    "behavior": "It lives in small forest streams, swamps and pools across the Amazon and Orinoco basins, the Guianas and Trinidad. It is largely nocturnal, slipping out after dark to forage along the bottom, and spends the day hidden under roots, leaves or debris. It is an omnivore, eating insects, snails, small fish, carrion and fallen fruit. When handled it releases a strong-smelling musk from glands near the bridge.",
+    "reproduction": "Females lay very small clutches, typically one to four elongated, hard-shelled eggs, and may lay several clutches a year. Incubation is long, around four to six months in captivity. Age at maturity is not documented.",
+    "conservation": "It has not been evaluated by the IUCN and is generally considered widespread. Its forest-stream habitat is affected locally by deforestation, mining and pollution. It appears in the pet trade in small numbers, mostly from the Guianas. Its secretive, nocturnal habits mean its true abundance is poorly known.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; widespread",
+    "clutch": "1–4 eggs, several clutches per year",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Small fish",
+      "Carrion",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Swamps",
+      "Rainforest pools"
+    ],
+    "threats": [
+      "Deforestation",
+      "Mining pollution",
+      "Pet trade collection"
+    ]
+  },
+  "mesoclemmys-heliostemma": {
+    "appearance": "A medium-sized toad-headed turtle with an oval, dark brown to black carapace up to about 25 cm. Juveniles are striking, with a bright yellow band running around the head from snout to the back of the jaw, the sun crown of its scientific name; this band fades and darkens as the turtle grows. The head is broad and flattened with a wide mouth and two chin barbels. The yellow head band of young animals is the best way to tell it from the similar gibba turtle.",
+    "behavior": "It lives in forest streams, pools and swamps of the western Amazon basin in Peru, Ecuador, Colombia, Venezuela and Brazil. Like its relatives it is secretive and spends much of the day hidden among roots, leaf litter and submerged debris, becoming more active at night. It is an omnivore that eats invertebrates, small fish and fallen fruit. Little has been published on its seasonal activity.",
+    "reproduction": "Its reproduction in the wild is poorly documented. Captive and limited field data suggest small clutches of a few elongated eggs, as in other toad-headed turtles. Incubation length and age at maturity are unknown.",
+    "conservation": "It has not been evaluated by the IUCN. It was described in 2001 by McCord, Joseph-Ouni and Lamar, after earlier specimens had been confused with the gibba turtle. Its western Amazonian range is affected by deforestation, oil extraction and road building, but the scale of these threats to the species is unknown. It is occasionally exported for the pet trade, and field surveys are needed to clarify its distribution and status.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown",
+    "clutch": "A few eggs per clutch (limited data)",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Rainforest pools",
+      "Swamps"
+    ],
+    "threats": [
+      "Deforestation",
+      "Oil extraction",
+      "Pet trade collection"
+    ]
+  },
+  "mesoclemmys-jurutiensis": {
+    "appearance": "A small toad-headed turtle, with known specimens roughly 20 cm or less in carapace length, dark brown and oval. Its head is broad and flattened, as is typical of the genus, and it shows subtle differences in head shape, colouration and shell proportions that, together with DNA, separate it from relatives. Only a small number of specimens have been examined, so the full range of size and colour variation is not yet known. Locality and genetics are needed to identify it with certainty.",
+    "behavior": "Unlike most toad-headed turtles, which use streams and rivers, it lives in temporary rainwater ponds under the closed canopy of terra firme rainforest. These ponds fill in the rainy season and may shrink or dry out, so it probably shelters in leaf litter or soil during dry periods. Its diet is thought to consist of invertebrates and small vertebrates. Almost nothing else is known about its behaviour.",
+    "reproduction": "Nothing has yet been published on its reproduction. Clutch size, nesting season and incubation are unknown.",
+    "conservation": "It was described in 2021 by Fábio Cunha and colleagues from the Juruti region of western Pará in the lower Brazilian Amazon, supported by both molecular and morphological evidence. It has not been evaluated by the IUCN. Its known range is very small, roughly 2,200 square kilometres, and overlaps an area of bauxite mining, while deforestation is advancing in the region. Because its habitat is a network of small forest ponds, protecting continuous forest cover is likely to be key to its survival.",
+    "weight": "Unknown",
+    "population": "Unknown; known from few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small vertebrates"
+    ],
+    "habitats": [
+      "Temporary forest ponds",
+      "Closed-canopy rainforest"
+    ],
+    "threats": [
+      "Bauxite mining",
+      "Deforestation",
+      "Very small range"
+    ]
+  },
+  "mesoclemmys-nasuta": {
+    "appearance": "One of the larger toad-headed turtles, with an oval, brown to dark grey carapace up to about 32 cm. The head is broad and flattened with a slightly protruding, upturned snout and a wide, toad-like mouth, and there are two chin barbels. The plastron is yellowish, often with darker markings along the seams. Its larger size and protruding snout help separate it from the gibba turtle, which shares parts of its range.",
+    "behavior": "It lives in forest creeks, swamps and pools of the Guiana Shield rainforests of Guyana, Suriname, French Guiana and adjacent Brazil. It is secretive and spends much time hidden in leaf litter, under roots or in murky water. It is an omnivore that eats fish, invertebrates and fallen fruit, foraging mainly on the bottom. Its seasonal activity is not well documented.",
+    "reproduction": "Its reproduction in the wild has been little studied. Females are thought to lay small clutches of elongated eggs in soil near water, but clutch size and incubation time are not reliably documented.",
+    "conservation": "It has not been evaluated by the IUCN. Much of its range lies within relatively intact rainforest of the Guiana Shield, though gold mining, with associated mercury pollution and siltation of streams, is a growing threat across the region. It appears occasionally in the pet trade. Its population size and trend are unknown.",
+    "weight": "Unknown; probably 1–2 kg",
+    "population": "Unknown",
+    "clutch": "Unknown (probably small)",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Forest creeks",
+      "Swamps",
+      "Rainforest pools"
+    ],
+    "threats": [
+      "Gold mining",
+      "Mercury pollution",
+      "Deforestation"
+    ]
+  },
+  "mesoclemmys-perplexa": {
+    "appearance": "A medium-sized toad-headed turtle with an oval, brown carapace up to about 22 cm. Its head is broad and toad-like, and its anatomy combines features of several South American side-neck groups, which long confused attempts to classify it. The plastron is pale with variable darker markings. Identification relies largely on locality in interior Brazil and on details of skull and shell.",
+    "behavior": "It lives in streams and seasonal ponds within the Cerrado savannas and Caatinga dry scrub of central and northeastern Brazil, landscapes with a long dry season. When water levels fall it probably retreats to remaining pools or buries itself in mud. It is an omnivore leaning toward animal food, eating invertebrates and small fish. Its behaviour in the wild has been little studied.",
+    "reproduction": "Very little is known about its reproduction. Clutch size, nesting season and incubation in the wild have not been documented.",
+    "conservation": "It has not been evaluated by the IUCN. It was described in 2005 by Roger Bour and Hussam Zaher, who named it perplexa because of the confusing mix of features shown by the specimens. The Cerrado is being converted to soy and cattle pasture at a rapid rate, and the Caatinga suffers from overgrazing and water diversion, both of which threaten its streams and ponds. Surveys are needed to establish its distribution and status.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Insects"
+    ],
+    "habitats": [
+      "Savanna streams",
+      "Seasonal ponds",
+      "Dry scrub wetlands"
+    ],
+    "threats": [
+      "Cerrado conversion",
+      "Overgrazing",
+      "Water diversion",
+      "Drought"
+    ]
+  },
+  "mesoclemmys-raniceps": {
+    "appearance": "A large toad-headed turtle with an oval, dark brown to black carapace up to about 33 cm. Its head is broad and heavy, and in some old individuals it can become disproportionately massive, a condition linked to a diet of hard-shelled snails. The head is dark grey, often with paler markings on the jaws in younger animals, and there are two chin barbels. Its large size and heavy head distinguish it from the gibba turtle.",
+    "behavior": "It is widespread across the Amazon basin in rivers, lakes, streams and seasonally flooded forest. During high water it moves into the flooded forest to forage, crushing snails and catching fish and insects, and it also eats fallen fruit. It is mostly secretive and active at dusk and night. As waters recede it returns to permanent channels and lakes.",
+    "reproduction": "Its reproduction is poorly documented in the wild. Females lay small clutches of hard-shelled eggs in soil near water, but clutch size, nesting season and incubation have not been studied in detail.",
+    "conservation": "It has not been evaluated by the IUCN and is considered widespread. It is occasionally eaten locally and appears in the pet trade. Deforestation, dams on Amazonian rivers and mining pollution affect parts of its range. Its population size and trend are unknown.",
+    "weight": "Unknown; probably 2–3 kg",
+    "population": "Unknown; widespread",
+    "clutch": "Unknown (probably small)",
+    "dietItems": [
+      "Snails",
+      "Fish",
+      "Insects",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Flooded forest",
+      "Forest streams"
+    ],
+    "threats": [
+      "Deforestation",
+      "Hydroelectric dams",
+      "Mining pollution",
+      "Local harvest"
+    ]
+  },
+  "mesoclemmys-tuberculata": {
+    "appearance": "A medium-sized toad-headed turtle with an oval, brown to grey carapace up to about 24 cm. It is named for the small, rounded tubercles on its neck. The head is broad and flattened, often with pale markings on the jaws, and there are two chin barbels. The plastron is yellowish with darker markings. It is one of the few side-necked turtles of the Caatinga, so range is a good guide to identification.",
+    "behavior": "It lives in rivers, reservoirs and seasonal ponds in the semi-arid Caatinga of northeastern Brazil, where many rivers shrink to isolated pools for months. It has adapted to man-made reservoirs and farm dams, which can serve as dry-season refuges. In the driest periods it can bury itself in mud and wait out drought. It is an omnivore that eats invertebrates, small fish and plant matter.",
+    "reproduction": "Its reproduction in the wild is poorly known. Females lay small clutches of hard-shelled eggs, but nesting season, clutch size and incubation have not been well documented.",
+    "conservation": "It has not been evaluated by the IUCN. Its tolerance of reservoirs and farm dams may help it persist in a modified landscape, but the Caatinga suffers from overgrazing, firewood cutting, desertification and water diversion. It is sometimes caught for food or as a pet. Its population status is unknown.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown (probably small)",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Rivers",
+      "Reservoirs",
+      "Seasonal ponds",
+      "Caatinga scrub"
+    ],
+    "threats": [
+      "Desertification",
+      "Water diversion",
+      "Drought",
+      "Local capture"
+    ]
+  },
+  "mesoclemmys-vanderhaegei": {
+    "appearance": "A medium-sized toad-headed turtle with an oval, brown to grey carapace up to about 27 cm. The head is broad and moderately flattened, grey to brown, sometimes with paler markings on the jaws, and there are two chin barbels. The plastron is yellowish with variable dark markings. It is told from other side-necked turtles in its range, such as Geoffroy's side-necked turtle, by its lack of a bold black-and-white striped head.",
+    "behavior": "It lives in small streams and ponds within the Cerrado savannas and gallery forests of central and southern Brazil, Paraguay and northern Argentina. It is reportedly active by day and mostly carnivorous, eating insects, snails and fish. It is relatively little studied despite its fairly wide range.",
+    "reproduction": "Its reproduction is poorly known. Limited studies report small clutches of elongated, hard-shelled eggs, but nesting season and incubation have not been described in detail.",
+    "conservation": "The IUCN lists it as Near Threatened, though that assessment dates from 1996. It was described by Roger Bour in 1973 and named after Maurice Vanderhaege, an expert reptile breeder. Conversion of the Cerrado to soy, sugar cane and pasture, along with dams and stream pollution, is reducing its habitat. More field work is needed to assess its status.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Small clutches (few data)",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Small fish"
+    ],
+    "habitats": [
+      "Savanna streams",
+      "Gallery forest",
+      "Ponds"
+    ],
+    "threats": [
+      "Cerrado conversion",
+      "Dams",
+      "Stream pollution"
+    ]
+  },
+  "mesoclemmys-zuliae": {
+    "appearance": "A medium-sized toad-headed turtle with an oval, dark brown to grey carapace up to about 24 cm. Its head is broad and flattened with a wide mouth and two chin barbels, typical of the genus. The plastron is yellowish with darker markings. Within its tiny range south and west of Lake Maracaibo it is the only Mesoclemmys, so locality is the best identifier.",
+    "behavior": "It lives in swamps and floodplain pools within lowland forest of the Lake Maracaibo basin in Zulia state, Venezuela. It is thought to be secretive and largely nocturnal, like its relatives, foraging on invertebrates and small fish. Very little has been recorded about its behaviour, and it is rarely seen even by local biologists.",
+    "reproduction": "Its reproduction has not been documented in the wild. Clutch size, nesting season and incubation are unknown.",
+    "conservation": "The IUCN lists it as Vulnerable, reflecting its tiny range and the loss of its habitat. It was described in 1984 by Peter Pritchard and Pedro Trebbau. The forested floodplains south of Lake Maracaibo are being cleared for cattle ranching and agriculture, and oil industry pollution affects the basin. Surveys to confirm where it still occurs are the most urgent need.",
+    "weight": "Unknown",
+    "population": "Unknown; tiny range",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish"
+    ],
+    "habitats": [
+      "Lowland forest swamps",
+      "Floodplain pools"
+    ],
+    "threats": [
+      "Forest clearance",
+      "Cattle ranching",
+      "Oil pollution"
+    ]
+  },
+  "myuchelys-bellii": {
+    "appearance": "A short-necked turtle with a broad, oval carapace up to about 30 cm, grey-brown to olive, often with a slightly serrated rear edge. The head is relatively large, with a horny shield, a pale or yellowish stripe along the jaw in younger animals and short chin barbels. The plastron is pale yellow to cream. It is distinguished from the Murray River turtle, with which it shares parts of its range, by its broader shell, larger head and different head markings.",
+    "behavior": "It lives in cool, clear upland rivers with rocky pools on the New England Tableland of New South Wales, at elevations of roughly 600–1,000 m, where winter frosts are common. It is inactive for much of the cold winter, resting on the bottom. In warmer months it basks on rocks and logs and forages for algae, aquatic plants, insects and molluscs. It occupies small home ranges in the pools of the upper Namoi, Gwydir and Border rivers.",
+    "reproduction": "Females nest in spring and early summer in sandy or gravelly banks near the river. Clutches are modest, and incubation proceeds slowly in the cool upland climate. Maturity is reached late, likely after a decade or more.",
+    "conservation": "The IUCN lists it as Endangered, and it is listed as Vulnerable under Australia's EPBC Act. It was named by Gray in 1844 from a specimen of unknown origin and wild populations were not identified until the 1970s. Foxes dig up a high proportion of nests, and hybridisation and competition with the Murray River turtle threaten the genetic integrity of some populations. Researchers, government agencies and local landholders protect nests, remove foxes and monitor the remaining populations.",
+    "weight": "Unknown; probably 1–3 kg",
+    "population": "Small, fragmented populations; numbers unknown",
+    "clutch": "Modest clutches (few data)",
+    "dietItems": [
+      "Algae",
+      "Aquatic plants",
+      "Insects",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Cool upland rivers",
+      "Rocky pools",
+      "New England Tableland"
+    ],
+    "threats": [
+      "Fox nest predation",
+      "Hybridisation",
+      "Drought",
+      "River regulation"
+    ]
+  },
+  "myuchelys-georgesi": {
+    "appearance": "A small short-necked turtle with an oval, brown to grey carapace up to about 24 cm. Its head is relatively small with a horny shield, and there are short chin barbels. The plastron is pale yellow to cream. It can be distinguished from the introduced Murray River turtle in the Bellinger River by its smaller size, head shape and markings, though hybrids between the two complicate identification.",
+    "behavior": "It lives in clear, rocky river pools of the Bellinger River in northern New South Wales, its only natural range. It forages on the riverbed for aquatic insects, plants and algae. It spends most of its time underwater, though it does bask. It is active mostly in warmer months and less active in winter.",
+    "reproduction": "Females nest in spring and early summer in banks along the river, laying modest clutches of hard-shelled eggs. Age at maturity in the wild is not precisely known but is likely around a decade.",
+    "conservation": "The IUCN lists it as Critically Endangered. In early 2015 a previously unknown nidovirus, now called Bellinger River virus, swept through the population and killed an estimated 90% of the adults within weeks, leaving perhaps a few hundred survivors. Hybridisation with the introduced Murray River turtle also threatens its genetic integrity. A captive-breeding programme involving Taronga Zoo, Western Sydney University and the NSW government has bred hundreds of young turtles, which have been released back into the river in recent years.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "A few hundred; recovering after 2015 die-off",
+    "clutch": "Modest clutches (few data)",
+    "dietItems": [
+      "Aquatic insects",
+      "Aquatic plants",
+      "Algae"
+    ],
+    "habitats": [
+      "Clear rocky pools",
+      "Coastal river"
+    ],
+    "threats": [
+      "Bellinger River virus",
+      "Hybridisation",
+      "Drought",
+      "Bushfire"
+    ]
+  },
+  "myuchelys-latisternum": {
+    "appearance": "A short-necked turtle with an oval, brown to dark grey carapace up to about 28 cm, its rear edge strongly serrated like a saw blade, especially in juveniles. The neck is covered with pointed, conical tubercles, and the head has a horny shield and short chin barbels. The plastron is pale yellow to cream, and juveniles often have a central keel along the carapace. The saw-toothed shell margin and spiky neck separate it from the smoother-shelled Emydura turtles of the same streams.",
+    "behavior": "It lives in a wide range of rivers, creeks, lagoons and farm dams along eastern Queensland, Cape York and northeastern New South Wales. It is a bold, active predator and scavenger, eating insects, fish, frogs, crustaceans and carrion, and has even been recorded eating introduced cane toads. It has a reputation for biting when handled. It basks readily and is active year round in the north.",
+    "reproduction": "Females nest in sandy or soil banks near water during the warmer months, laying small to moderate clutches of hard-shelled eggs. Clutch size, incubation time and age at maturity have been little studied in the wild.",
+    "conservation": "The IUCN lists it as Least Concern because of its wide range and tolerance of farm dams and modified streams. Local threats include nest predation by foxes, pigs and goannas, river regulation and drowning in fishing nets and traps. It is not listed on CITES, and Australian law prohibits commercial export of wild native turtles. Citizen science sightings through apps such as TurtleSAT help track its populations.",
+    "weight": "Unknown; probably 1–2 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "Small to moderate clutches (few data)",
+    "dietItems": [
+      "Insects",
+      "Small fish",
+      "Frogs",
+      "Cane toads",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Creeks",
+      "Lagoons",
+      "Farm dams"
+    ],
+    "threats": [
+      "Nest predation",
+      "Drowning in nets",
+      "River regulation"
+    ]
+  },
+  "phrynops-geoffroanus": {
+    "appearance": "A flat-shelled side-neck with a broad, low, oval carapace up to about 35 cm, olive-brown to dark grey. Its head is flattened and boldly marked with black and white or cream stripes running from the snout along the sides of the head and neck. The plastron is red to orange with black blotches in juveniles, fading to a duller pattern in adults. The striking striped head separates it from other Phrynops and toad-headed turtles.",
+    "behavior": "It is one of the most widespread South American side-necks, found in rivers, lakes, reservoirs and urban streams from Colombia and Venezuela to northern Argentina. It basks on rocks, logs and banks, often in groups. It is a flexible omnivore that eats fish, insects, snails, fruit and carrion, and in Brazilian cities it thrives in rivers polluted by sewage, feeding on organic waste. It is active year round in warmer parts of its range.",
+    "reproduction": "Females nest on sandy banks, mainly in the dry season, laying clutches of about 10–20 nearly spherical, hard-shelled eggs, occasionally more. Incubation lasts several months. Age at maturity in the wild is not well documented.",
+    "conservation": "It has not been evaluated by the IUCN and is considered widespread and common, partly thanks to its tolerance of disturbed habitats. It is eaten locally in some areas and appears in the pet trade. Some taxonomists think Geoffroy's side-necked turtle includes several species, so populations now lumped together may need separate assessment. Pollution and dams affect some populations, though it often persists where other turtles disappear.",
+    "weight": "Up to about 5 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "About 10–20 eggs",
+    "dietItems": [
+      "Fish",
+      "Insects",
+      "Snails",
+      "Fruit",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Reservoirs",
+      "Urban streams"
+    ],
+    "threats": [
+      "Water pollution",
+      "Dams",
+      "Local harvest",
+      "Pet trade collection"
+    ]
+  },
+  "phrynops-hilarii": {
+    "appearance": "A large, flat-shelled side-neck with a broad, low, oval carapace up to about 40 cm, grey-brown to olive. Its head is flattened with a dark stripe running through the eye and pale underneath, and two chin barbels. The plastron is pale yellow to cream with scattered dark spots or blotches. Its size, eye stripe and lack of bold black-and-white head stripes help separate it from Geoffroy's side-necked turtle.",
+    "behavior": "It lives in rivers, lagoons and marshes of the Río de la Plata basin in southern Brazil, Uruguay, Paraguay and northeastern Argentina, where winters can be cool. It becomes less active during cold months, resting on the bottom or in mud. It basks regularly on banks and logs in warmer weather. It is an omnivore that eats fish, snails, insects and plant matter.",
+    "reproduction": "Females nest twice a year, roughly February–May and September–December, on banks near water, laying clutches of hard-shelled eggs, typically 9–14 and up to about 32. Incubation lasts several months. Age at maturity is not well documented.",
+    "conservation": "It has not been evaluated by the IUCN and is considered fairly common. Wetland drainage for agriculture, urban development around large cities such as Buenos Aires and Montevideo, and pollution affect parts of its range. It is sometimes caught as bycatch in fishing nets and kept as a pet. It occurs in several protected areas, but its population trends are not monitored.",
+    "weight": "Up to about 5 kg",
+    "population": "Unknown; locally common",
+    "clutch": "Typically 9–14 eggs (up to ~32), two clutches per year",
+    "dietItems": [
+      "Fish",
+      "Snails",
+      "Insects",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lagoons",
+      "Marshes"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Water pollution",
+      "Fishing bycatch",
+      "Urban expansion"
+    ]
+  },
+  "phrynops-tuberosus": {
+    "appearance": "A flat-shelled side-neck with a low, oval carapace up to about 30 cm, brown to dark grey. Juveniles have rows of tubercles or knobs on the carapace, which give the species its name and become less obvious with age. The head is flattened and marked with dark and light stripes, somewhat like Geoffroy's side-necked turtle, and there are two chin barbels. Distinguishing it from Geoffroy's side-necked turtle can be difficult, and the two were long treated as one species.",
+    "behavior": "It lives in rivers and streams of the Guianas, southern Venezuela and northern Brazil, often in channels with rocky beds. It basks on rocks and logs. It is an omnivore that eats fish, invertebrates and fruit. Its ecology has been less studied than that of Geoffroy's side-necked turtle.",
+    "reproduction": "Its reproduction is poorly documented. It is presumed to be similar to that of Geoffroy's side-necked turtle, with clutches of nearly spherical eggs laid in sandy banks, but data are scarce.",
+    "conservation": "It has not been evaluated by the IUCN. It was described by Wilhelm Peters in 1870 but long treated as a subspecies or synonym of Geoffroy's side-necked turtle before being recognised as distinct. Gold mining, with mercury pollution and siltation of rivers, affects parts of its range in the Guiana Shield. Its population size and trend are unknown.",
+    "weight": "Unknown; probably 2–4 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates",
+      "Fruit"
+    ],
+    "habitats": [
+      "Rivers",
+      "Rocky streams"
+    ],
+    "threats": [
+      "Gold mining",
+      "Mercury pollution",
+      "Local harvest"
+    ]
+  },
+  "phrynops-williamsi": {
+    "appearance": "A flat-shelled side-neck with a broad, low, oval carapace up to about 35 cm, grey-brown to dark olive. Its most distinctive feature is a dark horseshoe-shaped band on the underside of the chin, which separates it from close relatives. The head is flattened, with dark and light markings on the sides and two chin barbels. The plastron is pale yellow to cream.",
+    "behavior": "It lives in fast-flowing rocky rivers and rapids of the Uruguay River basin in southern Brazil, Uruguay and northeastern Argentina. It wedges itself among rocks in rapids and forages on the bottom for snails, insects and fish. It basks on rocks in the river. It becomes less active in cooler months.",
+    "reproduction": "Its reproduction in the wild is poorly documented. Females nest on banks near the river, but clutch size, nesting season and incubation have not been studied in detail.",
+    "conservation": "The IUCN lists it as Vulnerable. It was described in 1983 by Anders Rhodin and Russell Mittermeier. Hydroelectric dams on the Uruguay River and its tributaries flood the rapids and rocky reaches it needs, making dams the most serious threat. Water pollution from agriculture adds pressure, and more survey work is needed to understand its status.",
+    "weight": "Unknown; probably 2–4 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Snails",
+      "Insects",
+      "Small fish"
+    ],
+    "habitats": [
+      "Rocky rivers",
+      "Rapids",
+      "Fast-flowing streams"
+    ],
+    "threats": [
+      "Hydroelectric dams",
+      "Water pollution",
+      "Habitat fragmentation"
+    ]
+  },
+  "platemys-platycephala": {
+    "appearance": "A small, very flat turtle with a carapace up to about 18 cm, marked by a deep groove running down the middle of the back between two raised ridges. The shell is orange-brown to reddish with darker areas, and the head is flat, often orange or yellow on top. The plastron is dark brown to black, sometimes with a pale border. Its flat, grooved shell and bright head make it unmistakable among South American turtles.",
+    "behavior": "It lives in shallow rainforest pools, swamps and wet leaf litter across the Amazon and Orinoco basins and the Guianas. It is a poor swimmer and spends much of its time walking along the bottom of shallow water or through damp leaf litter, often far from any real body of water. It cannot fully retract its head and instead twists its neck sideways under the rim of the shell. It is mostly active at dusk and night, feeding on insects, worms, snails, tadpoles and frog eggs.",
+    "reproduction": "Females lay a single large, elongated egg per clutch, sometimes several times a season, often in leaf litter or shallow soil. Incubation lasts around four to five months. Some wild populations show an unusual chromosome mosaicism, with cells of different ploidy in the same individual.",
+    "conservation": "It has not been evaluated by the IUCN and is considered widespread. It is collected for the pet trade in small numbers. Deforestation in the Amazon and Guiana Shield reduces its forest-floor habitat. Its population size and trend are unknown.",
+    "weight": "Unknown; probably under 500 g",
+    "population": "Unknown; widespread",
+    "clutch": "1 egg per clutch, several clutches per season",
+    "dietItems": [
+      "Insects",
+      "Worms",
+      "Snails",
+      "Tadpoles",
+      "Frog eggs"
+    ],
+    "habitats": [
+      "Forest puddles",
+      "Swamps",
+      "Wet leaf litter"
+    ],
+    "threats": [
+      "Deforestation",
+      "Pet trade collection"
+    ]
+  },
+  "pseudemydura-umbrina": {
+    "appearance": "Australia's smallest freshwater turtle, with a low, flat carapace up to about 15 cm and a weight of under 550 g. The shell is brown to almost black, sometimes with a reddish tinge depending on the clay of its swamp. Its short neck is covered in conical tubercles, and the head carries a single large horny shield on top. The plastron is yellowish to cream, and the species is the only living member of its genus, with no close relatives.",
+    "behavior": "It lives in a few seasonal clay-based swamps near Perth that fill with winter rain and dry out in summer. It is active and feeds only while the swamps hold water, roughly from winter to spring, eating aquatic insects, crustaceans and tadpoles, and it can only swallow food underwater. For the rest of the year it aestivates in burrows, under leaf litter or in holes in the ground. It may spend more than half of each year dormant.",
+    "reproduction": "Females lay one clutch a year of about 3–5 hard-shelled eggs in November or December, in underground nests. Incubation lasts about 180 days, with hatchlings emerging in autumn or early winter as the swamps begin to refill. Maturity takes 10–15 years, and some individuals have lived for more than 50 years.",
+    "conservation": "It is listed as Critically Endangered by the IUCN and on CITES Appendix I. Described in 1901 from a single specimen collected in 1839, it was rediscovered in 1953 by schoolboy Robert Boyd, and Ellen Brook and Twin Swamps nature reserves were set aside for it in 1962. By the late 1980s fewer than 50 remained in the wild, and a captive-breeding programme at Perth Zoo, led by Gerald Kuchling, has since bred hundreds of turtles for release into predator-proof reserves. Because a drying climate threatens its swamps, it became the first vertebrate in the world to be translocated for climate change, with releases at cooler wetlands further south starting in 2016.",
+    "weight": "Under 550 g",
+    "population": "Roughly a few hundred in the wild",
+    "clutch": "3–5 eggs, one clutch per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Crustaceans",
+      "Tadpoles"
+    ],
+    "habitats": [
+      "Seasonal clay swamps",
+      "Burrows and leaf litter"
+    ],
+    "threats": [
+      "Drying climate",
+      "Fox predation",
+      "Urban expansion",
+      "Wetland drainage"
+    ]
+  },
+  "ranacephala-hogei": {
+    "appearance": "A medium-sized side-necked turtle with a broad, flattened oval carapace up to about 35 cm, brown to dark grey. Its head is broad and toad-like, as its genus name Ranacephala, meaning frog head, suggests, with two chin barbels. The plastron is yellow to cream with variable darker markings. It is told from Geoffroy's side-necked turtle, which shares part of its range, by its broader head and lack of bold black-and-white head stripes.",
+    "behavior": "It lives in rivers, streams and marshy floodplains in the Paraíba do Sul and nearby basins of southeastern Brazil. It is very rarely observed, and its daily and seasonal activity is poorly known. It is an omnivore leaning toward animal food, eating invertebrates, fish and plant matter. Surviving populations have been studied in tributaries such as the Carangola River in Minas Gerais.",
+    "reproduction": "Its reproduction is very poorly known. Clutch size, nesting season and incubation have not been documented in the wild.",
+    "conservation": "The IUCN lists it as Critically Endangered, and it is one of the most threatened turtles in South America. It was described by Robert Mertens in 1967 and for decades was known from only a handful of museum specimens. Its rivers run through one of Brazil's most densely populated and industrialised regions, between Rio de Janeiro, São Paulo and Minas Gerais, and have been heavily affected by sewage, industrial pollution, dams and deforestation. Brazilian researchers are surveying surviving populations and pushing for protection of the remaining river stretches where it occurs.",
+    "weight": "Unknown; probably 2–4 kg",
+    "population": "Unknown; very small and fragmented",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Fish",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Rivers",
+      "Streams",
+      "Marshy floodplains"
+    ],
+    "threats": [
+      "Water pollution",
+      "Dams",
+      "Deforestation",
+      "Urban expansion"
+    ]
+  },
+  "rheodytes-leukops": {
+    "appearance": "A medium-sized river turtle with a smooth, oval, olive-brown to dark brown carapace up to about 26 cm, often with darker spots. Its most distinctive feature is its pale, almost white iris, which gives it the species name leukops, meaning white eye. The head is fairly small with short chin barbels, and the plastron is cream to yellowish. The pale eyes and its habitat in fast riffles separate it from other turtles in the Fitzroy basin.",
+    "behavior": "It lives only in the Fitzroy River basin of central Queensland, favouring fast-flowing riffles and well-oxygenated pools. It is the champion of cloacal respiration: large sacs in its cloaca are lined with gill-like filaments that extract oxygen from the water, allowing it to stay submerged for days at a time and reportedly up to three weeks in cool water. It feeds mainly on aquatic insect larvae such as mayflies, caddisflies and dragonflies, plus sponges and plant matter. It rarely basks.",
+    "reproduction": "Females nest in spring, around September to October, on sandbanks along the river, laying clutches of roughly 10–20 hard-shelled eggs. Incubation takes about two months. Age at maturity is not well known.",
+    "conservation": "The IUCN lists it as Vulnerable, and it is also listed as Vulnerable under Australia's EPBC Act. Dams and weirs, including the recent Rookwood Weir, drown the riffles it depends on and create low-oxygen water where its cloacal breathing is less effective. Nests are dug up by foxes, pigs and goannas and trampled by cattle. Nest protection programmes run by local groups and river management that maintains flowing water are vital for its future.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown; declining in regulated reaches",
+    "clutch": "About 10–20 eggs",
+    "dietItems": [
+      "Mayfly larvae",
+      "Caddisfly larvae",
+      "Dragonfly larvae",
+      "Sponges",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Fast-flowing riffles",
+      "Well-oxygenated pools",
+      "Sandbanks"
+    ],
+    "threats": [
+      "Dams and weirs",
+      "Nest predation",
+      "Cattle trampling",
+      "Reduced water quality"
+    ]
+  },
+  "rhinemys-rufipes": {
+    "appearance": "A medium-sized side-necked turtle with an oval, dark brown to black carapace up to about 25 cm, often with a shallow groove along the middle. Its head, neck and limbs are brick red to orange-red, which gives the species its name rufipes, meaning red-footed. The head is broad and fairly flat, and there are two chin barbels. Its bright red colouring makes it unmistakable among Amazonian turtles.",
+    "behavior": "It lives in small, clear blackwater forest streams of the upper Rio Negro and Japurá–Caquetá basins of Colombia and Brazil. It forages along the stream bottom for fallen fruits, snails and insects, often at night. It is secretive and rarely seen. Its remote range means its behaviour has hardly been studied.",
+    "reproduction": "Its reproduction in the wild is unknown. Clutch size, nesting season and incubation have not been documented.",
+    "conservation": "The IUCN lists it as Near Threatened. Its remote range in the northwest Amazon remains largely forested, so habitat loss may be limited at present, though gold mining and deforestation are spreading in parts of the region. It is occasionally collected for the pet trade. More fieldwork is needed to understand its distribution and status.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fallen fruit",
+      "Snails",
+      "Insects"
+    ],
+    "habitats": [
+      "Clear blackwater streams",
+      "Rainforest"
+    ],
+    "threats": [
+      "Gold mining",
+      "Deforestation",
+      "Pet trade collection"
+    ]
+  }
+}

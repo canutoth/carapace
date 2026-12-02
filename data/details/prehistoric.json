@@ -1,0 +1,1449 @@
+{
+  "eunotosaurus-africanus": {
+    "appearance": "A small, stout, lizard-shaped reptile roughly 15–30 cm long, with a short neck, a relatively large head and a long tail. Its trunk was dominated by nine pairs of hugely broadened, T-shaped ribs that overlapped slightly to form a wide, rounded, rather rigid body, yet there was no carapace, no plastron and no covering of bony plates. The jaws still carried small conical teeth. Its forelimbs were robust, with large claws and strong attachment sites for digging muscles, and the hands were broad and spade-like.",
+    "behavior": "Everything known about its behaviour is inferred from bone structure. The powerful, clawed forelimbs, the braced trunk and the shape of the shoulder suggest it was a scratch-digger that excavated burrows, much as gopher tortoises do today. Burrowing would have offered shelter from the hot, strongly seasonal climate of the Permian Karoo floodplains and from predators such as gorgonopsians. It probably foraged near the ground for invertebrates.",
+    "reproduction": "Nothing is known directly about its reproduction; no eggs or nests have been found. Like all reptiles of its grade it almost certainly laid eggs on land, and a burrow-dwelling lifestyle raises the possibility that it nested underground. Juvenile specimens show that the distinctive broad ribs developed as the animal grew.",
+    "conservation": "Eunotosaurus was named by Harry Govier Seeley in 1892 from Middle Permian rocks of South Africa's Karoo Basin, and for a century its turtle-like ribs were dismissed by many as a coincidence. Many studies from 2010 onwards have supported it as the earliest known member of the turtle stem lineage, although some analyses still place it elsewhere among early reptiles, and a 2015 analysis of its skull revealed a temporal opening, taken to link turtles to diapsid reptiles. A remarkably complete specimen found by an eight-year-old boy, Kobus Snyman, on his family's farm underpinned a 2016 study proposing that the turtle's broad ribs first evolved for digging rather than for armour. It is now a key anchor point for the whole story of how the turtle shell evolved.",
+    "weight": "Unknown (probably well under 1 kg)",
+    "population": "Known from several dozen specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Worms",
+      "Other small invertebrates"
+    ],
+    "habitats": [
+      "Seasonal floodplains",
+      "Burrows",
+      "Semi-arid lowlands"
+    ],
+    "threats": [
+      "Gorgonopsian predators",
+      "Seasonal drought"
+    ]
+  },
+  "pappochelys-rosinae": {
+    "appearance": "A small, slender reptile about 20 cm long that looked more like a lizard than a turtle. Its ribs were broadened and somewhat T-shaped in cross-section, and along the belly ran a basket of thickened, paired gastralia (belly ribs), some of them fused, foreshadowing the plastron. The skull had two openings behind each eye, the classic diapsid arrangement, and the jaws bore small pointed teeth. It had a long tail and no shell of any kind.",
+    "behavior": "Pappochelys was found in lake deposits, and its build suggests it lived along the margins of lakes, perhaps wading or swimming in shallow water as well as moving about on land. Its sharp teeth suggest it snapped up small invertebrates. Some specimens show healed fractures of the belly ribs, hinting at an active life with occasional injuries. Nothing more is known about how it spent its days.",
+    "reproduction": "No eggs or juveniles with nests are known, so its reproduction is a blank. As an early reptile it would have laid shelled eggs on land, as all turtles still do. Specimens of different sizes show that the belly-rib basket thickened with growth.",
+    "conservation": "Pappochelys was described in 2015 by Rainer Schoch and Hans-Dieter Sues from more than a dozen partial skeletons collected in Middle Triassic lake deposits near Vellberg in Baden-Württemberg, Germany. The name means 'grandfather turtle'. It filled an awkward gap of about 20 million years between Eunotosaurus and Odontochelys, showing intermediate steps in the shell's evolution: broadened ribs above and a thickened gastralial belly below. Its clearly diapsid skull was strong evidence that turtles evolved from diapsid reptiles rather than from more primitive anapsids.",
+    "weight": "Unknown (probably a few hundred grams)",
+    "population": "Known from more than a dozen partial skeletons",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Crustaceans",
+      "Worms",
+      "Other small invertebrates"
+    ],
+    "habitats": [
+      "Lake margins",
+      "Shallow lakes",
+      "Lakeside vegetation"
+    ],
+    "threats": [
+      "Larger predatory reptiles",
+      "Amphibian predators"
+    ]
+  },
+  "eorhynchochelys-sinensis": {
+    "appearance": "A surprisingly large stem turtle that reached about 1.8 m in length, much of it a long tail. It had no shell at all: its back was supported by broad, flattened ribs, and the body was wide and somewhat flattened. The front of the jaws formed a toothless beak, making it the earliest known animal in the turtle lineage with a beak, while its skull retained openings typical of diapsid reptiles. The limbs were relatively short and sturdy.",
+    "behavior": "Little is known of its habits. It was found in Late Triassic marine rocks in Guizhou, so it probably lived along shorelines and in shallow coastal waters, perhaps foraging on the sea floor or along the shore. Its broad, beaked jaws suggest it fed on small prey or other food that could be cropped or crushed. Whether it was mainly aquatic or spent much time on land remains uncertain.",
+    "reproduction": "Nothing is known about its reproduction. Like later turtles it presumably laid eggs on land, so even if it fed in the sea it would have had to come ashore to nest.",
+    "conservation": "Eorhynchochelys was described in 2018 by Li Chun, Nicholas Fraser, Olivier Rieppel and Wu Xiao-Chun from a nearly complete skeleton found in the Late Triassic Xiaowa Formation of Guizhou Province, China. Its name means 'dawn beak turtle'. It overturned the expectation that the beak and the shell evolved together: here was a turtle relative with a beak but no shell, while the roughly contemporary Odontochelys had a plastron but still had teeth. It showed that turtle features were assembled in a mosaic fashion, and that early turtle evolution was messier than a simple straight line.",
+    "weight": "Unknown",
+    "population": "Known from a single skeleton",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Small invertebrates",
+      "Small fish (possible)",
+      "Shellfish (possible)"
+    ],
+    "habitats": [
+      "Shallow coastal seas",
+      "Shorelines",
+      "Nesting sites on land (presumed)"
+    ],
+    "threats": [
+      "Marine reptile predators",
+      "Large fish"
+    ]
+  },
+  "odontochelys-semitestacea": {
+    "appearance": "A small turtle about 40 cm long, including a long tail. Its underside was fully protected by a complete, turtle-like plastron, but its back had only broadened ribs and a row of small bony plates over the spine, with no true carapace. Both upper and lower jaws carried small teeth, which is why it is called the 'toothed turtle'. The limbs ended in clawed digits, and the head was relatively long-snouted compared with modern turtles.",
+    "behavior": "Its fossils come from marine rocks, which led its describers to suggest it lived in shallow coastal water or river deltas and that its armoured belly protected it from predators attacking from below. Other researchers have argued that its limb proportions fit a more terrestrial or swamp-dwelling animal whose carcasses washed out to sea. Either way, it was probably an active forager on small animal prey.",
+    "reproduction": "No eggs or nests are known. Like every other member of the turtle lineage it is presumed to have laid eggs on land.",
+    "conservation": "Odontochelys was described in 2008 by Li Chun, Wu Xiao-Chun, Olivier Rieppel and colleagues from three specimens in the Late Triassic Xiaowa Formation near Guanling, Guizhou Province, China. At the time it was the oldest known turtle and the first to show a 'half shell'. Its plastron-first arrangement supported the idea, also seen in turtle embryos, that the shell formed from the ribs and that the belly armour can develop independently of the carapace. Some researchers instead suggested that it had lost a carapace secondarily, a debate that continues, but most now see it as a genuine intermediate.",
+    "weight": "Unknown (probably about 1 kg)",
+    "population": "Known from three specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Small invertebrates",
+      "Small fish",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Shallow coastal waters",
+      "River deltas",
+      "Swampy shorelines (possible)"
+    ],
+    "threats": [
+      "Marine reptile predators",
+      "Large predatory fish"
+    ]
+  },
+  "proganochelys-quenstedti": {
+    "appearance": "A sturdy turtle with a high-domed shell about 60 cm long and a total length approaching 1 m. Its shell was fully formed, with extra marginal scutes and serrated edges, and in shape it looked surprisingly modern. Unlike any living turtle, its neck was covered with bony spines and it could not pull its head into the shell, and its tail was armoured with osteoderms ending in a small club. The jaws formed a toothless beak, but small teeth were still present on the palate.",
+    "behavior": "Bone microstructure and limb proportions suggest it was a land turtle that lived on Triassic floodplains rather than in water, although this has been debated. Unable to retract its head, it relied on the neck spines and spiky shell margins for protection, and the clubbed tail may have been swung at attackers. Its beak suggests it browsed on plants, possibly supplemented with small animals.",
+    "reproduction": "No eggs have been found with Proganochelys. As a fully shelled land turtle it almost certainly laid eggs in nests dug in the ground, as modern tortoises do.",
+    "conservation": "Proganochelys was named by Georg Baur in 1887, and superb skeletons were later recovered from Late Triassic rocks at Trossingen and Halberstadt in Germany, alongside the dinosaur Plateosaurus. Eugene Gaffney's detailed 1990 monograph made it the classic 'first turtle' and the reference point for turtle anatomy for decades. It showed that the complete turtle shell had already evolved by about 210 million years ago, long before the living groups of turtles appeared. Turtle remains from Thailand and Greenland were once referred to the genus but are now placed in separate genera (Thaichelys and Ypomonetikochelys), so its close relatives ranged widely across Pangaea.",
+    "weight": "Unknown (est. 10–20 kg)",
+    "population": "Known from several well-preserved skeletons",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Low-growing plants",
+      "Ferns (possible)",
+      "Small invertebrates (possible)"
+    ],
+    "habitats": [
+      "Floodplains",
+      "Open forests",
+      "Riverbanks"
+    ],
+    "threats": [
+      "Early predatory dinosaurs",
+      "Large archosaurs",
+      "Seasonal drought"
+    ]
+  },
+  "proterochersis-robusta": {
+    "appearance": "A medium-sized turtle with a high-domed, solidly built shell up to about 40 cm long. Its pelvis was firmly sutured to both the carapace and plastron, a feature otherwise typical of living side-necked turtles. The shell carried extra rows of scutes and spiky projections around the rear edge. No skull has been confidently associated with the German material, so its head is effectively unknown.",
+    "behavior": "Its tall shell and bone histology studies of the Polish material have been taken to indicate a land dweller, but other evidence suggests it was aquatic, so its lifestyle remains debated. Beyond that, nothing is known about its daily activity or feeding.",
+    "reproduction": "Nothing is known about its reproduction. Like all turtles, it would have laid eggs on land.",
+    "conservation": "Proterochersis robusta was described by Eberhard Fraas in 1913 from Late Triassic sandstones (the Stubensandstein) of Baden-Württemberg, Germany. Because its pelvis was fused to the shell, it was long celebrated as the oldest side-necked turtle, and it influenced ideas about the early split between the two living turtle groups for most of the 20th century. Later analyses showed that the fused pelvis evolved independently and that Proterochersis is a stem turtle outside all living groups. Further species, including Proterochersis porebensis, described from Poland in 2016, have helped flesh out its anatomy.",
+    "weight": "Unknown",
+    "population": "Known from many shells",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Plants (inferred)",
+      "Small invertebrates (possible)"
+    ],
+    "habitats": [
+      "Terrestrial lowlands",
+      "Riverside forests"
+    ],
+    "threats": [
+      "Predatory archosaurs",
+      "Early theropod dinosaurs"
+    ]
+  },
+  "palaeochersis-talampayensis": {
+    "appearance": "A medium-sized turtle with a complete, moderately domed shell roughly half a metre long. Its skull was solidly roofed, lacking the openings of earlier stem forms, and its jaws formed a toothless beak. Like other early turtles, its neck could not be pulled back into the shell. Its limbs were sturdy and suited to walking.",
+    "behavior": "It is thought to have lived on land, in the river plains of north-western Argentina during the Late Triassic. Its limb structure resembles that of terrestrial turtles, and the deposits it comes from are river and floodplain sediments. Its feeding habits are unknown, although a beaked, plant-cropping diet is plausible.",
+    "reproduction": "Nothing is known directly about its reproduction. It presumably buried its eggs in nests on land like modern tortoises.",
+    "conservation": "Palaeochersis was described in 1995 by Guillermo Rougier, Marcelo de la Fuente and Andrea Arcucci from three specimens, including a skull with parts of the skeleton, found in the Los Colorados Formation of La Rioja Province, Argentina, near the Talampaya area for which it is named. Its age, roughly 210 million years, makes it one of the oldest turtles in the Southern Hemisphere. Together with its close relative Australochelys from South Africa, it shows that shelled turtles had already spread widely across Pangaea by the end of the Triassic. It lived alongside early sauropodomorph dinosaurs such as Riojasaurus.",
+    "weight": "Unknown",
+    "population": "Known from three specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Plants (possible)",
+      "Small invertebrates (possible)"
+    ],
+    "habitats": [
+      "River plains",
+      "Floodplain woodlands"
+    ],
+    "threats": [
+      "Predatory archosaurs",
+      "Seasonal drought"
+    ]
+  },
+  "australochelys-africanus": {
+    "appearance": "Known only from a partial skull and fragments of shell and postcranial skeleton, so its exact size is unknown, though it was probably comparable to its relative Palaeochersis. The skull was broad, very robustly built and lacked the openings behind the eyes seen in earlier stem forms. Its braincase and ear region were notably primitive. Like other early turtles, it probably could not retract its head.",
+    "behavior": "It comes from the Elliot Formation, which records a semi-arid landscape of seasonal rivers and open plains, and it is thought to have been a land dweller. Its robust, solidly roofed skull suggests a strong bite, possibly for cropping tough plants, but its diet has not been established. Nothing specific is known about its activity patterns or social behaviour.",
+    "reproduction": "Nothing is known about its reproduction. Interestingly, the same rock unit preserves some of the oldest known dinosaur egg clutches (of Massospondylus), but no turtle eggs have been identified there.",
+    "conservation": "Australochelys was described in 1994 by Eugene Gaffney and James Kitching from Lower Jurassic rocks of the Free State, South Africa, as the most ancient turtle then known from Africa. Its primitive skull helped clarify the anatomy of the earliest turtles, and its close relationship with Palaeochersis from Argentina linked the turtle faunas of southern Pangaea. Living just after the end-Triassic mass extinction, it shows that the earliest stem-turtle lineages survived that crisis.",
+    "weight": "Unknown",
+    "population": "Known from one partial specimen",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Plants (possible)",
+      "Small invertebrates (possible)"
+    ],
+    "habitats": [
+      "Semi-arid plains",
+      "River margins"
+    ],
+    "threats": [
+      "Early predatory dinosaurs",
+      "Arid climate"
+    ]
+  },
+  "chinlechelys-tenertesta": {
+    "appearance": "Known only from fragments of the shell, ribs and some neck osteoderms, so its overall size and shape are uncertain. Its shell was remarkably thin, only about 1–3 mm thick in places, and in some areas the ribs and the overlying bony plates were only loosely joined. Its neck carried small bony armour plates (osteoderms), similar to those of Proganochelys. Nothing is known of its skull.",
+    "behavior": "It lived on the river plains of the Chinle landscape, alongside phytosaurs, aetosaurs and early dinosaurs, but its habits are essentially unknown. The thin shell suggests it relied less on brute armour than other early turtles, though it may have been partly protected by thick skin or horny scutes. The bony plates on its neck would have helped shield a head that, like those of other early turtles, could not be withdrawn into the shell.",
+    "reproduction": "Nothing is known about its reproduction. It is assumed to have laid eggs on land, like all turtles.",
+    "conservation": "Chinlechelys was described in 2009 by Walter Joyce, Spencer Lucas, Torsten Scheyer and colleagues from the Late Triassic Bull Canyon Formation of New Mexico. Its name means 'delicate-shelled Chinle turtle'. Its describers argued that the very thin shell, with bones only loosely attached to the ribs, supported the idea that the carapace formed partly from skin bones (osteoderms) fusing to the ribs, a view that conflicts with the rib-first model supported by Odontochelys and Pappochelys. That debate remains open, which makes this scrappy fossil an important one.",
+    "weight": "Unknown",
+    "population": "Known from one fragmentary specimen",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Unknown; possibly plants",
+      "Small invertebrates (possible)"
+    ],
+    "habitats": [
+      "River plains",
+      "Floodplain woodlands"
+    ],
+    "threats": [
+      "Phytosaurs",
+      "Predatory archosaurs"
+    ]
+  },
+  "kayentachelys-aprix": {
+    "appearance": "A small turtle with a low, rounded shell about 20 cm long. Its skull looked advanced in many ways but still carried small teeth on the palate, and its jaw muscles ran over a bony pulley-like structure that was once taken as a hallmark of hidden-necked turtles. The shell had a smooth to finely sculptured surface. Its neck was probably not fully retractable.",
+    "behavior": "It is found in river and floodplain deposits threaded between ancient dune fields, and its anatomy and setting suggest a semi-aquatic lifestyle, spending time both in water and on land. The streams and ponds of the Kayenta landscape were probably seasonal, so it may have had to move between water bodies or wait out dry spells. Its diet is unknown, but an opportunistic, omnivorous diet is likely.",
+    "reproduction": "No eggs are known. Several specimens of different sizes have been collected, but nothing is known about nesting.",
+    "conservation": "Kayentachelys was described in 1987 by Eugene Gaffney, J. Howard Hutchison, Farish Jenkins and Lorraine Meeker from the Early Jurassic Kayenta Formation of northern Arizona, and was hailed in the journal Science as the oldest known cryptodire. That would have pushed the origin of hidden-necked turtles back to about 190 million years ago. Later re-examination, notably by Juliana Sterli and Walter Joyce in 2007, showed that its 'cryptodire' features are primitive and that it sits outside the living turtle groups. It remains one of the best-known Early Jurassic turtles and a cautionary tale about reading too much into single features.",
+    "weight": "Unknown (probably 1–2 kg)",
+    "population": "Known from multiple specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Plants",
+      "Carrion (possible)"
+    ],
+    "habitats": [
+      "Rivers",
+      "Floodplains",
+      "Interdune ponds"
+    ],
+    "threats": [
+      "Crocodylomorphs",
+      "Predatory dinosaurs"
+    ]
+  },
+  "condorchelys-antiqua": {
+    "appearance": "A stem turtle known from a partial skull and shell, so its full size is uncertain, but it was probably small to medium-sized. Its skull shows a mix of primitive features and some that suggest a lifestyle in water. The shell was relatively low, as is typical of aquatic turtles.",
+    "behavior": "It lived in freshwater lakes of the Cañadón Asfalto basin, which was ringed by active volcanoes. Its anatomy and the lake deposits it was found in suggest it was largely aquatic. Its feeding habits are unknown but probably included a mix of small animals and plant matter.",
+    "reproduction": "Nothing is known about its reproduction. Like all turtles it would have needed dry land to lay its eggs.",
+    "conservation": "Condorchelys was described in 2008 by Juliana Sterli from the Cañadón Asfalto Formation near the village of Cerro Cóndor in Chubut Province, Patagonia, for which it is named. The Jurassic is a poorly sampled time in turtle history, especially in the Southern Hemisphere, and Condorchelys is the oldest Jurassic turtle known from South America, so even partial material is valuable. It helps show that stem turtles were adapting to freshwater life in Gondwana at about the same time as in Laurasia. The same rocks have yielded dinosaurs such as Patagosaurus and Eoabelisaurus.",
+    "weight": "Unknown",
+    "population": "Known from limited material",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish (possible)",
+      "Plants (possible)"
+    ],
+    "habitats": [
+      "Freshwater lakes",
+      "Lake margins"
+    ],
+    "threats": [
+      "Volcanic eruptions",
+      "Crocodylomorphs"
+    ]
+  },
+  "eileanchelys-waldmani": {
+    "appearance": "A small turtle with a low, rounded shell roughly 25 cm long. Its skull and shell are known from several specimens, revealing a mix of primitive stem-turtle features with a flattened, streamlined build. Its limbs were relatively long, with elongated digits that may have supported webbing. It could probably not fully retract its head.",
+    "behavior": "Its anatomy and the lagoonal deposits of the Kilmaluag Formation indicate that it was genuinely aquatic, spending most of its time in freshwater to brackish lagoons. It probably foraged on the bottom for small animals and plant matter. Little else is known about its behaviour.",
+    "reproduction": "No eggs or nests are known. It would have come ashore to lay its eggs, as all turtles do.",
+    "conservation": "Eileanchelys was described in 2009 by Jérémy Anquetin, Paul Barrett, Marc Jones and colleagues from Middle Jurassic rocks on the Isle of Skye, Scotland. Its name combines the Gaelic 'eilean' (island) with the Greek for turtle, and the species honours Michael Waldman, who collected fossils on Skye. It was the first Middle Jurassic turtle known from good skull and shell material, and it showed that an aquatic lifestyle had evolved among stem turtles before the living groups appeared. It is an important fossil for understanding how turtles moved from land into the water.",
+    "weight": "Unknown (probably under 1 kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Freshwater lagoons",
+      "Brackish lagoons",
+      "Lagoon shores"
+    ],
+    "threats": [
+      "Crocodylomorphs",
+      "Predatory fish"
+    ]
+  },
+  "xinjiangchelys-junggarensis": {
+    "appearance": "A medium-sized freshwater turtle with a low, oval shell roughly 30–40 cm long. Its carapace was relatively smooth, with a slightly scalloped rear margin, and the plastron was linked to the carapace by a bony bridge. Like other xinjiangchelyids, its skull resembled that of later hidden-necked turtles in some respects, but it could not fully retract its head.",
+    "behavior": "Xinjiangchelyids were aquatic turtles that lived in rivers, lakes and seasonal pools of Jurassic Central Asia. Their sheer abundance suggests they could form dense local populations. Mass accumulations of their shells in the Junggar Basin have been interpreted as turtles crowding into shrinking waterholes during droughts and dying there together.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all turtles it laid eggs on land, probably on riverbanks and shores.",
+    "conservation": "Xinjiangchelys junggarensis was described by Yeh Hsiang-K'uei in 1986 from the Junggar Basin of Xinjiang, north-western China. The genus became the namesake of the Xinjiangchelyidae, a group of turtles that dominated Jurassic freshwater habitats across Asia. A Late Jurassic bonebed in the Junggar Basin, studied in the 2010s, preserves hundreds of turtle individuals packed together, offering a rare snapshot of a whole population and of how ancient turtles responded to drought. Xinjiangchelyids are now central to debates about the origin of the living turtle groups.",
+    "weight": "Unknown",
+    "population": "Known from many specimens; very abundant locally",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Aquatic plants",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Seasonal pools"
+    ],
+    "threats": [
+      "Drought",
+      "Crocodylomorphs",
+      "Theropod dinosaurs"
+    ]
+  },
+  "plesiochelys-etalloni": {
+    "appearance": "A medium-sized coastal turtle with a smooth, flattened, oval shell up to about 55 cm long. Its carapace was fully ossified and lacked the large gaps seen in later sea turtles. The skull was relatively broad, and its limbs had not yet become stiff flippers, so they probably worked more like paddles. Males and females have not been clearly distinguished.",
+    "behavior": "Plesiochelys lived in warm, shallow coastal seas and lagoons that covered much of Jurassic Europe. Its limbs suggest it was a capable but not specialised swimmer, more at home near shore than in the open ocean. It probably fed on a range of small animals and perhaps plants in the shallows.",
+    "reproduction": "No eggs are known. As a marine turtle it would have needed to come ashore to nest, probably on islands or beaches fringing the Jurassic seas.",
+    "conservation": "Plesiochelys etalloni was first described by François Jules Pictet and Aloïs Humbert in 1857, and it is best known from the Solothurn Turtle Limestone in Switzerland, a Late Jurassic (Kimmeridgian) site that has produced well over a hundred turtle shells. A major redescription in the 2010s by Jérémy Anquetin and colleagues firmly established its anatomy. It is a key member of the Thalassochelydia, a Jurassic radiation of marine turtles that evolved separately from modern sea turtles, showing that turtles took to the sea more than once.",
+    "weight": "Unknown (probably 10–20 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Molluscs",
+      "Crustaceans",
+      "Small fish",
+      "Seaweed (possible)"
+    ],
+    "habitats": [
+      "Shallow coastal seas",
+      "Lagoons",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Marine crocodiles",
+      "Ichthyosaurs",
+      "Large predatory fish"
+    ]
+  },
+  "solnhofia-parsonsi": {
+    "appearance": "A small to medium coastal turtle with a startlingly large head relative to its shell. Its skull was broad and deep, with powerful jaws and wide crushing surfaces on the palate. The shell was low and rounded. It belonged to the extinct Thalassochelydia rather than to the modern sea-turtle family.",
+    "behavior": "It lived in the warm, shallow lagoons of the Solnhofen archipelago in what is now Bavaria. Its broad crushing jaws suggest it fed on hard-shelled prey such as molluscs and crustaceans. Like other thalassochelydians it probably swam with paddle-like limbs in sheltered coastal waters.",
+    "reproduction": "Nothing is known about its reproduction. It must have come ashore on the surrounding islands to lay eggs.",
+    "conservation": "Solnhofia parsonsi was described by Eugene Gaffney in 1975 from a skull found in the Late Jurassic Solnhofen Limestone of Bavaria, the same lagoonal deposits that produced Archaeopteryx. Later finds from the Solothurn Turtle Limestone in Switzerland added more material. It is important as one of the best-preserved skulls among the Jurassic marine turtles and as evidence that some of them specialised in crushing hard prey. The fine-grained Solnhofen limestone means its skull is unusually well preserved.",
+    "weight": "Unknown",
+    "population": "Known from a few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Molluscs",
+      "Crustaceans",
+      "Other shelled prey"
+    ],
+    "habitats": [
+      "Shallow lagoons",
+      "Coastal seas",
+      "Island shores"
+    ],
+    "threats": [
+      "Marine crocodiles",
+      "Predatory fish"
+    ]
+  },
+  "glyptops-plicatulus": {
+    "appearance": "A small to medium freshwater turtle with a low shell roughly 25–30 cm long. Its carapace surface was covered with a fine, wrinkled sculpture of small ridges and pits, which gives the genus its name ('carved face'). The plastron was broad and joined firmly to the carapace, and there were extra mesoplastral bones in the middle of the plastron, typical of pleurosternids. It could not retract its head into the shell.",
+    "behavior": "Glyptops lived in the rivers, ponds and floodplain lakes of the Morrison landscape. It was probably a bottom-walking or slow-swimming aquatic turtle that foraged for invertebrates, plant matter and carrion. Large numbers in some quarries suggest it was a common member of the freshwater community.",
+    "reproduction": "No eggs are known. It would have nested on riverbanks or sandbars like many living freshwater turtles.",
+    "conservation": "Glyptops was described in the late 19th century during the 'Bone Wars' between Othniel Charles Marsh and Edward Drinker Cope, from the Late Jurassic Morrison Formation of the western USA. It is one of the most commonly found turtles in that formation, turning up in quarries that also yield Allosaurus, Stegosaurus and the giant sauropods. Its abundance makes it a useful marker of freshwater environments within the Morrison landscape and an important member of the pleurosternid group.",
+    "weight": "Unknown (probably 1–2 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Plants",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Ponds",
+      "Floodplain lakes"
+    ],
+    "threats": [
+      "Crocodylomorphs",
+      "Theropod dinosaurs",
+      "Seasonal drought"
+    ]
+  },
+  "pleurosternon-bullockii": {
+    "appearance": "A freshwater turtle with a low, broad, rounded shell roughly 30–40 cm long. The carapace was relatively smooth, and the plastron contained extra mesoplastral bones and was firmly joined to the carapace, as in other pleurosternids. The head could not be retracted into the shell. Well-preserved shells sometimes show the outlines of the scutes that once covered them.",
+    "behavior": "Its low, broad shell suits a life on the bottom of quiet, shallow water bodies such as the lagoons and marshes of the Purbeck landscape. It was probably an omnivore, picking through mud and vegetation for invertebrates and plant matter. The Purbeck climate was warm and seasonally dry, so it may have had to cope with fluctuating water levels.",
+    "reproduction": "No eggs are known. It presumably nested on dry ground near its lagoons, like living freshwater turtles.",
+    "conservation": "Pleurosternon bullockii was first described by Sir Richard Owen in 1841 (as a species of Platemys) and given its current genus name in 1853, from the Purbeck rocks of Dorset, on what is now the Jurassic Coast World Heritage Site. Many complete shells have since been found, and modern restudies, including descriptions of its skull, have made it one of the best-understood pleurosternids. It shows that freshwater stem turtles thrived in European wetlands around the Jurassic–Cretaceous boundary, alongside early mammals, crocodylomorphs and small dinosaurs.",
+    "weight": "Unknown (probably 2–4 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Plants",
+      "Carrion"
+    ],
+    "habitats": [
+      "Freshwater lagoons",
+      "Marshes",
+      "Lake margins"
+    ],
+    "threats": [
+      "Crocodylomorphs",
+      "Seasonal drought"
+    ]
+  },
+  "sinemys-lens": {
+    "appearance": "A small freshwater turtle with a flat, rounded shell roughly 20 cm long. Its carapace was low and smooth, and the plastron was relatively reduced. The skull was lightly built, and in related species the shell carried prominent lateral projections. Sinemydids had several features linking them with the ancestors of modern hidden-necked turtles, although they could probably only partly retract the head.",
+    "behavior": "Sinemys lived in the lakes and rivers of Early Cretaceous eastern China. Its flat shell and limb proportions suggest it was a good swimmer that spent most of its time in water. It probably fed on small aquatic animals and plant matter.",
+    "reproduction": "Nothing is known about its reproduction. It would have laid its eggs on land near the water.",
+    "conservation": "Sinemys lens was named by the Swedish palaeontologist Carl Wiman in 1930 from the Mengyin Formation of Shandong Province, China, and was later redescribed in detail by Donald Brinkman and Peng Jiang-Hua. It gave its name to the Sinemydidae, a group of East Asian freshwater turtles. A related species, Sinemys gamera, named in 1993, has bizarre wing-like spines on its shell and is named after the flying turtle monster of Japanese films. Sinemydids help scientists trace the early diversification of hidden-necked turtles in Asia.",
+    "weight": "Unknown (probably under 1 kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Freshwater lakes",
+      "Rivers"
+    ],
+    "threats": [
+      "Crocodylomorphs",
+      "Predatory fish"
+    ]
+  },
+  "santanachelys-gaffneyi": {
+    "appearance": "A small sea turtle with a shell only about 20 cm long, tiny compared with later protostegids. Its skull had large spaces around the eyes that housed big salt glands, a key adaptation to life in seawater. The front limbs were elongated into paddles but still had separate, movable fingers rather than the rigid, fused flippers of later sea turtles. Its shell was relatively complete and lightly built.",
+    "behavior": "Its partly developed flippers suggest it swam in shallow coastal seas rather than undertaking long oceanic migrations. The salt glands show it could drink or swallow seawater and excrete the excess salt, as sea turtles do today. It probably fed on small marine animals.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all sea turtles it must have come ashore to lay eggs on beaches.",
+    "conservation": "Santanachelys was described by Ren Hirayama in 1998 in the journal Nature, from an exquisitely preserved specimen in a limestone nodule from the Santana Formation of north-eastern Brazil. About 112 million years old, it was then the oldest known true sea turtle, and its species name honours the turtle palaeontologist Eugene Gaffney. Its salt glands and half-formed flippers show that physiological adaptation to seawater came early in sea-turtle evolution, before the limbs became fully specialised. Its title as oldest sea turtle has since passed to Desmatochelys padillai from Colombia.",
+    "weight": "Unknown (probably under 1 kg)",
+    "population": "Known from a single specimen",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Small crustaceans",
+      "Small fish",
+      "Marine invertebrates"
+    ],
+    "habitats": [
+      "Shallow coastal seas",
+      "Lagoons",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Pterosaurs",
+      "Predatory fish",
+      "Crocodyliforms"
+    ]
+  },
+  "araripemys-barretoi": {
+    "appearance": "A small to medium side-necked turtle with a very flat, almost circular shell roughly 20–30 cm long. The carapace was thin, low and lacked the scute pattern typical of most turtles, giving it a softshell-like appearance. It had a long neck, folded sideways as in other pleurodires, and a long, flattened skull. Its limbs were relatively long, with elongated digits for swimming.",
+    "behavior": "Its pancake-flat shell and long neck suggest it lay on the bottom of lagoons, possibly partly buried, and struck sideways at passing prey. It probably lived in freshwater to brackish lagoons, with fish and small aquatic animals making up much of its diet. Some specimens have been found in nearly complete articulation, suggesting rapid burial in quiet water.",
+    "reproduction": "Nothing is known about its reproduction. Like other side-necked turtles, it would have laid eggs on land near the water.",
+    "conservation": "Araripemys barretoi was described by Llewellyn Ivor Price in 1973 from the Santana Group of the Araripe Basin in north-eastern Brazil, a deposit famous for exceptional fossil preservation. It is one of the oldest well-known side-necked turtles and the namesake of the Araripemydidae. Its softshell-like design shows that pleurodires were already experimenting with unusual body plans in the Early Cretaceous. Fossils from the Araripe Basin are heavily traded, and illegal export is an ongoing concern for Brazilian palaeontology.",
+    "weight": "Unknown (probably 1–2 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates",
+      "Small crustaceans"
+    ],
+    "habitats": [
+      "Freshwater lagoons",
+      "Brackish lagoons",
+      "Muddy bottoms"
+    ],
+    "threats": [
+      "Crocodyliforms",
+      "Large predatory fish",
+      "Pterosaurs"
+    ]
+  },
+  "notochelone-costata": {
+    "appearance": "A small to medium protostegid sea turtle with a shell roughly 40 cm long. Its carapace was reduced, with gaps (fontanelles) between the ribs and the edge bones, a typical weight-saving feature of sea turtles. Its forelimbs formed long, paddle-like flippers. The skull had a relatively short snout.",
+    "behavior": "It lived in the Eromanga Sea, a shallow, cool inland sea over central Queensland. Fossilised gut contents described in 2006 contained fragments of small bivalve shells and other bottom-dwelling invertebrates, suggesting it foraged on the sea floor. This was one of the first direct records of a Cretaceous sea turtle's diet.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern sea turtles it would have come ashore to nest on beaches around the inland sea, possibly in a seasonal, high-latitude climate.",
+    "conservation": "Notochelone costata was first named by Sir Richard Owen in 1882 and is known from the Early Cretaceous Toolebuc Formation and Allaru Mudstone of Queensland, Australia. It is the most common turtle in these marine deposits. In 2006 Benjamin Kear reported the first gut contents known from any Cretaceous sea turtle in a Notochelone specimen, providing rare direct evidence of a fossil sea turtle's diet. It also shows that sea turtles inhabited relatively cool, high-latitude seas during the Cretaceous.",
+    "weight": "Unknown",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Small bivalves",
+      "Bottom invertebrates",
+      "Other marine prey"
+    ],
+    "habitats": [
+      "Shallow inland sea",
+      "Sea floor",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Ichthyosaurs",
+      "Plesiosaurs",
+      "Large predatory fish"
+    ]
+  },
+  "desmatochelys-lowii": {
+    "appearance": "A large protostegid sea turtle that reached about 2 m in length. Its shell was reduced and lightened, with large gaps between the bones, and it had powerful, long front flippers. The skull was relatively long, with a prominent beak and large eye sockets. Like its relatives, it was probably covered with leathery skin rather than thick horny scutes.",
+    "behavior": "It swam in the Western Interior Seaway, a warm, shallow inland sea that divided North America during the Late Cretaceous. Its long flippers suggest a strong swimmer capable of covering long distances in open water. It probably fed on soft-bodied prey such as jellyfish and cephalopods, though its diet has not been confirmed. It shared these waters with early mosasaurs, plesiosaurs and large sharks.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all sea turtles, it would have needed beaches for nesting.",
+    "conservation": "Desmatochelys lowii was described by Samuel Wendell Williston in 1894 from Late Cretaceous rocks of Nebraska. It is one of the earlier members of the protostegid lineage that later produced the giants Protostega and Archelon. In 2015 Edwin Cadena and James Parham described a related species, Desmatochelys padillai, from the Early Cretaceous of Colombia, about 120 million years old, which is now considered the oldest known sea turtle.",
+    "weight": "Unknown (est. 100–200 kg)",
+    "population": "Known from a few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Jellyfish",
+      "Squid-like cephalopods",
+      "Soft-bodied marine prey"
+    ],
+    "habitats": [
+      "Open shallow seas",
+      "Western Interior Seaway",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Sharks",
+      "Plesiosaurs"
+    ]
+  },
+  "protostega-gigas": {
+    "appearance": "A giant sea turtle up to about 3 m long, second only to Archelon among protostegids. Its bony shell was strongly reduced to a lightweight framework of slender ribs and edge bones, with large gaps between them, and was probably covered with tough, leathery skin like a modern leatherback. The front flippers were long and powerful. Its head had a relatively narrow, pointed beak.",
+    "behavior": "It lived in the open waters of the Western Interior Seaway and nearby Gulf coastal seas. Its lightened shell and long flippers suggest an energetic open-water swimmer. It probably fed on soft-bodied prey such as jellyfish and squid-like cephalopods, perhaps also crushing molluscs.",
+    "reproduction": "No eggs are known. Like all sea turtles, it would have hauled itself onto beaches to lay its eggs.",
+    "conservation": "Protostega gigas was named by Edward Drinker Cope in 1872 from the Niobrara Chalk of Kansas, during his bitter rivalry with Othniel Marsh known as the Bone Wars. Its fossils have since been found in Kansas, Alabama and other parts of the Late Cretaceous seaway. Protostega gave its name to the Protostegidae, an extinct family of sea turtles that included Archelon. These giants show that sea turtles evolved enormous size in the Late Cretaceous, independently from today's leatherback.",
+    "weight": "Unknown (est. several hundred kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Jellyfish",
+      "Squid-like cephalopods",
+      "Molluscs (possible)"
+    ],
+    "habitats": [
+      "Open epicontinental seas",
+      "Coastal seas",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Large sharks",
+      "Plesiosaurs"
+    ]
+  },
+  "archelon-ischyros": {
+    "appearance": "The largest turtle ever documented, reaching about 4.6 m in length and roughly 4 m across the outstretched front flippers. Its shell was not a solid box but a framework of bony struts with large gaps, probably covered with thick, leathery skin as in a modern leatherback. The skull was long, with a sharply hooked beak. Its enormous front flippers were the main source of propulsion.",
+    "behavior": "It lived in the shallow Western Interior Seaway of North America. Its hooked beak may have been used to tear apart soft-bodied prey such as jellyfish and squid-like cephalopods, or perhaps to crush ammonite shells. It may have rested on the sea floor or migrated seasonally, but this is speculative.",
+    "reproduction": "No eggs are known. Like all sea turtles, females would have hauled themselves onto beaches to lay eggs, an enormous effort for an animal weighing around 2 tonnes.",
+    "conservation": "Archelon ischyros was described by George Reber Wieland in 1896 from the Pierre Shale of South Dakota. Its name means 'mighty turtle'. The largest specimen, found in South Dakota in 1992 and displayed in Vienna's Natural History Museum, is missing its right hind flipper, possibly bitten off by a mosasaur or shark. Archelon remains the icon of giant prehistoric turtles and shows that turtles could reach enormous size when food and warm seas allowed.",
+    "weight": "Unknown (est. ~2,200–3,200 kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Jellyfish",
+      "Squid-like cephalopods",
+      "Ammonites (possible)"
+    ],
+    "habitats": [
+      "Open epicontinental sea",
+      "Western Interior Seaway",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Large sharks",
+      "Cooling climate"
+    ]
+  },
+  "atlantochelys-mortoni": {
+    "appearance": "Known only from a single upper arm bone (humerus), so its appearance must be reconstructed from its relatives. The bone indicates a giant sea turtle about 3 m long, a giant among sea turtles. It probably had a reduced, lightweight shell and huge front flippers.",
+    "behavior": "It swam along the Atlantic coast of North America during the latest Cretaceous, in the same seas as mosasaurs and large sharks. As a giant protostegid, it was probably an active open-water swimmer that fed on soft-bodied prey such as jellyfish and squid-like cephalopods. The size of its humerus implies very powerful front flippers. Nothing else is known about its behaviour.",
+    "reproduction": "Nothing is known about its reproduction. Like all sea turtles, it would have come ashore on beaches to lay eggs.",
+    "conservation": "Atlantochelys mortoni was named by Louis Agassiz in 1849 from the lower half of a humerus found in Late Cretaceous deposits of New Jersey, and the species honours the naturalist Samuel George Morton. In 2012 an amateur collector, Gregory Harpel, found the matching upper half of the same bone at a site in Monmouth County, New Jersey. When the two halves were united at the Academy of Natural Sciences in Philadelphia, they fitted perfectly despite being collected about 160 years apart; the match was published in 2014. This story highlights the value of amateur fossil collectors and of museum collections.",
+    "weight": "Unknown",
+    "population": "Known from a single humerus",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Jellyfish",
+      "Squid-like cephalopods",
+      "Soft-bodied marine prey"
+    ],
+    "habitats": [
+      "Coastal seas",
+      "Open seas",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Large sharks"
+    ]
+  },
+  "toxochelys-latiremis": {
+    "appearance": "A medium-sized marine turtle reaching about 1 m in total length, with a shell somewhat over half that. Its carapace was still fairly complete, with a low keel along the midline and small gaps between the outer ends of the ribs and the edge bones, while the plastron had large openings that lightened it. The limbs were paddle-shaped but kept more flexible joints than the rigid flippers of modern sea turtles. The skull was broad and relatively blunt-snouted, with strong jaws.",
+    "behavior": "It is thought to have been a coastal turtle that stayed over the continental shelf rather than crossing open ocean, swimming with a combination of fore- and hindlimb strokes. Its broad jaws suit a diet of molluscs, crustaceans and small fish taken in the shallows. It shared the chalk seas of Kansas with mosasaurs, plesiosaurs and the giant predatory fish Xiphactinus, which were all potential predators.",
+    "reproduction": "No eggs are known. Like modern sea turtles, it would have come ashore on sandy beaches around the seaway to lay its eggs.",
+    "conservation": "Toxochelys latiremis was named by Edward Drinker Cope in 1873 from the Niobrara Chalk of Kansas, and further specimens, including complete skulls, have come from the Mooreville Chalk of Alabama and other Gulf Coast rocks. It is one of the most frequently collected fossil turtles of the Late Cretaceous seaway. Rainer Zangerl's mid-20th-century studies made it a standard reference for early marine turtles. Its anatomy places it near the base of the lineage leading to modern sea turtles, so it shows how chelonioids looked before they became fully oceanic.",
+    "weight": "Unknown (est. 20–40 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Molluscs",
+      "Crustaceans",
+      "Small fish"
+    ],
+    "habitats": [
+      "Coastal seas",
+      "Continental shelf",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Xiphactinus",
+      "Sharks",
+      "Plesiosaurs"
+    ]
+  },
+  "ctenochelys-stenoporus": {
+    "appearance": "A medium-sized marine turtle with a shell roughly 50–60 cm long. The rear edge of the carapace was strongly serrated, like the teeth of a comb, and a pronounced keel ran along the midline. Its skull was broad, with a relatively short snout and wide jaw surfaces. The limbs were paddle-like but not yet as stiff and specialised as those of living sea turtles.",
+    "behavior": "Its anatomy suggests a coastal turtle that foraged on or near the sea floor rather than roaming the open ocean. The broad jaws may have been used to crush crabs, snails and other bottom-dwelling invertebrates, though its diet is inferred rather than known. It lived in the warm, shallow seas covering what is now Alabama, where mosasaurs and sharks were abundant.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern sea turtles, it would have nested on sandy beaches.",
+    "conservation": "Ctenochelys was named by Rainer Zangerl in 1953 in his study of turtles from the Late Cretaceous Selma Group of Alabama, and the species stenoporus is based on material first described by Oliver Perry Hay in 1905. Most specimens come from the Mooreville Chalk, and a detailed redescription by Andreas Matzke in 2007 clarified its skull anatomy. It is one of several early chelonioids from the Gulf coastal plain that show how diverse sea turtles had become by the late Cretaceous. Its name means 'comb turtle', after its serrated shell.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Crabs",
+      "Snails and bivalves",
+      "Bottom invertebrates"
+    ],
+    "habitats": [
+      "Shallow coastal seas",
+      "Sea floor",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Sharks"
+    ]
+  },
+  "allopleuron-hofmanni": {
+    "appearance": "A large sea turtle with a shell up to about 1.5 m long. Its carapace was strongly reduced, with wide gaps between the ribs and the edge bones, and the plastron was likewise lightened. It had long, powerful, flipper-shaped forelimbs. Few juveniles are known, which suggests the young lived elsewhere.",
+    "behavior": "It swam in the warm, shallow, clear-water sea that covered the Maastricht region at the very end of the Cretaceous. Its long flippers suggest a capable cruising swimmer, much like a modern green turtle. Its diet is uncertain: some researchers have suggested it grazed in seagrass meadows, which existed in this sea, while others favour jellyfish or a mixed diet.",
+    "reproduction": "Nothing is known directly about its reproduction. The scarcity of juvenile remains in the Maastricht chalk suggests the young grew up elsewhere.",
+    "conservation": "Allopleuron hofmanni was first described by John Edward Gray in 1831 (as a species of Chelonia) from the Maastrichtian chalk around Maastricht in the Netherlands and nearby Belgium. The species honours Johann Leonard Hoffmann, an 18th-century surgeon and collector whose name is also attached to Mosasaurus hoffmanni from the same quarries. It is one of the most common large vertebrates in the Maastricht Formation and one of the last large sea turtles before the end-Cretaceous mass extinction. Its many specimens make it valuable for studying growth and anatomy in Cretaceous sea turtles.",
+    "weight": "Unknown (est. 100–200 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Seagrass (possible)",
+      "Jellyfish (possible)",
+      "Soft marine prey"
+    ],
+    "habitats": [
+      "Warm shallow seas",
+      "Seagrass meadows (possible)",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Sharks",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "mesodermochelys-undulatus": {
+    "appearance": "A large sea turtle, probably over 1.5 m long. Unlike the modern leatherback, whose carapace is a mosaic of tiny bones embedded in leathery skin, it still had a fairly conventional bony shell, although the plastron and edges were reduced. The surface of the shell bones bore a wavy, undulating texture, which gives the species its name. It had long front flippers typical of an ocean-going turtle.",
+    "behavior": "It swam in the north-western Pacific, in coastal and open waters around what is now Japan. As an early relative of the leatherback, it may already have fed on jellyfish and other soft-bodied prey, but its diet has not been confirmed. Its size and flippers suggest a strong swimmer, possibly capable of long journeys.",
+    "reproduction": "Nothing is known about its reproduction. Like all sea turtles, it would have nested on beaches.",
+    "conservation": "Mesodermochelys undulatus was described by Ren Hirayama and Tsutomu Chitoku in 1996 from Late Cretaceous (Campanian–Maastrichtian) marine rocks in Japan, with specimens from Hokkaido, Awaji Island and Shikoku. It is one of the oldest fossils assigned to the leatherback family, Dermochelyidae, although some researchers question whether it truly belongs there. If its placement is correct, it shows that the leatherback lineage already existed during the age of dinosaurs and only later evolved its unique mosaic shell. It is also one of the best-known Mesozoic turtles from Asia.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Jellyfish (possible)",
+      "Soft-bodied prey"
+    ],
+    "habitats": [
+      "Open ocean",
+      "Coastal seas",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Sharks",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "ocepechelon-bouyai": {
+    "appearance": "A giant sea turtle known from a single skull about 70 cm long, one of the largest turtle skulls ever found. Its jaw bones were fused into a long, tube-like snout ending in a rounded opening, unlike any other turtle. The nostrils were set high and far back, near the large eye sockets. The body is unknown; its total length has been estimated at about 2.4 m.",
+    "behavior": "Its pipette-like snout suggests it fed by suction, rapidly expanding its throat to suck small prey into the tube, much as pipefish, seahorses and beaked whales do. This is a radical departure from the biting and crushing jaws of other turtles. It lived in warm coastal and open seas along the southern margin of the Tethys Ocean, where it shared the water with mosasaurs, plesiosaurs and sharks.",
+    "reproduction": "Nothing is known about its reproduction. It would have come ashore to lay eggs, as all sea turtles do.",
+    "conservation": "Ocepechelon bouyai was described in 2013 by Nathalie Bardet and colleagues from a skull found in the latest Cretaceous (Maastrichtian) phosphate deposits of the Ouled Abdoun Basin near Khouribga, Morocco. Its name honours the OCP (Office Chérifien des Phosphates), whose mines exposed the fossil, and Baâdi Bouya, who helped with fieldwork. It is the only turtle known with a tube-like snout and the largest suction-feeding turtle known, showing that sea turtles were still evolving remarkable new feeding styles just before the end-Cretaceous extinction.",
+    "weight": "Unknown",
+    "population": "Known from a single skull",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Small fish",
+      "Small cephalopods",
+      "Small marine invertebrates"
+    ],
+    "habitats": [
+      "Warm coastal seas",
+      "Open seas",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Sharks",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "basilemys-variolosa": {
+    "appearance": "A large land turtle with a broad, low, heavy shell up to roughly 1 m long. The outer surface of the shell was covered with a distinctive pitted, pock-marked texture, which inspired the species name variolosa ('pock-marked'). The plastron was large and firmly joined to the carapace. Its limbs were thick and sturdy, built for walking rather than swimming.",
+    "behavior": "It lived on the floodplains and in the forests of western North America in the last 10 million years of the Cretaceous. Its sturdy limbs and heavy shell point to a terrestrial lifestyle, though it may have visited water like many land turtles. It is thought to have been a plant-eater, cropping vegetation with a broad beak.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern tortoises, it presumably dug nests in the ground to lay its eggs.",
+    "conservation": "Basilemys variolosa was first named by Edward Drinker Cope in 1876 and placed in the new genus Basilemys by Oliver Perry Hay in 1902. Its fossils come from rock units such as the Dinosaur Park Formation of Alberta and formations in Montana and nearby states. It belongs to the Nanhsiungchelyidae, a family otherwise centred in Asia, so it is evidence of animal exchange between Asia and North America in the Late Cretaceous. It lived alongside Triceratops, Tyrannosaurus and hadrosaurs, and its name means 'king turtle'.",
+    "weight": "Unknown (est. several tens of kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Low-growing plants",
+      "Ferns (possible)",
+      "Fruits (possible)"
+    ],
+    "habitats": [
+      "Floodplains",
+      "Forests",
+      "River margins"
+    ],
+    "threats": [
+      "Tyrannosaurs",
+      "Crocodylians",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "nanhsiungchelys-wuchingensis": {
+    "appearance": "A land turtle with a wide, flattened shell about 55 cm long. The front of the carapace projected forward on either side of the neck as two prong-like extensions, giving it a horned silhouette. Its head was broad and flat with a deep notch at the snout, which may have held a fleshy proboscis or enlarged nostrils. The shell surface was sculptured with a fine pattern of pits and ridges.",
+    "behavior": "It lived in the lowlands of southern China at the end of the Cretaceous. It is thought to have been a land-dwelling plant-eater, although its flattened shell is unusual for a tortoise-like animal. The forward-projecting shell prongs may have protected the neck, since, like many early turtles, it may not have been able to fully withdraw its head.",
+    "reproduction": "Nothing is known directly about its reproduction. It presumably dug nests in the ground like other land turtles.",
+    "conservation": "Nanhsiungchelys wuchingensis was described by Yeh Hsiang-K'uei in 1966 from the Late Cretaceous Nanxiong Formation of Guangdong Province, China, a rock unit also rich in dinosaur eggs. It is the namesake of the Nanhsiungchelyidae, a group of land turtles that flourished in Late Cretaceous Asia and spread to North America. Its strange snout notch has fuelled debate over whether it had a proboscis, which would be unique among turtles. Restudies of the skull continue to refine our picture of this unusual group.",
+    "weight": "Unknown",
+    "population": "Known from a few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Low-growing plants",
+      "Ferns (possible)"
+    ],
+    "habitats": [
+      "Lowlands",
+      "Forests"
+    ],
+    "threats": [
+      "Theropod dinosaurs",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "naomichelys-speciosa": {
+    "appearance": "A medium-sized turtle with a moderately domed shell roughly 50–60 cm long. The entire outer surface of the shell was covered in hundreds of small, neatly arranged raised bumps (tubercles), a hallmark of the helochelydrids that gives the shell a beaded texture. Its limbs and neck were protected by small bony scales (osteoderms). Like other stem turtles of its group, it could not retract its head into the shell.",
+    "behavior": "A nearly complete skeleton shows sturdy limbs and a high shell, suggesting it was a land dweller rather than an aquatic turtle. The armoured limbs and neck would have helped protect it from predators, since it could not hide its head. Its diet is unknown, but a generalist, omnivorous diet of plants and small animals is likely.",
+    "reproduction": "Nothing is known about its reproduction. As a terrestrial turtle it presumably buried its eggs in the ground.",
+    "conservation": "Naomichelys speciosa was named by Oliver Perry Hay in 1908 from a fragment of shell from the Early Cretaceous of Montana, and for decades it was known only from scattered, distinctively bumpy shell pieces found from Montana to Texas. A nearly complete skeleton from Texas, described in detail by Walter Joyce, Juliana Sterli and Sandra Chapman in 2014, finally revealed the whole animal. It is the best-known North American helochelydrid, a stem-turtle lineage that persisted from the Jurassic into the Late Cretaceous, long after most early turtle lineages had disappeared.",
+    "weight": "Unknown",
+    "population": "Known from many shell fragments and one near-complete skeleton",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Plants (possible)",
+      "Small invertebrates (possible)",
+      "Carrion (possible)"
+    ],
+    "habitats": [
+      "Floodplains",
+      "Forests",
+      "Riverbanks"
+    ],
+    "threats": [
+      "Theropod dinosaurs",
+      "Crocodyliforms"
+    ]
+  },
+  "kallokibotion-bajazidi": {
+    "appearance": "A small to medium turtle with a moderately domed, solidly built shell about 50 cm long. The shell was smooth and rounded, which explains its name, meaning 'beautiful little box'. Its skull was relatively short and broad. Recent studies show it retained several primitive features of stem turtles, including details of the braincase and neck.",
+    "behavior": "It lived on Hațeg Island, a landmass in the Late Cretaceous Tethys Sea, among rivers, floodplains and forests. Its anatomy suggests it moved between land and freshwater, rather than being strictly aquatic or fully terrestrial. Its diet is unknown but probably mixed. On an island with dwarf dinosaurs, small crocodyliforms and giant pterosaurs, it was a common member of the fauna.",
+    "reproduction": "Nothing is known directly about its reproduction. It presumably laid eggs on land; Hațeg is famous for dinosaur eggs, but no turtle eggs have been confirmed there.",
+    "conservation": "Kallokibotion bajazidi was described in 1923 by Baron Franz Nopcsa, the aristocratic palaeontologist who first recognised dwarfism among the dinosaurs of Hațeg. The species honours Bajazid Doda, his Albanian secretary and companion. Long classified with modern hidden-necked turtles, it was shown by restudies published in 2021 to be a late-surviving stem turtle, one of the last of its kind. Further, still undescribed species are known from Hungary and Austria, suggesting that such turtles were a characteristic part of Late Cretaceous life in Europe.",
+    "weight": "Unknown",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Plants (possible)",
+      "Invertebrates (possible)",
+      "Carrion (possible)"
+    ],
+    "habitats": [
+      "Island floodplains",
+      "Rivers",
+      "Forests"
+    ],
+    "threats": [
+      "Crocodyliforms",
+      "Giant pterosaurs",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "bothremys-cooki": {
+    "appearance": "A medium-sized side-necked turtle with a shell roughly 50 cm long. Its skull was short and broad, with wide, flat crushing surfaces on the palate and jaws. Like all pleurodires, it folded its neck sideways under the edge of the shell rather than pulling it straight back. The shell was relatively low and oval.",
+    "behavior": "Unlike nearly all living side-necked turtles, it lived in coastal seawater and estuaries. Its broad crushing jaws suggest it fed on shellfish such as clams, oysters and snails. It probably swam in shallow waters near the coast of the Late Cretaceous Atlantic, sharing those waters with mosasaurs and sharks.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all turtles, females would have had to come ashore to lay eggs.",
+    "conservation": "Bothremys cooki was described by Joseph Leidy in 1865 from latest Cretaceous rocks of New Jersey, and the species is named for George Hammell Cook, the state geologist of New Jersey. It is the namesake of the Bothremydidae, a family of side-necked turtles that spread along coastlines on several continents, from North America and Europe to Africa and South Asia. A monumental 2006 monograph by Eugene Gaffney, Tong Haiyan and Peter Meylan established bothremydids as one of the most diverse groups of fossil pleurodires. They show that side-necked turtles, now confined to fresh water in the Southern Hemisphere, were once marine and global.",
+    "weight": "Unknown",
+    "population": "Known from a few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Clams",
+      "Oysters",
+      "Snails",
+      "Other shellfish"
+    ],
+    "habitats": [
+      "Coastal seas",
+      "Estuaries",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Mosasaurs",
+      "Sharks",
+      "Crocodyliforms"
+    ]
+  },
+  "sahonachelys-mailakavava": {
+    "appearance": "A small side-necked turtle with a shell well under 30 cm long. Its skull was flattened, with an unusually broad, rounded mouth and a highly developed hyoid (throat) skeleton. Its eyes faced partly upward. Like other pleurodires, it folded its neck sideways beneath the edge of the shell.",
+    "behavior": "The skull and throat bones show it was a specialised suction feeder that rapidly expanded its throat to gulp in small prey. It probably lurked in rivers and freshwater pools, ambushing tadpoles, insect larvae and other small aquatic animals. Its suction feeding evolved independently of the similar method used by the living matamata.",
+    "reproduction": "Nothing is known about its reproduction. Like other side-necked turtles, it presumably laid eggs on land near the water.",
+    "conservation": "Sahonachelys mailakavava was described in 2021 by Walter Joyce, Yann Rollot, Serjoscha Evers and colleagues from a well-preserved partial skeleton from the Late Cretaceous Maevarano Formation of north-western Madagascar. Its name combines Malagasy words for frog and quick mouth. It represents a previously unknown lineage of pelomedusoid turtles, the Sahonachelyidae, that lived on Madagascar during its long isolation. It also shows that suction feeding evolved several times among side-necked turtles.",
+    "weight": "Unknown (probably under 1 kg)",
+    "population": "Known from a single skeleton",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Tadpoles",
+      "Insect larvae",
+      "Small aquatic animals"
+    ],
+    "habitats": [
+      "Rivers",
+      "Freshwater pools"
+    ],
+    "threats": [
+      "Crocodyliforms",
+      "Predatory dinosaurs (e.g. Majungasaurus)"
+    ]
+  },
+  "mongolochelys-efremovi": {
+    "appearance": "A large stem turtle with a broad, low shell roughly 50–60 cm long. Its skull was heavily built and roofed over, with a short snout and powerful jaws. Like the earliest turtles, it could not pull its head into its shell, and the neck vertebrae lacked the specialised joints that allow retraction in modern turtles. The shell was solidly ossified, with a well-developed bridge between carapace and plastron.",
+    "behavior": "It lived in the rivers and floodplain wetlands of the Nemegt Formation, a wetter, more vegetated landscape than the dune fields of the older Gobi rocks. Its low shell suggests it spent much of its time in or near water. Unable to hide its head, it probably relied on its size, armour and strong bite for defence. Its diet was probably varied, including plants, invertebrates and carrion.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all turtles it laid eggs on land, probably on riverbanks or sandbars.",
+    "conservation": "Mongolochelys efremovi was described by Lev Khosatzky in 1997 from the latest Cretaceous Nemegt Formation of the Gobi Desert, Mongolia, and a well-preserved skull was described in 2004. The species honours Ivan Efremov, the Soviet palaeontologist and science-fiction author who led expeditions to the Gobi in the 1940s. It belongs to the Sichuanchelyidae, an Asian stem-turtle lineage that persisted to the end of the Cretaceous, and it shared its world with Tarbosaurus and Deinocheirus. It shows that ancient turtle designs coexisted with modern turtle groups until the very end of the age of dinosaurs.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Plants",
+      "Aquatic invertebrates",
+      "Carrion (possible)"
+    ],
+    "habitats": [
+      "Rivers",
+      "Floodplain wetlands",
+      "Riverbanks"
+    ],
+    "threats": [
+      "Tarbosaurus",
+      "Crocodyliforms",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "adocus-beatus": {
+    "appearance": "A large aquatic turtle with a smooth, streamlined, oval shell roughly 50 cm long. The bony surface of the shell was covered with a fine texture of tiny pits arranged in neat rows, quite unlike the rough sculpture of many other fossil turtles. The scutes formed a distinctive pattern, with an extra row of small scutes along the plastron. The head was moderately sized, with a pointed snout.",
+    "behavior": "Its low, streamlined shell suggests a capable swimmer in flowing rivers and estuaries. Adocids are found in river and estuarine deposits, so it probably moved between fresh and slightly brackish water. It was probably an omnivore, eating aquatic plants, molluscs and other invertebrates. It was one of the most common turtles in many Late Cretaceous river systems.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern river turtles, it presumably nested on sandbanks and riverbanks.",
+    "conservation": "Adocus beatus was described by Joseph Leidy in 1865 from latest Cretaceous rocks of New Jersey, and the genus is known from much of North America. It is the namesake of the Adocidae, an extinct family related to softshells and the pig-nosed turtle that was widespread in North America and Asia. Adocus survived the end-Cretaceous mass extinction and persisted into the Paleocene, making it valuable for understanding why freshwater turtles weathered the asteroid impact far better than dinosaurs. Freshwater ecosystems based on detritus rather than living plants may have buffered them.",
+    "weight": "Unknown (est. 10–20 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Molluscs",
+      "Aquatic invertebrates"
+    ],
+    "habitats": [
+      "Rivers",
+      "Estuaries",
+      "Coastal wetlands"
+    ],
+    "threats": [
+      "Crocodylians",
+      "Large fish",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "gilmoremys-lancensis": {
+    "appearance": "A softshell turtle with a flat, rounded shell roughly 30–40 cm long. Like modern softshells, its shell bones lacked horny scutes and were covered in leathery skin, and the bony surface was sculptured with a pitted texture. It probably had a long neck and an elongated snout. Its plastron was relatively well developed for a softshell, a feature of the plastomenid group to which it belongs.",
+    "behavior": "It probably lived in rivers and floodplain channels, spending much of its time buried in sand or mud with only its head exposed. It could have ambushed fish and invertebrates by shooting out its long neck. Softshells are also capable of breathing through the skin of their throat, which may have helped it stay submerged for long periods.",
+    "reproduction": "Nothing is known directly about its reproduction. Modern softshells lay round, hard-shelled eggs on sandbars, and it likely did the same.",
+    "conservation": "Gilmoremys lancensis was first described by Charles W. Gilmore in 1916 as a species of Aspideretes, from the Lance Formation of Wyoming. Walter Joyce and Tyler Lyson named the genus Gilmoremys in his honour in 2011, based on new material from the Hell Creek Formation of Montana. It is one of the best-known Cretaceous softshells from North America and lived alongside Tyrannosaurus rex and Triceratops.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Rivers",
+      "Floodplain channels"
+    ],
+    "threats": [
+      "Crocodylians",
+      "End-Cretaceous extinction"
+    ]
+  },
+  "protochelydra-zangerli": {
+    "appearance": "A large aquatic turtle with a shell roughly 40–60 cm long. Like the living common snapping turtle, it had a small, cross-shaped plastron that left much of the underside and limbs exposed, and a carapace with a serrated rear edge and low ridges. Its head was large, with strong jaws, and it had a long tail. In overall form it looked very much like a modern snapper.",
+    "behavior": "It probably lived much like a modern snapping turtle, walking along the bottoms of rivers, swamps and lakes rather than swimming fast. Its reduced plastron suggests it relied on a powerful bite and aggression for defence rather than on armour. It was probably an opportunistic carnivore and scavenger, taking fish, invertebrates, amphibians and carrion. North Dakota was then warm and swampy, with forests of dawn redwoods and other trees.",
+    "reproduction": "Nothing is known directly about its reproduction. Living snapping turtles lay large clutches of round eggs in sandy banks, and it probably did something similar.",
+    "conservation": "Protochelydra zangerli was described by Bruce Erickson in 1973 from Paleocene rocks of North Dakota, and the species honours the fossil-turtle expert Rainer Zangerl. It is one of the oldest well-known members of the snapping-turtle family, Chelydridae. Its fossils show that the snapping-turtle body plan was already established less than 10 million years after the extinction of the dinosaurs. Its relatives later spread through North America, Europe and Asia, though only two genera survive today, both in the Americas.",
+    "weight": "Unknown (est. 10–30 kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates",
+      "Amphibians",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Swamps",
+      "Lakes"
+    ],
+    "threats": [
+      "Crocodylians",
+      "Champsosaurs"
+    ]
+  },
+  "carbonemys-cofrinii": {
+    "appearance": "A giant side-necked turtle with a shell about 1.7 m long and a skull about 24 cm long, roughly the size of an American football. Its jaws were massive and robust, with broad biting surfaces and large areas for jaw muscles. The shell was broad and relatively low. Like other pleurodires, it folded its neck sideways under the shell.",
+    "behavior": "It lived in the hot, humid rivers and swamps of the Paleocene Cerrejón rainforest, where average temperatures were several degrees warmer than in today's tropics. Its huge head and powerful jaws suggest it was a generalist predator able to take large prey, possibly including other turtles and small crocodyliforms. Its describers suggested that such a large predator would have needed a large territory. It probably spent most of its time in the water.",
+    "reproduction": "Nothing is known directly about its reproduction. Like living podocnemidid side-necks, it presumably nested on riverbanks and sandbars.",
+    "conservation": "Carbonemys cofrinii was discovered in 2005 in the Cerrejón coal mine of La Guajira, Colombia, one of the world's largest open-pit coal mines, and was described in 2012 by Edwin Cadena and colleagues. Its name means 'coal turtle'. About 60 million years old, it lived in the oldest known neotropical rainforest alongside Titanoboa, the largest snake ever found. Its giant size has been linked to the very warm Paleocene climate and the abundant food available in the recovering ecosystem after the dinosaurs' extinction.",
+    "weight": "Unknown (est. several hundred kg)",
+    "population": "Known from a single partial skeleton",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Turtles",
+      "Small crocodyliforms",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Rainforest rivers",
+      "Swamps"
+    ],
+    "threats": [
+      "Titanoboa",
+      "Crocodyliforms"
+    ]
+  },
+  "puentemys-mushaisaensis": {
+    "appearance": "A giant side-necked turtle with a strikingly round, almost circular, low shell about 1.5 m across. The shell was relatively thin for its size. Like other bothremydids, it had a broad skull, and it folded its neck sideways under the shell edge. Its proportions are very unusual among turtles.",
+    "behavior": "It lived in the rivers and lakes of the Paleocene Cerrejón rainforest. Its describers suggested that the broad, circular shell made it too wide for gape-limited predators such as large crocodyliforms and Titanoboa to swallow. The large, flat shell may also have helped it warm up and cool down efficiently. It was probably an omnivore, eating both plants and animals.",
+    "reproduction": "Nothing is known directly about its reproduction. It presumably nested on land near the water, like other side-necked turtles.",
+    "conservation": "Puentemys mushaisaensis was described in 2012 by Edwin Cadena and colleagues from several specimens found in the La Puente pit of the Cerrejón coal mine, Colombia. It is a member of the Bothremydidae and lived alongside the giant turtle Carbonemys and the snake Titanoboa. Its large size reflects the very warm climate of the Paleocene. Together with other Cerrejón fossils, it helps reconstruct the first rainforests after the dinosaurs' extinction.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruits",
+      "Molluscs",
+      "Fish"
+    ],
+    "habitats": [
+      "Rainforest rivers",
+      "Lakes"
+    ],
+    "threats": [
+      "Titanoboa",
+      "Crocodyliforms"
+    ]
+  },
+  "eosphargis-gigas": {
+    "appearance": "A large early member of the leatherback family; its exact size is uncertain because it is known from incomplete skeletons, but it was a sizeable sea turtle. Its bony shell was strongly reduced, with slender ribs and only a light covering of bone, an intermediate stage toward the bony mosaic of the modern leatherback. It had a large skull with a relatively short snout and long, powerful front flippers. It probably had leathery skin rather than horny scutes.",
+    "behavior": "It lived in warm coastal and open seas of north-western Europe during the Early Eocene, one of the warmest periods of the last 66 million years. Like its living relative, it probably fed mainly on jellyfish and other soft-bodied prey. Its long flippers suggest a strong, long-distance swimmer. Nothing more is known of its behaviour.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all sea turtles, it would have come ashore to lay eggs on beaches.",
+    "conservation": "Eosphargis gigas was first described in the 19th century from the London Clay of south-east England, particularly the Isle of Sheppey in Kent. The London Clay was laid down in a warm sea fringed by tropical vegetation, including Nypa palms. A second species, Eosphargis breineri, is known from a nearly complete skeleton from the Fur Formation of Denmark. Eosphargis helps trace how the leatherback lineage gradually lost the conventional turtle shell.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Jellyfish",
+      "Other soft-bodied prey"
+    ],
+    "habitats": [
+      "Warm coastal seas",
+      "Open seas",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Sharks",
+      "Large predatory fish"
+    ]
+  },
+  "puppigerus-camperi": {
+    "appearance": "A medium-sized sea turtle with a total length of about 90 cm. Its eye sockets were exceptionally large, and the skull had a broad, extensive secondary palate. Its front limbs were flippers, but less stiffly built than those of modern sea turtles. The shell was fairly complete, with only small gaps between the ribs and the edge bones.",
+    "behavior": "It is thought to have lived in warm, shallow coastal waters rather than the open ocean. The broad palate suggests it crushed or ground its food, and some researchers have suggested it ate plants of the shallows, as green turtles do, though this is uncertain. Its unusually large eyes may have helped it gather as much light as possible. Its less specialised flippers suggest a slower, more manoeuvrable swimmer than living sea turtles.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all sea turtles, it would have come ashore to nest on beaches.",
+    "conservation": "Puppigerus camperi was first described by John Edward Gray in 1831, and is known from Early to Middle Eocene rocks in England (including the London Clay and the Bracklesham beds) and Belgium. The species honours Petrus Camper, an 18th-century Dutch anatomist who studied fossil vertebrates. It is one of the best-represented Eocene sea turtles, known from skulls and shells. Its relationship to living cheloniids such as the green turtle helps show how modern sea turtles evolved after the end-Cretaceous extinction.",
+    "weight": "Unknown (est. roughly 9–14 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Seagrass (possible)",
+      "Small invertebrates (possible)",
+      "Algae (possible)"
+    ],
+    "habitats": [
+      "Warm shallow seas",
+      "Coastal waters",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Sharks",
+      "Crocodylians"
+    ]
+  },
+  "allaeochelys-crassesculpta": {
+    "appearance": "A small freshwater turtle with a shell roughly 20–30 cm long, a relative of the living pig-nosed turtle of New Guinea and northern Australia. The bony shell surface was coarsely sculptured, which is what crassesculpta ('thickly sculptured') refers to, and the scutes were probably reduced or absent, as in its living relative. Males were noticeably smaller than females and had longer tails. Nothing is preserved of the soft snout, so whether it had the pig-like nose of its relative is unknown.",
+    "behavior": "It lived in the Messel lake, a deep, steep-sided volcanic crater lake surrounded by subtropical forest. The lake was stratified, with warm, oxygenated surface water above deep water that was oxygen-poor and probably toxic. Mating turtles that drifted down into these deeper layers appear to have been poisoned and sank, then were buried in fine mud. It was probably an omnivore, like its living relative, eating plants, fruits and small animals.",
+    "reproduction": "Nine pairs have been found preserved in the act of mating, with the tail of the male turned toward the female, making them among the only vertebrates ever fossilised mid-copulation. The pairs confirm that males were smaller than females. Like the living pig-nosed turtle, it presumably laid its eggs in nests dug on sandy shores.",
+    "conservation": "Allaeochelys crassesculpta was described in the 1920s from the Messel Pit in Hesse, Germany, an oil-shale quarry that became a UNESCO World Heritage Site in 1995 after local campaigners and scientists fought off plans to turn it into a waste dump. In 2012 Walter Joyce and colleagues published a study of the mating pairs in Biology Letters, the first record of copulating fossil vertebrates. The find gives a rare direct insight into the reproductive behaviour of an extinct animal and into the deadly chemistry of the Messel lake. It also shows that the pig-nosed turtle lineage, now restricted to a single species, once lived in Europe.",
+    "weight": "Unknown (probably 1–2 kg)",
+    "population": "Known from many specimens, including nine mating pairs",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruits",
+      "Small aquatic animals"
+    ],
+    "habitats": [
+      "Crater lake",
+      "Forested lake shores"
+    ],
+    "threats": [
+      "Toxic deep lake water",
+      "Crocodylians"
+    ]
+  },
+  "baptemys-wyomingensis": {
+    "appearance": "A medium-sized river turtle with a low, smooth shell roughly 40–50 cm long. Its carapace was broad and somewhat flattened, and the plastron was large and firmly joined to the carapace by a wide bridge, as in the living Central American river turtle. The skull was relatively large, with broad jaws suited to processing tough food. It had an extra row of small scutes between the carapace and plastron, a feature typical of its family.",
+    "behavior": "It lived in the warm lakes and rivers of the Green River and Bridger basins, which then had a subtropical climate. Its living relative, Dermatemys mawii, is almost entirely aquatic, rarely leaving the water, and feeds mostly on plants, fallen fruit and leaves, and Baptemys probably lived in a similar way. Its large jaws suggest it may also have crushed snails and other hard food.",
+    "reproduction": "Nothing is known directly about its reproduction. Its living relative lays clutches of about 6–20 eggs in mud or vegetation near the water's edge, and Baptemys may have nested similarly.",
+    "conservation": "Baptemys wyomingensis was described by Joseph Leidy in 1870 from Eocene rocks of Wyoming, and more complete material has since come from Wyoming, Utah and Colorado. It is one of the best-known fossil members of the Dermatemydidae, a family that was once widespread across North America. Today only one species survives, the Central American river turtle, which is listed as Critically Endangered because of intense hunting for meat. Baptemys shows how much diversity that family has already lost.",
+    "weight": "Unknown (est. 10–20 kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Fallen fruit",
+      "Leaves",
+      "Snails (possible)"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Lakes"
+    ],
+    "threats": [
+      "Crocodylians",
+      "Climate cooling"
+    ]
+  },
+  "hadrianus-corsoni": {
+    "appearance": "A large tortoise with a high, domed shell more than half a metre long. Its carapace was thick and robust, with a rounded profile like that of modern tortoises. The limbs were stout and column-like, built for walking on land. Its skull was typical of an early tortoise, with a short snout.",
+    "behavior": "It lived in the warm, humid subtropical forests and floodplains of Eocene Wyoming and Utah, when palms and crocodilians thrived in the region. Like modern tortoises, it was a land-dwelling plant-eater, probably browsing on leaves, fruits and herbs. It may have dug shallow burrows or sheltered under vegetation during the hottest part of the day, but this is speculative.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern tortoises, it presumably dug nests in soil to lay hard-shelled eggs.",
+    "conservation": "Hadrianus corsoni was described by Joseph Leidy in 1871 (as Testudo corsoni) from Eocene rocks of Wyoming, and the species is named after Joseph K. Corson, an army surgeon at Fort Bridger who collected fossils for Leidy. It is among the earliest true tortoises known from North America. Its fossils show that big land tortoises were established early in the Age of Mammals, long before tortoises became symbols of deserts and islands.",
+    "weight": "Unknown (est. 20–40 kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Fruits",
+      "Herbs"
+    ],
+    "habitats": [
+      "Subtropical forests",
+      "Floodplains"
+    ],
+    "threats": [
+      "Crocodylians",
+      "Predatory mammals"
+    ]
+  },
+  "axestemys-byssinus": {
+    "appearance": "A giant softshell turtle with a shell estimated at around 1 m long and a total length of up to about 2 m. Like living softshells, its shell bones were covered in leathery skin rather than horny scutes, and the exposed bone surface was finely pitted. It had a long neck and an elongated snout. Its flat, pancake-like shell made it streamlined for life on river and lake bottoms.",
+    "behavior": "It lived in the vast lake and river systems of the Green River region during the Early Eocene Climatic Optimum, one of the warmest periods of the last 66 million years. Like living softshells, it probably spent much time buried in sand or mud, ambushing fish and other aquatic animals with rapid strikes of its long neck. It may also have eaten some water plants, as living softshells do.",
+    "reproduction": "Nothing is known directly about its reproduction. Living softshells lay round, hard-shelled eggs in sandbanks, often in large clutches, and Axestemys probably nested similarly.",
+    "conservation": "Axestemys byssinus was first described by Edward Drinker Cope in 1872 as a species of Trionyx, from the Eocene of Wyoming. A 2012 study by Natasha Vitek of giant North American fossil softshells reassessed it and confirmed it as one of the largest softshells ever found. A related species, Axestemys infernalis, from the latest Cretaceous Hell Creek Formation, was named in 2019, showing that the lineage survived the end-Cretaceous extinction. Axestemys shows how freshwater turtles could grow to enormous size in the Eocene hothouse.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Molluscs",
+      "Aquatic invertebrates"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Lakes"
+    ],
+    "threats": [
+      "Crocodylians"
+    ]
+  },
+  "baena-arenosa": {
+    "appearance": "A medium-sized freshwater turtle with a low, oval, fairly smooth shell roughly 30–40 cm long. The plastron was broad and joined to the carapace by a wide bony bridge. Its skull was broad, with a short snout and strong jaws. Baenids are recognised by details of the skull and of the scutes and bones of the shell, rather than by any one striking feature.",
+    "behavior": "It lived in the rivers and lakes of the Bridger Basin in Wyoming during the Middle Eocene, when the region was warm and well-watered. Its low shell suggests a bottom-dwelling aquatic turtle rather than a fast swimmer. It was probably an omnivore, feeding on aquatic plants, invertebrates and carrion. Its fossils are common in river-channel deposits, suggesting it was an abundant member of the freshwater community.",
+    "reproduction": "Nothing is known directly about its reproduction. Like other freshwater turtles, it presumably nested on riverbanks and sandbars.",
+    "conservation": "Baena arenosa was described by Joseph Leidy in 1870 from Eocene rocks of Wyoming, and Eugene Gaffney's 1972 monograph on the family remains a key reference. Baenids were found only in North America and were among the most abundant turtles of the Late Cretaceous. They survived the asteroid impact that ended the age of dinosaurs and carried on for roughly another 20 million years before disappearing later in the Eocene, possibly as the climate cooled and dried. Baena is therefore one of the last of an entirely extinct North American family.",
+    "weight": "Unknown",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic plants",
+      "Invertebrates",
+      "Carrion"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes"
+    ],
+    "threats": [
+      "Crocodylians",
+      "Climate cooling"
+    ]
+  },
+  "niolamia-argentina": {
+    "appearance": "A large horned turtle known mainly from a spectacular, broad skull. The back of the head carried a wide bony frill with horn-like extensions, more elaborate than in its Australian relatives, and the snout was short and blunt. Its overall body size is unknown because little of the skeleton has been found. Like other meiolaniids, it probably had an armoured tail and could not retract its head into its shell.",
+    "behavior": "It probably lived on land in the forests and plains of Eocene Patagonia, which was then much warmer and more humid than today. By analogy with its better-known relatives, it was probably a slow-moving plant-eater. Its frilled, horned skull would have protected the exposed head and neck, and may also have been used in display or in contests between rivals, though this is speculative.",
+    "reproduction": "Nothing is known directly about its reproduction. As a land turtle, it presumably laid its eggs in nests dug in the ground.",
+    "conservation": "Niolamia argentina was described by the Argentine naturalist Florentino Ameghino in 1899 from Chubut Province, Patagonia, years before its relatives were properly understood in Australia. Its age was long debated, with some placing it in the Cretaceous, but it is now generally regarded as Eocene. Juliana Sterli and Marcelo de la Fuente redescribed its skull in detail in 2011. It is key evidence that meiolaniids lived across southern Gondwana, from South America to Australia, presumably via Antarctica.",
+    "weight": "Unknown",
+    "population": "Known mainly from a single skull",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Low-growing plants",
+      "Fruits (possible)"
+    ],
+    "habitats": [
+      "Forests",
+      "Plains"
+    ],
+    "threats": [
+      "Terror birds (possible)",
+      "Climate cooling"
+    ]
+  },
+  "stylemys-nebrascensis": {
+    "appearance": "A medium-sized tortoise with a high, rounded shell up to about 50 cm long, broadly similar in shape to a modern gopher tortoise. The carapace was thick and fairly smooth, with clearly marked scute boundaries and growth rings on well-preserved shells. Its limbs were stout and column-like, typical of land tortoises. The plastron was solid and joined to the carapace by a broad bridge.",
+    "behavior": "It lived in the open woodlands and increasingly open grasslands of the Great Plains as the climate cooled and dried after the Eocene. It was a land-dwelling plant-eater, browsing on low vegetation and fallen fruit. Whether it dug burrows like gopher tortoises is not known. Its abundance in the fossil record suggests it was a common and successful animal of its time.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern tortoises, it presumably dug nests in soil to lay hard-shelled eggs.",
+    "conservation": "Stylemys nebrascensis was named by Joseph Leidy in 1851, among the first fossil animals described from the Badlands of the American West. It is one of the most common fossil tortoises in North America, with large numbers of shells found in the White River Group of South Dakota, Nebraska and Wyoming. Its fossils record how land tortoises coped with a cooling, drying world, and it is often regarded as related to the lineage of modern gopher tortoises. Its shells are a familiar sight in Badlands National Park and in many museum collections.",
+    "weight": "Unknown (est. 5–15 kg)",
+    "population": "Known from hundreds of specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Open woodlands",
+      "Grasslands"
+    ],
+    "threats": [
+      "Predatory mammals",
+      "Climate cooling"
+    ]
+  },
+  "gigantochersina-ammon": {
+    "appearance": "A large tortoise with a high, domed shell about 1 m long, among the biggest land animals of its ecosystem after the early elephant relatives. The carapace was thick and robust, as in other giant tortoises. Its limbs were presumably stout and column-like, built to carry its weight. Most of what is known comes from shells rather than skulls or limbs.",
+    "behavior": "It lived in the humid tropical forests and swamps along an ancient river in what is now the Fayum Depression of Egypt, a region that is desert today. Like modern giant tortoises, it was a plant-eater, probably browsing and grazing on leaves, fruits and herbs. Its size would have protected adults from most predators, although large crocodiles and hyaenodont carnivores shared its habitat.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern giant tortoises, it presumably dug nests in soil to lay hard-shelled eggs.",
+    "conservation": "Gigantochersina ammon was described in 1903 by Charles William Andrews as Testudo ammon, named after the ancient Egyptian god Amun, from the Jebel Qatrani Formation of the Fayum Depression. It was later placed in its own genus, Gigantochersina. It is one of the oldest giant tortoises known from Africa, the continent from which many later tortoise lineages spread. The Fayum fossil beds are also world-famous for early primates, early elephant relatives and the horned mammal Arsinoitherium.",
+    "weight": "Unknown (est. ~100 kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Fruits",
+      "Herbs"
+    ],
+    "habitats": [
+      "Tropical forests",
+      "Swamps",
+      "Riverbanks"
+    ],
+    "threats": [
+      "Crocodylians",
+      "Hyaenodonts"
+    ]
+  },
+  "warkalania-carinaminor": {
+    "appearance": "A small meiolaniid known only from partial skulls, so its body size and shell shape are unknown. Compared with its giant, heavily horned relatives, its skull was smaller and carried only modest horn-like projections at the back of the head. The species name, carinaminor ('small keel'), refers to a low ridge on the skull. Like other meiolaniids, it probably had an armoured tail and could not retract its head into its shell.",
+    "behavior": "It lived in the rich rainforests and woodlands that covered Riversleigh in north-western Queensland between the late Oligocene and the Early Miocene, when the region was much wetter than today. Like its relatives, it was probably a land-dwelling plant-eater, foraging on the forest floor for leaves and fallen fruit. Its smaller size may have suited life in dense forest. It shared its world with early marsupial lions, freshwater crocodiles and a great diversity of possums and kangaroo relatives.",
+    "reproduction": "Nothing is known directly about its reproduction. As a land turtle, it presumably laid its eggs in nests dug in the ground.",
+    "conservation": "Warkalania carinaminor was described in 1992 by Eugene Gaffney, Michael Archer and Arthur White from limestone deposits at Riversleigh in Queensland. Riversleigh is a UNESCO World Heritage Site that preserves a 25-million-year record of Australian rainforest animals in what is now semi-arid country. Warkalania shows that meiolaniids in Australia were diverse, including relatively small species alongside the giants. It also provides a link between older South American meiolaniids such as Niolamia and the later Australian giants Meiolania and Ninjemys.",
+    "weight": "Unknown",
+    "population": "Known from limited skull material",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Leaves",
+      "Fruits",
+      "Low-growing plants"
+    ],
+    "habitats": [
+      "Rainforest",
+      "Woodland"
+    ],
+    "threats": [
+      "Crocodylians",
+      "Marsupial predators"
+    ]
+  },
+  "psephophorus-polygonus": {
+    "appearance": "A large leatherback relative, probably similar in size to a modern leatherback, though its exact dimensions are uncertain because it is known mostly from pieces of shell. Its carapace was a mosaic of hundreds of small, polygonal bony plates set in thick, leathery skin, rather than a solid bony box. Some plates were enlarged into longitudinal ridges, as in the living leatherback. It presumably had large front flippers for powerful swimming.",
+    "behavior": "It swam in the Paratethys, an inland sea that once stretched across central and eastern Europe, and related fossils show the genus lived in other seas too. Like the modern leatherback, it probably fed mainly on jellyfish and other soft-bodied animals. Its lightweight, flexible shell suggests a strong, long-distance swimmer, perhaps able to tolerate cooler water like its living relative.",
+    "reproduction": "Nothing is known directly about its reproduction. Like all sea turtles, it would have come ashore to lay eggs on beaches.",
+    "conservation": "Psephophorus polygonus was described by Hermann von Meyer in 1847 from Middle Miocene deposits near Devínska Nová Ves (Neudörfl), now in Slovakia, on the edge of the Vienna Basin. Its name means 'pebble-bearer', after the mosaic of small bony plates. Fossils referred to the genus have since been reported from Europe, Africa, the Americas and elsewhere, though many are fragmentary and their identification is debated. It is one of the best-known fossils with the fully mosaic shell of the modern leatherback, helping to show how that unique design evolved.",
+    "weight": "Unknown",
+    "population": "Known from several specimens (mostly shell fragments)",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Jellyfish",
+      "Other soft-bodied prey"
+    ],
+    "habitats": [
+      "Open seas",
+      "Coastal waters",
+      "Nesting beaches (presumed)"
+    ],
+    "threats": [
+      "Large sharks"
+    ]
+  },
+  "stupendemys-geographicus": {
+    "appearance": "One of the largest freshwater turtles that ever lived, with a shell up to about 2.4 m long and an estimated weight of about 1,100 kg. Its carapace was broad, long and relatively low. Some shells bear a pair of stout, forward-pointing horns at the front corners near the neck, which are thought to have been carried only by males. Like other side-necked turtles, it folded its neck sideways under the shell rather than pulling it straight back.",
+    "behavior": "It lived in the vast freshwater wetlands, lakes and rivers of the Pebas and Urumaco systems that covered northern South America before the modern Amazon formed. By analogy with its living podocnemidid relatives, it was probably an omnivore, feeding on fish, molluscs, fruits and seeds. Males probably used their horns to spar with rivals. Fossils with bite marks and an embedded crocodilian tooth show that it was attacked by giant caimans such as Purussaurus.",
+    "reproduction": "Nothing is known directly about its reproduction. The horned shells suggest that males competed for females. Like modern side-necked river turtles, it presumably nested on riverbanks and sandbars.",
+    "conservation": "Stupendemys geographicus was described by Roger Wood in 1976 from the Urumaco Formation of Venezuela, and the species name honours the National Geographic Society, which supported the expedition that found it. In 2020 Edwin Cadena and colleagues described new specimens from Venezuela and Colombia, revealing the horned shells, its record size and evidence of caiman attacks. Its disappearance is thought to be linked to the reorganisation of South America's rivers as the Andes rose and the Amazon took its modern course. It remains one of the iconic giants of the Miocene South American wetlands.",
+    "weight": "Up to ~1,100 kg (estimated)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Molluscs",
+      "Fruits",
+      "Seeds"
+    ],
+    "habitats": [
+      "Freshwater wetlands",
+      "Lakes",
+      "Rivers"
+    ],
+    "threats": [
+      "Giant caimans (Purussaurus)",
+      "Loss of wetland habitat"
+    ]
+  },
+  "caninemys-tridentata": {
+    "appearance": "A large side-necked turtle known only from a broad, flat skull, whose size indicates a giant animal. Its upper jaw bore two pointed, fang-like bony projections at the front, unlike anything seen in other turtles, which gives the genus its name ('canine turtle'). The skull was low and very wide, with a broad, shallow mouth. Its shell and body have not been found, so its overall size and shape are unknown.",
+    "behavior": "It lived in the tropical rivers and wetlands of the western Amazon during the Late Miocene, a vast system of lakes and swamps. Its broad, flat skull suggests it may have lain in wait and sucked in or seized passing prey, much as some living side-necked turtles do. The fang-like points may have helped it grip slippery fish. It was probably a predator rather than a plant-eater, though its diet is inferred rather than known.",
+    "reproduction": "Nothing is known directly about its reproduction. Like other side-necked river turtles, it presumably nested on riverbanks and sandbars.",
+    "conservation": "Caninemys tridentata was described in 2009 by Peter Meylan, Eugene Gaffney and Diógenes de Almeida Campos from a skull found in the Solimões Formation of Acre State, Brazil. It is one of several giant podocnemidid turtles, along with Stupendemys, that lived in the Miocene wetlands of South America. Its unique jaw projections show how varied the feeding adaptations of these turtles became. Further fossils would be needed to reveal what the rest of the animal looked like.",
+    "weight": "Unknown",
+    "population": "Known from a single skull",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Other aquatic prey"
+    ],
+    "habitats": [
+      "Tropical rivers",
+      "Wetlands",
+      "Lakes"
+    ],
+    "threats": [
+      "Giant caimans",
+      "Loss of wetland habitat"
+    ]
+  },
+  "chelus-colombianus": {
+    "appearance": "A fossil relative of the living matamata, larger than its modern cousin, with a shell estimated at up to roughly 50–60 cm long. Like the matamata, it had a broad, flattened, triangular skull with tiny eyes and a long neck, adapted for suction feeding. The shell was rough, with ridges along the carapace. Differences in the shell and skull distinguish it from the living species.",
+    "behavior": "It lived in slow, shallow rivers and swamps of Miocene northern South America. Like the matamata, it probably lay motionless on the bottom, camouflaged among leaf litter, and sucked in passing fish by rapidly expanding its throat. It probably rarely left the water.",
+    "reproduction": "Nothing is known directly about its reproduction. The living matamata lays about 12–28 nearly spherical eggs in nests on riverbanks, and its fossil relative probably did something similar.",
+    "conservation": "Chelus colombianus was described by Roger Wood in 1976 from the Miocene of La Venta, Colombia, and has since been found in Venezuela and Brazil. It shows that the matamata's strange suction-feeding, leaf-disguised design was already established more than 10 million years ago. It also shows that the matamata lineage was once more widespread and larger than today. The living matamata is not considered threatened, although it is collected for the international pet trade.",
+    "weight": "Unknown",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates"
+    ],
+    "habitats": [
+      "Slow rivers",
+      "Swamps",
+      "Shallow wetlands"
+    ],
+    "threats": [
+      "Giant caimans",
+      "Loss of wetland habitat"
+    ]
+  },
+  "titanochelon-bacharidisi": {
+    "appearance": "One of the largest tortoises ever to live in Europe, with a high, domed shell estimated at up to about 2 m long. Its carapace was thick and massive, and the front lobe of the plastron was thickened. The limbs were pillar-like, with heavy scales, built to support an enormous weight. In overall shape it resembled the giant tortoises of Aldabra and the Galápagos, though it was considerably larger.",
+    "behavior": "It lived in warm, open woodland and grassland in what is now northern Greece during the Pliocene. Like living giant tortoises, it was a slow-moving grazer and browser, feeding on grasses, herbs, leaves and fallen fruit. Adults were probably too large for most predators to attack, although young tortoises would have been vulnerable. Giant tortoises cannot survive prolonged frost, so its presence indicates a mild climate.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern giant tortoises, females presumably dug nests in soil and laid clutches of hard-shelled eggs.",
+    "conservation": "Titanochelon bacharidisi was described in 2014 by Evangelos Vlachos and colleagues, originally as a species of Cheirogaster, from a remarkably complete skeleton found at Megalo Emvolon near Thessaloniki, Greece. In the same year the new genus Titanochelon was erected for Europe's giant tortoises, and the species was moved into it. Titanochelon tortoises roamed Europe from the Miocene into the Early Pleistocene. They vanished as the climate grew cooler and more seasonal, and their fossils are used as indicators of past frost-free conditions.",
+    "weight": "Unknown (est. several hundred kg)",
+    "population": "Known from a nearly complete skeleton and other material",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Herbs",
+      "Leaves",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Open woodland",
+      "Grassland"
+    ],
+    "threats": [
+      "Climate cooling",
+      "Large carnivores (juveniles)"
+    ]
+  },
+  "megalochelys-atlas": {
+    "appearance": "The largest tortoise known to have lived, with a shell around 2 m long, a total length of about 2.7 m and an estimated weight of about 1 tonne. Its carapace was high, domed and massively built. The limbs were thick and pillar-like, covered in bony scales, to carry its enormous weight. It looked broadly like a scaled-up Galápagos giant tortoise.",
+    "behavior": "It lived in open woodland and grassland in the Siwalik Hills of northern India and Pakistan, alongside ancient elephants, giraffes and hippos. Like living giant tortoises, it was a slow-moving herbivore, grazing and browsing on grasses, leaves and fruit. Its huge size would have protected adults from most predators. Like all giant tortoises, it needed a warm, frost-free climate.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern giant tortoises, it presumably laid hard-shelled eggs in nests dug in soil.",
+    "conservation": "Megalochelys atlas was first described as Colossochelys atlas in the 1840s by Hugh Falconer and Proby Cautley, British naturalists who collected fossils in the Siwalik Hills. A huge reconstruction of the animal was put on display in London and amazed Victorian visitors. Related Megalochelys tortoises spread across southern Asia and onto islands such as Java, Sulawesi and Timor. Their disappearance during the Pleistocene may have been linked to climate change, and possibly to hunting by early humans.",
+    "weight": "~1,000 kg (estimated)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Leaves",
+      "Fruit"
+    ],
+    "habitats": [
+      "Open woodland",
+      "Grassland"
+    ],
+    "threats": [
+      "Climate change",
+      "Early human hunting (possible)"
+    ]
+  },
+  "hesperotestudo-crassiscutata": {
+    "appearance": "A giant tortoise of Ice Age North America, with a high, domed shell up to about 1.2 m long. Its carapace was thick, with heavy scutes (crassiscutata means 'thick-scuted'). The limbs were pillar-like and covered with bony scales (osteoderms). It looked similar to modern giant tortoises of the Galápagos and Aldabra.",
+    "behavior": "It lived across the warm south-eastern USA, especially Florida, alongside mammoths, ground sloths and sabre-toothed cats. Like living giant tortoises, it was a slow-moving herbivore, grazing and browsing on grasses, leaves and fruit. Because living giant tortoises cannot survive hard freezes, giant tortoise fossils have often been used as evidence that parts of Ice Age North America had mild, frost-free winters, although some researchers think Hesperotestudo tolerated some cold.",
+    "reproduction": "Nothing is known directly about its reproduction. Like modern giant tortoises, it presumably laid hard-shelled eggs in nests dug in soil.",
+    "conservation": "Hesperotestudo crassiscutata was described by Joseph Leidy in 1889 from Florida, and its fossils are common in Pleistocene deposits there. At Little Salt Spring, Florida, a shell about 12,000 years old was found with a sharpened wooden stake driven into it, suggesting it was killed and cooked by people. It disappeared near the end of the last Ice Age, around the time people were spreading across the continent. Its extinction is part of the wider debate over the roles of climate change and human hunting in the loss of North America's megafauna.",
+    "weight": "Unknown (est. several hundred kg)",
+    "population": "Known from many specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Leaves",
+      "Fruit"
+    ],
+    "habitats": [
+      "Warm open woodlands",
+      "Grasslands"
+    ],
+    "threats": [
+      "Human hunting",
+      "Climate change",
+      "Hard frosts"
+    ]
+  },
+  "ninjemys-oweni": {
+    "appearance": "A giant horned meiolaniid turtle, reaching up to about 2 m in total length, among the largest members of its family. Its skull was armed with large horns that spread out sideways, giving the head a broad, almost cow-like outline, and it differed from Meiolania in the shape and direction of these horns. Its tail was protected by rings of bony spikes and ended in a club. Like other meiolaniids, it could not pull its head into its shell, and its limbs were stout and armoured.",
+    "behavior": "It lived on land in the woodlands and grasslands of Pleistocene Queensland, among Australia's Ice Age megafauna such as Diprotodon and giant kangaroos. It was probably a slow-moving plant-eater, browsing and grazing on low vegetation. Its horns, armoured head and clubbed tail would have protected it from predators such as the giant monitor lizard Megalania (Varanus priscus), the marsupial lion Thylacoleo and land-dwelling crocodiles. The horns may also have been used in contests between rivals.",
+    "reproduction": "Nothing is known directly about its reproduction. As a land turtle, it presumably laid eggs in nests dug in the ground.",
+    "conservation": "Ninjemys oweni was originally described as Meiolania oweni by Arthur Smith Woodward in 1888 from the Darling Downs of south-eastern Queensland. In 1992 Eugene Gaffney placed it in a new genus, Ninjemys, named in honour of the Teenage Mutant Ninja Turtles, while the species name honours Richard Owen, who had first mistaken meiolaniid remains for parts of a giant lizard. It is among the largest meiolaniids ever found. Its disappearance is part of the wider extinction of Australia's megafauna in the Pleistocene, whose causes, climate change, human arrival or both, are still debated.",
+    "weight": "Unknown (est. several hundred kg)",
+    "population": "Known from several specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Grasses",
+      "Leaves",
+      "Low-growing plants"
+    ],
+    "habitats": [
+      "Woodlands",
+      "Grasslands"
+    ],
+    "threats": [
+      "Megalania",
+      "Thylacoleo",
+      "Land crocodiles",
+      "Climate change"
+    ]
+  },
+  "meiolania-platyceps": {
+    "appearance": "A huge horned land turtle with a domed shell about 1 m long and a total length of about 2–2.5 m. The back of its skull bore a pair of large horns sticking out sideways and slightly backwards, along with smaller bony knobs, giving the head a broad, armoured outline. Its tail was sheathed in rings of bony spikes and ended in a spiked club. It could not retract its head, and its limbs were stout and covered with bony scales.",
+    "behavior": "It lived in the forests and coastal dunes of tiny Lord Howe Island in the Tasman Sea, with no large predators on the island. It was probably a slow-moving plant-eater, grazing on low vegetation and fallen fruit. The horns and clubbed tail may have served mainly in contests between rivals or as a legacy of predator defence from its mainland ancestors. Its forelimbs were strong and may have been used for digging.",
+    "reproduction": "Nothing is known directly about its reproduction. As a land turtle, it presumably dug nests in the sandy soils of Lord Howe Island to lay its eggs.",
+    "conservation": "Meiolania platyceps was named by Richard Owen in the 1880s, and hundreds of fossils have since been recovered from Pleistocene sand and limestone deposits on Lord Howe Island. Owen chose the name Meiolania, 'small roamer', as a counterpart to the giant lizard Megalania, with which he had earlier confused meiolaniid remains from Queensland. It had disappeared long before people first reached the island in 1788, so humans played no part in its extinction, which is unexplained but may relate to rising sea levels shrinking the island. A possible relative, Meiolania damelipi of Vanuatu (its place in the family is disputed), survived until about 3,000 years ago and may have been hunted out by the first human settlers there.",
+    "weight": "Unknown (est. ~200 kg)",
+    "population": "Known from hundreds of fossils",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Low-growing plants",
+      "Leaves",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Island forests",
+      "Coastal dunes"
+    ],
+    "threats": [
+      "Sea-level rise and habitat loss (possible)"
+    ]
+  },
+  "peltocephalus-maturin": {
+    "appearance": "A giant side-necked turtle known from a single massive lower jaw, from which its shell length has been estimated at about 1.7 m. It was a relative of the living big-headed Amazon river turtle (Peltocephalus dumerilianus), which has a large, heavily built head, but it was vastly larger. Its jaw was robust, with broad biting surfaces. Its shell and body are unknown.",
+    "behavior": "It lived in the large rivers and floodplains of the western Amazon during the Late Pleistocene. By analogy with its living relative, it was probably an omnivore, eating fish, snails, fruits and seeds, and its powerful jaws would have helped it crack hard food. Its living relative is reported to be largely nocturnal and favours blackwater rivers and seasonally flooded forests.",
+    "reproduction": "Nothing is known directly about its reproduction. Its living relative nests on sandy or muddy riverbanks during the low-water season, and Peltocephalus maturin probably nested in a similar way.",
+    "conservation": "Peltocephalus maturin was described from a lower jaw reportedly recovered during gold-mining dredging in the Madeira River near Porto Velho, Rondônia, Brazil. It is named after Maturin, the ancient cosmic turtle in Stephen King's novels who created the universe. It shows that giant freshwater turtles survived in the Amazon until geologically very recent times, possibly overlapping with the first people to reach the region, although there is no direct evidence of contact. Its living relative, the big-headed Amazon river turtle, is listed as Vulnerable by the IUCN and is hunted heavily for food.",
+    "weight": "Unknown",
+    "population": "Known from a single lower jaw",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Snails",
+      "Fruits",
+      "Seeds"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Floodplains",
+      "Flooded forests"
+    ],
+    "threats": [
+      "Climate change",
+      "Habitat change",
+      "Early humans (possible)"
+    ]
+  }
+}

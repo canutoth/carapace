@@ -1,0 +1,968 @@
+{
+  "pelomedusa-subrufa": {
+    "appearance": "A flat, oval turtle with a smooth, olive-brown to dark brown carapace, usually under 15 cm long and up to about 20 cm, and a pale yellowish to brownish plastron that has no hinge. The broad, flattened head bears two small barbels under the chin and is folded sideways under the front rim of the shell rather than pulled straight back. Males have longer, thicker tails and slightly flatter shells than females. It is told from the hinged terrapins (Pelusios) by its rigid plastron, and from the South African helmeted turtle mainly by locality and DNA, as external differences between Pelomedusa species are subtle.",
+    "behavior": "It is active in the warm, wet season, foraging in rain-filled pans and dams and basking on banks or in the shallows. When its water dries up it either buries itself in mud or under leaf litter to aestivate, sometimes for months, or walks overland in search of new pools, which is why it quickly turns up in newly filled farm dams. It is a bold predator and scavenger that will gang up on carrion and ambush doves and other birds that come down to drink. Handled individuals release a foul musk from glands near the shell bridge and bite hard.",
+    "reproduction": "Mating takes place in the water, and in southern Africa nesting follows the first good summer rains, mainly from about October to January. Females dig a flask-shaped nest in damp soil near water and lay roughly 10–30 elongate eggs. Incubation takes around two and a half to three and a half months, and hatchlings are only about 3 cm long.",
+    "conservation": "It has not been evaluated by the IUCN, partly because its limits as a species were redrawn in 2014, and it is not listed under CITES; it is widespread and often common. Helmeted turtles adapt well to farm dams and other artificial waters, but many are killed on roads while travelling between pools, and some are collected for the pet and traditional-medicine trades. The Madagascan population may have been introduced by people. Keeping dam margins vegetated and helping turtles across roads in the direction they are heading are simple ways to help.",
+    "weight": "Typically under 2 kg",
+    "population": "Unknown; widespread and locally common",
+    "clutch": "About 10–30 eggs",
+    "dietItems": [
+      "Aquatic insects",
+      "Frogs & tadpoles",
+      "Small fish",
+      "Carrion",
+      "Birds (occasionally)",
+      "Water plants"
+    ],
+    "habitats": [
+      "Temporary pans",
+      "Farm dams",
+      "Marshes",
+      "Slow rivers",
+      "Savanna"
+    ],
+    "threats": [
+      "Road mortality",
+      "Wetland drainage",
+      "Pet trade collection",
+      "Traditional medicine use",
+      "Drought"
+    ]
+  },
+  "pelomedusa-galeata": {
+    "appearance": "A typical helmeted turtle: flat, oval and olive-brown to dark brown above, with a hingeless pale plastron and a broad head carrying two small chin barbels. Adults average about 26 cm, but a few exceed 30 cm, making southern populations among the largest in the genus. Males have longer tails and slightly flatter shells than females. Across most of South Africa it is the only helmeted turtle, so locality is the easiest guide; telling it from the African helmeted turtle further north needs DNA or close study of the plastral scutes.",
+    "behavior": "In the winter-rainfall Western Cape it may lie dormant through the coldest weeks and again when vleis dry out in the hot summer, so its main active season is spring and early summer. In summer-rainfall regions further east it is active through the wet summer and dormant during the dry winter. It basks on dam walls and banks and readily travels long distances overland after rain, colonising new farm dams quickly. Groups gather at carcasses and tear them apart together, and it releases a pungent musk when handled.",
+    "reproduction": "Nesting follows good rains, mostly in late spring and summer, when females dig nests in moist soil near water and lay up to about 30 elongate eggs. Incubation takes roughly two and a half to three and a half months, depending on temperature, and hatchlings measure about 3 cm.",
+    "conservation": "It is listed as Least Concern by the IUCN and is not listed under CITES; it is common and has probably increased in many districts thanks to the many thousands of farm dams built across South Africa. Like other wild reptiles in the country it is covered by provincial conservation laws that regulate collecting and keeping. Local threats include road deaths, drainage of vleis for farming and development, and pollution of farm waters. Because it was only recognised again as a separate species in 2014, its exact range and status are still being mapped.",
+    "weight": "Typically under 2 kg",
+    "population": "Unknown; common and widespread",
+    "clutch": "Up to about 30 eggs",
+    "dietItems": [
+      "Aquatic insects",
+      "Tadpoles & frogs",
+      "Small fish",
+      "Snails",
+      "Carrion"
+    ],
+    "habitats": [
+      "Vleis",
+      "Farm dams",
+      "Seasonal pools",
+      "Slow streams",
+      "Fynbos & karoo edges"
+    ],
+    "threats": [
+      "Road mortality",
+      "Wetland drainage",
+      "Water pollution",
+      "Pet trade collection"
+    ]
+  },
+  "pelomedusa-barbata": {
+    "appearance": "A small helmeted turtle with a flat, oval, olive to brown carapace of about 15–20 cm and a pale plastron that has no hinge. Like other Pelomedusa it has a broad head with two small barbels under the chin, and it tucks its head sideways under the shell rim. In southwestern Arabia it is the only freshwater turtle, so it is unmistakable there.",
+    "behavior": "It lives in wadis, springs and rock pools in mountains and coastal lowlands, where water can shrink to a few puddles between irregular rains. During dry spells it shelters in mud, under stones or in crevices near the water and becomes active again when flash floods refill the pools. It is a bold, opportunistic forager on aquatic insects, snails, tadpoles and small vertebrates. Its behaviour in the wild has barely been studied.",
+    "reproduction": "Its breeding biology has not been described. Nesting is presumed to follow the rains, with females laying elongate eggs in damp soil near water as other helmeted turtles do.",
+    "conservation": "Described as a separate species in a 2014 genetic revision of the genus, it has not been evaluated by the IUCN and is not listed under CITES. Its scattered wadi and spring habitats are threatened by groundwater pumping, dams, drought and pollution, and the long-running conflict in Yemen makes fieldwork and protection very difficult. As the only member of the family Pelomedusidae native to Asia, it is of special biogeographic interest. Basic surveys are the first need for judging its status.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; few records",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Tadpoles",
+      "Small vertebrates",
+      "Carrion"
+    ],
+    "habitats": [
+      "Wadi pools",
+      "Springs",
+      "Seasonal streams",
+      "Arid mountains"
+    ],
+    "threats": [
+      "Groundwater extraction",
+      "Drought",
+      "Dams & water diversion",
+      "Water pollution",
+      "Conflict hampering protection"
+    ]
+  },
+  "pelomedusa-gehafie": {
+    "appearance": "A flat, olive-brown helmeted turtle with a carapace of up to about 18 cm, a hingeless yellowish plastron and two short chin barbels. The head is broad and flattened and is folded sideways beneath the front edge of the shell for protection. Males have longer tails than females. It looks almost identical to neighbouring helmeted turtles, and its distinctness was confirmed only by DNA.",
+    "behavior": "It occupies seasonal pools, highland streams and stock ponds across a range of altitudes in Eritrea. During long dry seasons it aestivates buried in mud or soil, then emerges with the rains and may walk long distances to newly filled water. Ponds and small reservoirs built for livestock and irrigation provide important refuges. It feeds opportunistically on invertebrates, amphibians, fish and carrion.",
+    "reproduction": "Its reproduction has not been specifically studied. Like other helmeted turtles it is presumed to nest during or just after the rainy season, laying a clutch of elongate eggs in soil near water.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. Eduard Rüppell described it as Pentonyx gehafie in 1835, but it was treated as a synonym of Pelomedusa subrufa for nearly 180 years until genetic work revalidated it in 2014. Its range and abundance are poorly known, and recurrent droughts, overgrazing around water points and wetland conversion may affect local populations. Surveys of its range and abundance are still lacking.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic insects",
+      "Worms",
+      "Frogs & tadpoles",
+      "Small fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Seasonal pools",
+      "Highland streams",
+      "Stock ponds",
+      "Lowland savanna"
+    ],
+    "threats": [
+      "Drought",
+      "Wetland conversion",
+      "Overgrazing at water points"
+    ]
+  },
+  "pelomedusa-kobe": {
+    "appearance": "A small to medium-sized helmeted turtle, up to about 16 cm long, with a low, smooth, olive-brown carapace and a hingeless pale plastron. Its broad head bears two small chin barbels, and the neck folds sideways beneath the shell rim. As in its relatives, males have longer, thicker tails. It cannot reliably be told from other Pelomedusa by eye; the species was recognised from genetic differences.",
+    "behavior": "It lives in savanna ponds, swamps and floodplain pools that expand in the rains and shrink in the dry season. It survives dry periods buried in mud and moves overland when pools refill. Like other helmeted turtles it is an opportunistic predator and scavenger, taking insects, worms, frogs and fish and gathering at carcasses. Its seasonal activity in the wild has not been studied in detail.",
+    "reproduction": "No breeding data specific to this species have been published. Helmeted turtles in East Africa generally nest in the rainy season, burying elongate eggs in moist soil near water.",
+    "conservation": "Described in a 2014 genetic revision of the genus, it has not been assessed by the IUCN and is not listed under CITES. Its species name is simply the Swahili word for a turtle or tortoise. Little is known of its status, but helmeted turtles generally tolerate disturbed habitats, and threats are likely to be local, such as wetland drainage and roads. Its exact range limits are still being worked out.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Worms",
+      "Frogs",
+      "Small fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Savanna ponds",
+      "Swamps",
+      "Floodplain pools"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Road mortality",
+      "Drought"
+    ]
+  },
+  "pelomedusa-neumanni": {
+    "appearance": "A flat, oval helmeted turtle with an olive-brown to dark brown carapace of up to about 19 cm, a pale hingeless plastron and two small barbels under the chin. The broad head and strong jaws suit its scavenging habits. Males have longer tails than females. It can be told from the hinged terrapins (Pelusios) that share many East African waterholes by its lack of a plastral hinge.",
+    "behavior": "It lives in rain-filled pans, wallows and dams of the East African savannas, often in waterholes shared with large game. A bold opportunist, it scavenges carcasses and has been seen ambushing birds that come to drink, sometimes with several turtles seizing the same prey. When the pans dry it digs into the mud to wait for the rains, or walks long distances to find new water. It defends itself with musk and a hard bite.",
+    "reproduction": "Breeding in this species has not been studied separately. East African helmeted turtles are thought to nest during the rains, laying clutches of elongate eggs in damp soil near water.",
+    "conservation": "Recognised as a distinct species in the 2014 genetic revision of the genus, it has not been evaluated by the IUCN and is not listed under CITES. Much of its range overlaps savanna parks and reserves in Kenya, Uganda and Tanzania, where it remains a familiar animal at waterholes. Outside protected areas it faces the drainage and pollution of small wetlands and road deaths. Its range boundaries with other helmeted turtle species still need clarifying.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown; common in places",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Invertebrates",
+      "Tadpoles",
+      "Small fish",
+      "Carrion",
+      "Birds (occasionally)"
+    ],
+    "habitats": [
+      "Rain-filled pans",
+      "Wallows",
+      "Dams",
+      "Swamps",
+      "Savanna"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Water pollution",
+      "Road mortality",
+      "Drought"
+    ]
+  },
+  "pelomedusa-olivacea": {
+    "appearance": "An olive-brown, flat-shelled helmeted turtle with a carapace up to about 17 cm long and a hingeless, pale yellowish plastron. The broad head has two small chin barbels and folds sideways under the shell rim. Males are distinguished by longer, thicker tails. In the Sahel it can be told from Adanson's mud turtle, which shares many of its waters, by the lack of a hinge at the front of the plastron.",
+    "behavior": "Its pools may hold water for only a few months, so it can spend much of the year buried in mud or soil, aestivating through the long dry season. When the rains arrive in mid-year it emerges, feeds intensively and breeds, and individuals travel overland to newly flooded depressions. It is an opportunistic carnivore and scavenger of insects, worms, frogs, fish and carrion. It releases musk and bites when handled.",
+    "reproduction": "Little is recorded for this species specifically. Breeding is presumed to be squeezed into the short Sahelian rainy season, roughly June to September, with elongate eggs laid in soil near the water.",
+    "conservation": "First named Emys olivacea by Schweigger in 1812 and revalidated as a species in 2014, it has not been evaluated by the IUCN and is not listed under CITES. It occupies a broad range across the Sahel and Sudanian savannas, but worsening droughts, dam building and the conversion of wetlands for irrigation reduce the seasonal pools it depends on. It is also collected for food and traditional medicine in some areas. Its status is unknown and needs survey work.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Worms",
+      "Frogs",
+      "Small fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Seasonal pools",
+      "Flooded depressions",
+      "Slow rivers",
+      "Dry savanna"
+    ],
+    "threats": [
+      "Drought & desertification",
+      "Wetland conversion",
+      "Dams",
+      "Harvest for food & medicine"
+    ]
+  },
+  "pelomedusa-schweinfurthi": {
+    "appearance": "A flat, smooth, olive-brown helmeted turtle up to about 16 cm long, with a pale, hingeless plastron and two small chin barbels. Unlike the Pelusios mud turtles living alongside it, it has no plastral hinge and cannot close its shell; instead it tucks its head sideways under the shell rim. Males have longer tails than females. Externally it is very similar to neighbouring helmeted turtle species.",
+    "behavior": "It inhabits savanna pools, swamps and floodplain wetlands in the savanna–forest mosaic of central Africa, where long wet seasons alternate with dry spells that strand smaller pools. It survives these spells buried in mud and disperses overland after rain. Its diet is that of a typical helmeted turtle: invertebrates, amphibians, fish and carrion. Field observations of this species are very limited.",
+    "reproduction": "Nothing specific is known of its reproduction. It is presumed to nest in the wet season like other helmeted turtles, laying elongate eggs in moist soil near water.",
+    "conservation": "It honours the German explorer-botanist Georg Schweinfurth, who travelled the Nile–Congo watershed around 1870, and was recognised as a distinct species in the 2014 genetic revision of the genus. It has not been evaluated by the IUCN and is not listed under CITES. Its known range spans South Sudan and the Central African Republic, regions where insecurity has made biological survey difficult. No specific threats have been documented, and its population status is unknown.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Invertebrates",
+      "Frogs & tadpoles",
+      "Small fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Savanna pools",
+      "Swamps",
+      "Floodplain wetlands",
+      "Forest–savanna mosaic"
+    ],
+    "threats": [
+      "Wetland loss",
+      "Subsistence hunting",
+      "Conflict hampering surveys"
+    ]
+  },
+  "pelomedusa-somalica": {
+    "appearance": "A small helmeted turtle with a flat, olive-brown carapace of up to about 16 cm, a hingeless pale plastron and two small chin barbels. It has the broad, flattened head typical of the genus, withdrawn sideways under the shell. It is known from relatively few specimens, so its variation in size and colour is poorly documented. Like other recently recognised Pelomedusa it was distinguished mainly by its DNA.",
+    "behavior": "It lives in one of the most arid parts of the genus's range, using ephemeral rain pools, wells and seasonal riverbeds in dry bushland. These waters may last only weeks after erratic rains, so it depends on long periods of aestivation underground. When pools fill it must feed and breed quickly before burying itself again. Almost nothing has been observed of its behaviour in the wild.",
+    "reproduction": "Its reproduction is undocumented. Breeding is presumably timed to the brief rainy seasons, with eggs laid in soil near temporary pools.",
+    "conservation": "Described in 2014, it has not been evaluated by the IUCN and is not listed under CITES. Decades of conflict and insecurity in Somalia have left it among the least studied turtles in Africa. Increasingly severe droughts in the Horn of Africa are probably the greatest pressure on its rain-dependent habitat. Surveys are needed even to establish its range.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown; few records",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Crustaceans",
+      "Tadpoles",
+      "Carrion"
+    ],
+    "habitats": [
+      "Ephemeral rain pools",
+      "Wells",
+      "Seasonal riverbeds",
+      "Arid bushland"
+    ],
+    "threats": [
+      "Severe droughts",
+      "Livestock at water points",
+      "Conflict hampering surveys"
+    ]
+  },
+  "pelomedusa-variabilis": {
+    "appearance": "A flat-shelled helmeted turtle with a carapace of up to about 25 cm and, as its name suggests, unusually variable shell shape and colouring, from pale olive to dark brown. The plastron lacks a hinge, and the broad head has two small chin barbels. Males have longer tails than females. Its variability, overlapping that of other helmeted turtles, long confused attempts to classify the genus.",
+    "behavior": "It is known from Ghana and Côte d’Ivoire, using ponds, swamps and other seasonal waters. It aestivates in mud through the dry season and moves overland to new waters after rain. An opportunistic feeder, it eats insects, snails, frogs, fish and carrion. It defends itself with musk and bites.",
+    "reproduction": "Breeding in this species has not been specifically documented. It presumably nests during the rainy season, laying elongate eggs in damp soil close to water, like other helmeted turtles.",
+    "conservation": "Described in 2014, it has not been evaluated by the IUCN and is not listed under CITES. Its range is poorly known, and wetlands across the region are being drained or converted. It may also be collected for food, traditional medicine and the pet trade, and pesticide use in rice fields could affect it. Its range boundaries with the olive helmeted turtle and other neighbours are still being clarified.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Frogs",
+      "Small fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Ponds",
+      "Swamps",
+      "Seasonal waters",
+      "River margins"
+    ],
+    "threats": [
+      "Wetland conversion",
+      "Harvest for food & medicine",
+      "Pet trade collection",
+      "Pesticides"
+    ]
+  },
+  "pelusios-adansonii": {
+    "appearance": "A medium-sized hinged terrapin with a relatively flat carapace of up to about 24 cm, usually pale grey-brown to yellowish-brown. Its yellowish head is speckled or vermiculated with dark markings, and the pale yellow plastron has a hinge across the front lobe that lets it close over the head and forelimbs. Males have longer tails than females. Its pale colouring separates it from the darker mud turtles, and its plastral hinge from the helmeted turtles that share its waters.",
+    "behavior": "It lives in rivers, lakes, floodplains and seasonal pools of the dry Sahel, including the White Nile. It is mainly aquatic, foraging along the bottom for insects, snails, worms and small fish and taking some plant matter. When seasonal waters dry it buries itself in mud and aestivates until the rains return. Like other Pelusios it releases musk and closes its plastral hinge when threatened.",
+    "reproduction": "Its breeding biology is poorly documented. Females are thought to nest in the rainy season, laying a small clutch of brittle-shelled, elongate eggs in soil near water, as other Pelusios do.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. It has an enormous range across the Sahel, but water abstraction, dams, drought and the conversion of floodplains to farmland are shrinking its wetlands. It is occasionally exported for the pet trade. Its population size and trend are unknown.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown",
+    "clutch": "Poorly known; small clutches",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Worms",
+      "Small fish",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Floodplains",
+      "Seasonal pools",
+      "Dry savanna"
+    ],
+    "threats": [
+      "Dams & water abstraction",
+      "Drought",
+      "Floodplain conversion",
+      "Pet trade"
+    ]
+  },
+  "pelusios-bechuanicus": {
+    "appearance": "A large, elongate hinged terrapin reaching about 33 cm, with a smooth, almost parallel-sided black carapace. The black head is boldly marked with yellow vermiculations or spots, which make adults easy to recognise. The plastron is largely dark, marked or edged with yellow, and has a well-developed hinge across the front lobe. Males have longer tails than females.",
+    "behavior": "Unlike many Pelusios it avoids temporary pools, preferring clear, deep, permanent water in the rivers, lagoons and swamp channels of the Okavango and upper Zambezi. It rarely basks out of water, instead surfacing to breathe or resting at the surface in sunlit lagoons. It forages on the bottom for snails, insects and fish and scavenges carcasses. It uses musk and its plastral hinge for defence.",
+    "reproduction": "Nesting is poorly documented. Females are believed to nest in the warmer, wetter months, laying brittle-shelled, elongate eggs in banks and islands close to the water.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. Much of its range lies within the Okavango Delta World Heritage Site and the large, sparsely populated wetlands of Botswana, Namibia, Angola and Zambia, so it is probably secure for now. Future threats include upstream water abstraction and dams on the Okavango and Zambezi systems, and drowning in fishing nets. Its population size and trends are unknown.",
+    "weight": "Unknown; large adults probably 2–4 kg",
+    "population": "Unknown",
+    "clutch": "Poorly documented",
+    "dietItems": [
+      "Snails",
+      "Aquatic insects",
+      "Fish",
+      "Carrion",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Deep permanent rivers",
+      "Lagoons",
+      "Swamp channels",
+      "Floodplains"
+    ],
+    "threats": [
+      "Upstream water abstraction",
+      "Dams",
+      "Fishing net drowning"
+    ]
+  },
+  "pelusios-broadleyi": {
+    "appearance": "A small hinged terrapin with a carapace of up to about 16 cm, making it one of the smallest Pelusios. The shell is pale brown to yellowish, often with darker markings, and the head is pale with dark speckling. Like all Pelusios it has a hinge across the front of the plastron that can close over the head. It resembles Adanson's mud turtle, to which it is thought to be closely related, but is smaller and confined to the Lake Turkana basin.",
+    "behavior": "It inhabits the shallow margins, sheltered bays and inlets of Lake Turkana, a hot, windswept desert lake. It tolerates water that is brackish and strongly alkaline, conditions few other freshwater turtles could endure. It forages in the shallows for insects, small crustaceans, snails and plant matter. Its behaviour has been little studied in the field.",
+    "reproduction": "Very little is known about its reproduction. It presumably nests in sandy soil near the lake shore, laying a small clutch of brittle-shelled eggs, as do other Pelusios.",
+    "conservation": "Listed as Vulnerable by the IUCN because its entire known range is a single lake basin. Described in 1986 by Roger Bour and named after the herpetologist Donald Broadley, it has received little study since. Its greatest threat is falling water levels and rising salinity: most of Lake Turkana's inflow comes from Ethiopia's Omo River, now regulated by the Gibe III dam and large irrigation schemes. The lake's national parks are a UNESCO World Heritage Site, listed as in danger since 2018.",
+    "weight": "Unknown; probably under 500 g",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic insects",
+      "Small crustaceans",
+      "Snails",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Alkaline lake shallows",
+      "Sheltered bays",
+      "River inlets"
+    ],
+    "threats": [
+      "Falling lake levels",
+      "Upstream dams (Gibe III)",
+      "Irrigation water diversion",
+      "Rising salinity",
+      "Tiny range"
+    ]
+  },
+  "pelusios-carinatus": {
+    "appearance": "A dark hinged terrapin of the Congo rainforest, reaching about 28 cm, with a prominent ridge (keel) running down the middle of its dark brown to black carapace. The plastron, with the front hinge typical of the genus, is variably dark and yellowish. The head is dark, often with paler jaws. The strong keel helps distinguish it from most other mud turtles of the Congo Basin.",
+    "behavior": "It lives in rivers, streams and blackwater swamps under the rainforest canopy, where it rarely basks. Mostly aquatic and secretive, it forages on the bottom and among flooded vegetation for invertebrates and fish and also eats fallen fruit and seeds. When threatened it closes the front of its plastron and releases musk. Its natural history is poorly studied.",
+    "reproduction": "Its nesting habits have not been described in detail. Like other forest Pelusios it presumably lays a small clutch of brittle-shelled, elongate eggs in soil near water.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. Described by Laurent in 1956, it inhabits remote parts of the Congo Basin, where it is probably still reasonably widespread. It is caught for local consumption and occasionally exported for the pet trade, and logging and mining degrade its forest streams. Its population status is unknown.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Fish",
+      "Fallen fruit",
+      "Seeds"
+    ],
+    "habitats": [
+      "Rainforest rivers",
+      "Forest streams",
+      "Blackwater swamps"
+    ],
+    "threats": [
+      "Bushmeat harvest",
+      "Logging",
+      "Mining pollution",
+      "Pet trade"
+    ]
+  },
+  "pelusios-castaneus": {
+    "appearance": "A smooth, oval hinged terrapin with a chestnut-brown to olive-brown carapace reaching about 28 cm. The plastron is yellowish with darker seams or blotches and has a hinge across its front lobe, which can be pulled up to seal in the head and forelimbs. The head is brown with paler yellowish markings, and there are two small chin barbels. Males have longer, thicker tails than females.",
+    "behavior": "One of Africa's most widespread mud turtles, it thrives in shallow, well-vegetated swamps, marshes, ponds and slow rivers, including rice fields and village ponds. It is active mainly in the wet season and buries itself in mud to aestivate when its pools dry. It forages on the bottom for insects, snails, worms and carrion and also eats plants. It defends itself with musk and its plastral hinge.",
+    "reproduction": "Females lay small clutches of brittle-shelled, elongate eggs, typically about 6–18, in soil near water, mostly during the rainy season. Incubation lasts roughly two to three months, and, as in other Pelusios studied, incubation temperature influences hatchling sex.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES; it is widespread and probably the commonest mud turtle across much of West and Central Africa. It is eaten locally, used in traditional medicine and exported in large numbers for the pet trade as the 'African mud turtle'. Wetland drainage and pollution affect some populations. DNA testing showed that museum specimens of the supposed Seychelles species Pelusios seychellensis, which the IUCN had listed as extinct, were mislabelled West African mud turtles.",
+    "weight": "Unknown; large adults probably 1.5–2 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "About 6–18 eggs",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Worms",
+      "Fish",
+      "Carrion",
+      "Water plants"
+    ],
+    "habitats": [
+      "Swamps",
+      "Marshes",
+      "Ponds",
+      "Slow rivers",
+      "Rice fields"
+    ],
+    "threats": [
+      "Pet trade export",
+      "Local harvest",
+      "Wetland drainage",
+      "Pollution"
+    ]
+  },
+  "pelusios-castanoides": {
+    "appearance": "A medium-sized hinged terrapin, up to about 23 cm, with an oval, yellowish-brown to dark brown carapace and a bright yellow plastron, sometimes with dark seams. The head is yellowish-brown and finely speckled or vermiculated with darker markings. The front plastral lobe is hinged and can close tightly. Its yellow belly helps separate it from the darker East African black mud turtle, which often shares the same pans.",
+    "behavior": "It favours shallow, densely vegetated pans, swamps and marshes in the coastal lowlands, many of which dry seasonally. When they dry it buries itself in mud or under vegetation and aestivates, sometimes for months, re-emerging after rain. It is mainly a bottom forager on invertebrates, snails and small vertebrates and also eats aquatic plants. It rarely basks in the open.",
+    "reproduction": "Nesting takes place in the rainy summer months, with females laying clutches of roughly 8–25 brittle-shelled, elongate eggs in soil near water. Incubation takes around two to three months, and hatchlings are about 3 cm long.",
+    "conservation": "The species as a whole is listed as Least Concern by the IUCN and is not listed under CITES; mainland populations are widespread and not thought to be in danger. The Seychelles subspecies, P. c. intergularis, is listed as Critically Endangered because its small marshes have been drained, built over and invaded by alien plants, and it has been the focus of captive breeding and wetland restoration by local conservationists. On the mainland, coastal development and drainage for agriculture are the main local threats. Its presence on Madagascar and the Seychelles, probably reached by rafting, makes it biogeographically remarkable.",
+    "weight": "Unknown; probably under 1.5 kg",
+    "population": "Unknown; Seychelles subspecies very small",
+    "clutch": "About 8–25 eggs",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Snails",
+      "Frogs & tadpoles",
+      "Water plants"
+    ],
+    "habitats": [
+      "Coastal pans",
+      "Swamps",
+      "Marshes",
+      "Island wetlands"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Coastal development",
+      "Agricultural conversion",
+      "Invasive plants",
+      "Drought"
+    ]
+  },
+  "pelusios-chapini": {
+    "appearance": "One of the largest hinged terrapins, reaching about 38 cm, with a long, smooth, rather flat brown carapace. The plastron is yellowish to brown with darker seams and has the characteristic front hinge. The head is large and brown with lighter markings. It was long treated as a subspecies of the West African mud turtle, from which it differs mainly in its larger size and proportions.",
+    "behavior": "It inhabits swamps, floodplain lakes and slow rivers in the forest–savanna mosaic of the central African interior. It is mostly aquatic, foraging on the bottom for invertebrates, fish and carrion and taking plant matter. It closes its plastral hinge and releases musk when threatened. Its seasonal behaviour has not been studied in detail.",
+    "reproduction": "Its breeding biology is poorly known. Females are presumed to nest in the rainy season, laying brittle-shelled, elongate eggs in soil near water.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. Described by Laurent in 1965 and named after the American ornithologist James Chapin, who spent years surveying wildlife in the Congo, it was later raised to full species. It is harvested for food in parts of its range and sometimes exported for the pet trade. Its status is unknown, as it occupies a large range in sparsely surveyed regions.",
+    "weight": "Unknown; large adults several kg",
+    "population": "Unknown",
+    "clutch": "Poorly known",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Fish",
+      "Carrion",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Swamps",
+      "Floodplain lakes",
+      "Slow rivers",
+      "Forest–savanna mosaic"
+    ],
+    "threats": [
+      "Local harvest",
+      "Pet trade",
+      "Wetland degradation"
+    ]
+  },
+  "pelusios-cupulatta": {
+    "appearance": "A dark, high-domed hinged terrapin reaching about 31 cm, with a rounded carapace. The carapace and head are dark brown to black, and the plastron has the typical Pelusios front hinge. Its strongly domed shell distinguishes it from flatter forest mud turtles. Males have longer tails than females.",
+    "behavior": "It lives in rainforest swamps, streams and rivers of the Upper Guinean forest zone. Like other forest Pelusios it is mostly aquatic, secretive and rarely seen basking. It forages for invertebrates and fish and eats fallen fruit. Its natural history is poorly documented.",
+    "reproduction": "Reproduction in the wild has not been described. It presumably lays a small clutch of brittle-shelled eggs in soil near water, as related forest Pelusios do.",
+    "conservation": "Described by Roger Bour and Jérôme Maran in 2003 (its name is a Corsican word for “turtle”), it has not been evaluated by the IUCN and is not listed under CITES. The Upper Guinean forests it depends on are among the most fragmented in Africa, having lost most of their original cover to logging, farming and mining. It is also eaten locally and occasionally exported for the pet trade. Its population status is unknown.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Fish",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Rainforest swamps",
+      "Forest streams",
+      "Rivers"
+    ],
+    "threats": [
+      "Deforestation",
+      "Mining",
+      "Local harvest",
+      "Pet trade"
+    ]
+  },
+  "pelusios-gabonensis": {
+    "appearance": "A forest hinged terrapin reaching about 33 cm, with an elongate, keeled carapace. Juveniles are pale brown with a bold dark stripe down the centre of the shell, a pattern that fades as the shell darkens with age, so large adults are mostly dark brown. The head is pale to brown with darker markings, and the plastron has the front hinge of the genus. The juvenile 'racing stripe' makes young animals unmistakable among African turtles.",
+    "behavior": "It lives in shaded, slow waters of the central African rainforest, including forest swamps, streams and quiet rivers, and rarely basks. Largely aquatic, it forages for worms, insects, snails and fish and takes fallen fruit. It is secretive and spends much of its time hidden among roots and leaf litter in the water. When threatened it closes its plastral hinge and releases musk.",
+    "reproduction": "Little is documented about its reproduction in the wild. It lays brittle-shelled, elongate eggs in small clutches, as other Pelusios do.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. First described by Auguste Duméril in 1856, it is widespread in central African rainforest but is regularly collected for local consumption and for the international pet trade, in which wild-caught juveniles are prized for their striking pattern. Logging, mining and road building fragment its forests. Its population status is unknown.",
+    "weight": "Unknown",
+    "population": "Unknown; widespread",
+    "clutch": "Small clutches; poorly documented",
+    "dietItems": [
+      "Worms",
+      "Insects",
+      "Snails",
+      "Fish",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Forest swamps",
+      "Forest streams",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Pet trade collection",
+      "Bushmeat harvest",
+      "Logging",
+      "Mining"
+    ]
+  },
+  "pelusios-marani": {
+    "appearance": "A small, dark hinged terrapin with a carapace of up to about 22 cm, known from relatively few specimens. The carapace is dark brown to blackish and fairly smooth, and the plastron bears the typical front hinge of the genus. Its colour variation, sexual differences and hatchling appearance have not been described in detail. Its smaller size and dark colouring help separate it from the larger forest mud turtles of the region.",
+    "behavior": "It lives in swamps, pools and small streams within the coastal forests of Gabon and the neighbouring Republic of the Congo. Almost nothing has been published about its behaviour in the wild. Like other forest Pelusios it is presumably aquatic, secretive and an omnivorous bottom forager.",
+    "reproduction": "Its reproduction is unknown. It is presumed to lay small clutches of brittle-shelled eggs like its relatives.",
+    "conservation": "Described by Roger Bour in 2000 and named after the French herpetologist Jérôme Maran, it has not been evaluated by the IUCN and is not listed under CITES. Its small coastal range is affected by logging, oil development and expanding settlements, although parts of Gabon's coastal forest are protected in national parks. Its status is unknown, and basic surveys are needed.",
+    "weight": "Unknown",
+    "population": "Unknown; few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Forest swamps",
+      "Forest pools",
+      "Small streams"
+    ],
+    "threats": [
+      "Logging",
+      "Oil development",
+      "Habitat loss"
+    ]
+  },
+  "pelusios-nanus": {
+    "appearance": "The smallest hinged terrapin, with adults reaching only about 12 cm, small enough to sit in the palm of a hand. The carapace is oval and dark brown to blackish, and the plastron has the typical front hinge of the genus. The head is relatively small with paler markings. Adult size alone usually distinguishes it from the other mud turtles in its range.",
+    "behavior": "It inhabits shallow, seasonally flooded pans, dambos and swampy grassland pools across the savanna and miombo regions of south-central Africa. When these dry it buries itself in mud and aestivates until the rains return. Its small size lets it exploit shallow pools too small for larger turtles, where it forages for aquatic insects, small snails and worms. It is rarely seen and poorly studied.",
+    "reproduction": "Its breeding biology is essentially unknown. Given its small size it probably lays very few eggs per clutch, nesting in the rainy season like other Pelusios.",
+    "conservation": "Described by Laurent in 1956, it has not been evaluated by the IUCN and is not listed under CITES. It occupies a large range across Angola, Zambia and southern DR Congo, but the seasonal wetlands it depends on are being converted for farming and are vulnerable to changing rainfall. Its population status is unknown.",
+    "weight": "Probably under 300 g",
+    "population": "Unknown",
+    "clutch": "Unknown; probably few eggs",
+    "dietItems": [
+      "Aquatic insects",
+      "Small snails",
+      "Worms",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Seasonal pans",
+      "Dambos",
+      "Swampy grassland pools"
+    ],
+    "threats": [
+      "Wetland conversion",
+      "Drought",
+      "Changing rainfall"
+    ]
+  },
+  "pelusios-niger": {
+    "appearance": "A large hinged terrapin reaching about 35 cm, with an almost entirely black, rather domed carapace and a broad, dark head. The plastron is dark, often black, with a front hinge that closes over the head. Its powerful jaws are built for crushing hard-shelled prey. Its large size and uniformly black colouring distinguish it from other West African mud turtles.",
+    "behavior": "It inhabits coastal rainforest wetlands, lagoons, rivers and swamps, where it is mostly aquatic and secretive. It uses its strong jaws to crack the shells of snails and crabs and also eats insects, fish and fruit. It rarely basks in the open. When threatened it closes its plastral hinge and releases musk.",
+    "reproduction": "Little is documented about its reproduction in the wild. Like other Pelusios it lays brittle-shelled, elongate eggs in soil near water, but clutch sizes and nesting seasons have not been well recorded.",
+    "conservation": "It is listed as Near Threatened by the IUCN and is not listed under CITES. Its coastal range overlaps some of the most densely populated parts of West Africa, including the Niger Delta, where wetlands are drained, polluted by oil spills and converted to farmland. It is hunted for food and traditional medicine and appears in the pet trade. Its population size is unknown.",
+    "weight": "Unknown; large adults several kg",
+    "population": "Unknown",
+    "clutch": "Poorly documented",
+    "dietItems": [
+      "Snails",
+      "Crabs",
+      "Insects",
+      "Fish",
+      "Fruit"
+    ],
+    "habitats": [
+      "Forest swamps",
+      "Coastal lagoons",
+      "Rivers",
+      "Coastal wetlands"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Oil pollution",
+      "Hunting for food & medicine",
+      "Pet trade"
+    ]
+  },
+  "pelusios-rhodesianus": {
+    "appearance": "A medium-sized hinged terrapin reaching about 25 cm, with a dark, oval, smooth carapace and a plastron that is typically dark with a yellow margin, though colouring varies considerably between populations. The head is brown to dark with paler markings, and the plastral hinge lets it close the front of its shell. Males have longer tails than females. Its darker plastron separates it from the yellow-bellied hinged terrapin, while separating it from the East African black mud turtle requires close study of the plastral scutes and head pattern.",
+    "behavior": "It prefers shallow, densely vegetated water in swamps, pans, dambos and slow streams of the miombo woodland belt. It is secretive, seldom basks in the open and spends much of its time among submerged vegetation. In seasonal wetlands it aestivates in mud during the dry season. It feeds on invertebrates, snails, small fish and plant matter.",
+    "reproduction": "Females nest in the rainy summer months, laying small clutches of brittle-shelled, elongate eggs in soil near water. Clutch sizes and incubation periods in the wild are poorly documented.",
+    "conservation": "It is listed as Least Concern by the IUCN and is not listed under CITES. First described by John Hewitt in 1927, it is widespread across south-central Africa and occurs in many protected areas, so it is probably not under serious threat. Local pressures include drainage of dambos for agriculture, wetland pollution and collection for food or medicine. Its population size is unknown.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown; widespread",
+    "clutch": "Small; poorly documented",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Snails",
+      "Small fish",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Vegetated swamps",
+      "Pans",
+      "Dambos",
+      "Slow streams"
+    ],
+    "threats": [
+      "Dambo drainage",
+      "Wetland pollution",
+      "Local harvest"
+    ]
+  },
+  "pelusios-sinuatus": {
+    "appearance": "The largest hinged terrapin, usually 30–40 cm long and exceptionally up to about 55 cm, with a domed black to dark brown carapace that bears a keel along the midline and a strongly serrated rear edge. The plastron is yellow with black margins or blotches and has a front hinge that can close over the head. The head is large and brown to black. Its size and saw-edged rear shell make it easy to recognise among African freshwater turtles.",
+    "behavior": "It lives in permanent rivers, lakes and large pans and, unlike most mud turtles, often basks in the open on rocks, logs, banks and even the backs of hippos, sliding into the water at the slightest disturbance. It forages on the bottom for snails, insects, fish and frogs and scavenges carcasses. In the cooler southern parts of its range it is much less active in winter. It releases musk and closes its plastral hinge when threatened.",
+    "reproduction": "Females nest in early summer, around October to December in southern Africa, digging nests in banks some distance from the water and laying about 7–25 brittle-shelled, elongate eggs. Incubation takes roughly two to three months. Age at maturity in the wild is unknown.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. It is common in many large rivers of East and southern Africa, including those of Kruger National Park and other reserves, where basking terrapins are a familiar sight. Outside protected areas it faces river pollution, dams, sand mining and drowning in fishing nets, and in some areas it is eaten or used in traditional medicine. Its overall status is thought to be secure, though no formal assessment exists.",
+    "weight": "Unknown; large adults several kg",
+    "population": "Unknown; common in large rivers",
+    "clutch": "About 7–25 eggs",
+    "dietItems": [
+      "Snails",
+      "Aquatic insects",
+      "Fish",
+      "Frogs",
+      "Carrion",
+      "Plants"
+    ],
+    "habitats": [
+      "Permanent rivers",
+      "Lakes",
+      "Large pans"
+    ],
+    "threats": [
+      "River pollution",
+      "Dams",
+      "Fishing net drowning",
+      "Harvest for food & medicine",
+      "Sand mining"
+    ]
+  },
+  "pelusios-subniger": {
+    "appearance": "A small, smooth-shelled hinged terrapin reaching about 20 cm, with a flattened, oval carapace that is dark brown to black. The plastron is yellowish to dark, often with dark seams or a dark border, and its front lobe is hinged to close over the head. The relatively large head is brown, often mottled with darker blotches. Its darker shell and plastron help tell it from the yellow-bellied hinged terrapin, which often shares its range.",
+    "behavior": "It specialises in shallow, temporary pans, marshes and floodplain pools that fill with the summer rains. When the water disappears it buries itself in mud or soil and aestivates, sometimes for many months, until the pans refill. During the wet season it forages for insects, snails, worms, tadpoles and plant matter. It is secretive and seldom basks in the open.",
+    "reproduction": "Nesting takes place in the wet summer months, when females lay small clutches of about 2–12 brittle-shelled, elongate eggs in soil near water. Incubation takes roughly two to three months, and incubation temperature has been reported to influence hatchling sex.",
+    "conservation": "The species as a whole is listed as Least Concern by the IUCN and is not listed under CITES; mainland populations are widespread and probably secure. The Seychelles subspecies, P. s. parietalis, is listed as Critically Endangered, as its few marshes have been drained, built over or invaded by alien plants, and it has been bred in captivity by local conservationists. Its presence on Madagascar and the Seychelles, probably the result of ocean rafting, makes it one of the most widely dispersed African freshwater turtles. Protecting the remaining island marshes is key to the survival of the Seychelles form.",
+    "weight": "Typically under 1 kg",
+    "population": "Unknown; Seychelles subspecies very small",
+    "clutch": "About 2–12 eggs",
+    "dietItems": [
+      "Aquatic insects",
+      "Snails",
+      "Worms",
+      "Tadpoles",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Temporary pans",
+      "Marshes",
+      "Floodplain pools",
+      "Island wetlands"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Island development",
+      "Invasive plants",
+      "Drought"
+    ]
+  },
+  "pelusios-upembae": {
+    "appearance": "A medium-sized hinged terrapin, up to about 20 cm, known from relatively few specimens collected in the Upemba region. Its dark, oval carapace and hinged plastron are typical of the genus, and it closely resembles related mud turtles of south-central Africa. Its colour variation, sexual differences and hatchlings have not been described in detail. Locality is currently the most reliable guide to its identity.",
+    "behavior": "It lives in the extensive marshes, swamps and floodplain lakes of the Upemba depression along the upper Lualaba River in southeastern DR Congo. Nothing specific has been published on its behaviour. It is presumed to be a secretive, mostly aquatic bottom forager like its relatives.",
+    "reproduction": "Its reproduction is unknown. It is presumed to lay small clutches of brittle-shelled eggs in the wet season, as other Pelusios do.",
+    "conservation": "It is listed as Data Deficient by the IUCN and is not listed under CITES. Described by Donald Broadley in 1981, it is apparently restricted to the Upemba region, part of which lies within Upemba National Park, one of DR Congo's oldest parks. The park has suffered from poaching and armed conflict, and the region's wetlands are heavily fished. Its tiny range makes it potentially vulnerable, but there are almost no data on its status.",
+    "weight": "Unknown",
+    "population": "Unknown; few specimens",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Floodplain lakes",
+      "Marshes",
+      "Swamps"
+    ],
+    "threats": [
+      "Tiny range",
+      "Armed conflict",
+      "Intensive fishing",
+      "Habitat degradation"
+    ]
+  },
+  "pelusios-williamsi": {
+    "appearance": "A medium-sized hinged terrapin reaching about 25 cm, with a dark brown to black carapace. The plastron has the typical front hinge and varies from mostly dark to yellowish, one reason three subspecies have been recognised. The head is dark with paler markings, especially on the jaws. Males have longer tails than females.",
+    "behavior": "It inhabits permanent waters of the East African Great Lakes region, including lake shores, papyrus swamps, rivers and permanent ponds. It is mostly aquatic, foraging on the bottom for snails, insects, crustaceans and fish and taking some plant matter. It is secretive and rarely basks far from the water. When threatened it closes its plastral hinge and releases musk.",
+    "reproduction": "Its breeding biology is poorly known. Females presumably nest during the rains, laying small clutches of brittle-shelled eggs in soil near the water.",
+    "conservation": "It has not been evaluated by the IUCN and is not listed under CITES. Described by Laurent in 1965 and named after the American herpetologist Ernest E. Williams, it includes three subspecies in different parts of the Lake Victoria and Albertine Rift basins. Its wetlands are under pressure from papyrus swamp clearance, pollution, drowning in fishing nets and dense settlement along the lake shores. Its population status is unknown.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown",
+    "clutch": "Poorly known",
+    "dietItems": [
+      "Snails",
+      "Aquatic insects",
+      "Crustaceans",
+      "Fish",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Lake shores",
+      "Papyrus swamps",
+      "Rivers",
+      "Permanent ponds"
+    ],
+    "threats": [
+      "Papyrus swamp clearance",
+      "Water pollution",
+      "Fishing net drowning",
+      "Shoreline settlement"
+    ]
+  },
+  "erymnochelys-madagascariensis": {
+    "appearance": "A large side-necked turtle with a smooth, oval, dark brown to grey carapace reaching about 50 cm, and a strikingly broad, heavy head covered with large scales. Females grow larger than males, while males have longer, thicker tails. Juveniles are lighter brown and look disproportionately big-headed. Its size and broad head readily separate it from the much smaller Pelusios and Pelomedusa turtles that share Madagascar's waters.",
+    "behavior": "It lives in slow rivers, permanent lakes and backwaters of western Madagascar. Adults are almost entirely aquatic and seldom leave the water except to nest, spending much of their time in deeper water while juveniles use shallow, vegetated margins. It is an omnivore that feeds on fallen fruits, leaves and seeds as well as molluscs, insects and fish. It is shy and quickly retreats to deep water when disturbed.",
+    "reproduction": "Females nest during the dry season, roughly September to December, digging nests on riverbanks and lake shores. Clutches contain about 6–29 eggs, and some females lay more than one clutch a season. Incubation takes around two to three months, and hatchling sex is thought to be determined by nest temperature. Females appear to need a decade or more to reach maturity.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, it is one of the world's most threatened turtles. Populations have collapsed through hunting for meat, drowning in fishing nets and traps, egg collection, and the silting and conversion of lakes and rivers for rice farming. Since the late 1990s the Durrell Wildlife Conservation Trust and Malagasy partners have bred it in captivity at Ampijoroa in Ankarafantsika National Park, releasing head-started juveniles, and community fishing rules have been set up to reduce bycatch. As a relic of a Gondwanan lineage whose nearest living relative is in the Amazon, its loss would erase a unique branch of the turtle family tree.",
+    "weight": "Up to about 15 kg",
+    "population": "Unknown; fragmented and declining",
+    "clutch": "About 6–29 eggs, sometimes more than one clutch a season",
+    "dietItems": [
+      "Fallen fruit",
+      "Leaves",
+      "Seeds",
+      "Molluscs",
+      "Insects",
+      "Fish"
+    ],
+    "habitats": [
+      "Slow rivers",
+      "Permanent lakes",
+      "Backwaters",
+      "Vegetated shallows (juveniles)"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Fishing bycatch",
+      "Egg collection",
+      "Siltation",
+      "Conversion to rice fields"
+    ]
+  },
+  "peltocephalus-dumerilianus": {
+    "appearance": "A large, dark river turtle with an oval, fairly high carapace of up to about 50 cm, grey-brown to black above. Its most distinctive feature is an enormous, broad head covered by large scales, with a hooked upper jaw and very powerful jaws, which earns it the Brazilian name cabeçudo, 'big-head'. Males have longer, thicker tails than females. It is told from Podocnemis species by its much larger, heavily armoured head and lack of bright head markings.",
+    "behavior": "It is most at home in nutrient-poor blackwater rivers such as the Rio Negro, moving into flooded forest during high water and retreating to channels and streams as waters fall. Unlike its Podocnemis relatives it rarely basks and is largely nocturnal. It is a powerful omnivore that eats fish, snails, crustaceans and large amounts of fruits and seeds, crushing hard items with its massive jaws. When handled it bites readily.",
+    "reproduction": "Unlike other South American river turtles, females nest singly rather than in groups, laying their eggs in forest-edge soil and leaf litter rather than on open sandbanks, during the falling- and low-water season. Clutches contain about 7–25 elongate, hard-shelled eggs, and incubation appears to be lengthy, often more than three months. Age at maturity in the wild is unknown.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, it is heavily hunted for food along the Rio Negro and other blackwater rivers, where adults are caught on hooks, in nets and by hand. Because females nest singly in the forest, their nests are harder to protect than the communal beaches of Podocnemis, and few dedicated conservation programmes exist. Its population size is unknown, but declines have been reported where hunting is intense. It belongs to an ancient Gondwanan family whose only living member outside South America is the Madagascan big-headed turtle.",
+    "weight": "Up to about 15 kg",
+    "population": "Unknown; declining where hunted",
+    "clutch": "About 7–25 eggs",
+    "dietItems": [
+      "Fish",
+      "Snails",
+      "Crustaceans",
+      "Fruits",
+      "Seeds"
+    ],
+    "habitats": [
+      "Blackwater rivers",
+      "Flooded forest",
+      "Forest streams"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Illegal wildlife trade",
+      "Egg collection",
+      "Dams"
+    ]
+  },
+  "podocnemis-expansa": {
+    "appearance": "The largest living side-necked turtle: females can exceed 80 cm in carapace length, exceptionally about 1 m, and weigh up to about 90 kg, while males are much smaller, rarely over 50 cm. The broad, low carapace widens towards the rear, which gives the species its name, and is olive-grey to dark brown. The grey to olive head has two chin barbels; juveniles and males often keep yellowish head markings that fade in adult females. The sheer size and broad, flattened shell of adult females set it apart from all other Amazonian turtles.",
+    "behavior": "During the high-water season it disperses into flooded forest and floodplain lakes to feed on fallen fruits and seeds, returning to the main river channels as the water drops. Before nesting, females gather in large groups and bask for days on exposed sandbars, having migrated along the river, sometimes for hundreds of kilometres, to traditional nesting beaches. Research has shown that these turtles communicate with low-frequency sounds, and adult females have been tracked waiting near the beaches and travelling with newly emerged hatchlings. It is mainly herbivorous but also takes sponges and invertebrates.",
+    "reproduction": "Nesting is synchronised and communal: during the low-water season, whose timing differs between the Amazon and Orinoco, females come ashore at night in great numbers to dig nests high on sandbars, each laying a single clutch of about 75–150 round, flexible-shelled eggs. Incubation lasts roughly 45–70 days, and hatchling sex is set by nest temperature, warmer sand producing females. Hatchlings call to each other from inside the nest, which helps synchronise their emergence. Females are thought to take well over a decade to mature.",
+    "conservation": "The IUCN Red List still carries a 1996 assessment of Lower Risk/conservation dependent, a category now roughly equated with Near Threatened, but specialists consider it outdated as the species has been depleted throughout its range. In the 19th century the naturalist Henry Walter Bates estimated that some 48 million eggs a year were dug up on the upper Amazon alone to make lamp oil, and harvest of meat and eggs continues, much of it illegal. Brazil's Projeto Quelônios da Amazônia, running since 1979, Venezuela's arrau refuge on the Orinoco and many community programmes guard nesting beaches and release large numbers of hatchlings. It is listed on CITES Appendix II, and refusing turtle meat and eggs in the region helps directly.",
+    "weight": "Up to about 90 kg (females)",
+    "population": "Unknown; tens of thousands of nesting females on protected beaches",
+    "clutch": "About 75–150 eggs, one clutch per year",
+    "dietItems": [
+      "Fruits",
+      "Seeds",
+      "Leaves",
+      "Aquatic plants",
+      "Sponges",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Floodplain lakes",
+      "Flooded forest",
+      "River sandbars (nesting)"
+    ],
+    "threats": [
+      "Illegal meat & egg harvest",
+      "Hydroelectric dams",
+      "Nesting beach disturbance",
+      "Fishing net bycatch",
+      "Deforestation"
+    ]
+  },
+  "podocnemis-unifilis": {
+    "appearance": "A medium-large river turtle with a smooth, oval, dark olive to black carapace; females reach about 45 cm and 8–12 kg, while males are much smaller, around 30–35 cm. Juveniles and adult males have bright yellow spots on the head, which fade in adult females. There is usually a single barbel under the chin, the feature behind its name unifilis, 'one thread'. The head spots and single barbel distinguish it from the giant South American river turtle and other Podocnemis.",
+    "behavior": "It is one of the most adaptable South American river turtles, living in rivers, oxbow lakes, flooded forest and even reservoirs. It basks in groups on logs and riverbanks and moves into flooded forest in the high-water season. It is mainly herbivorous and can feed by 'neustophagia', opening its mouth at the surface and filtering out fine floating particles. Adults move seasonally between feeding areas and nesting beaches.",
+    "reproduction": "Females nest in the low-water season on sandbars and earthen riverbanks, alone or in small groups rather than in great aggregations. Clutches average about 25 elongate, hard-shelled eggs (roughly 4–50), and incubation takes around 60–90 days. Sex is determined by nest temperature, warmer nests producing females.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, it is heavily harvested for meat and eggs across its range, as nesting females and clutches on riverbanks are easy to find. Community schemes in Peru, Ecuador, Bolivia and Brazil protect nests or move them to hatcheries and release large numbers of hatchlings, and in Peru ranched hatchlings are legally exported for the pet trade. Dams, pollution and bycatch add to the pressure. Choosing not to buy wild turtle meat or eggs supports its recovery.",
+    "weight": "8–12 kg (females); males much smaller",
+    "population": "Unknown; declining in heavily hunted areas",
+    "clutch": "About 4–50 eggs (average ~25)",
+    "dietItems": [
+      "Fruits",
+      "Seeds",
+      "Leaves",
+      "Floating particles",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Rivers",
+      "Oxbow lakes",
+      "Flooded forest",
+      "Reservoirs",
+      "Sandbars (nesting)"
+    ],
+    "threats": [
+      "Egg harvest",
+      "Meat hunting",
+      "Hydroelectric dams",
+      "Fishing bycatch",
+      "Pollution"
+    ]
+  },
+  "podocnemis-sextuberculata": {
+    "appearance": "A medium-sized Amazonian river turtle with a greyish-brown, rather high, oval carapace; females reach about 34 cm and males considerably less. Juveniles have six small bumps (tubercles) on the plastron, which give the species its name and gradually disappear with age. The head is grey-brown and lacks the bright spots of the yellow-spotted river turtle. Males have longer, thicker tails than females.",
+    "behavior": "It favours large, sediment-laden whitewater rivers, floodplain lakes and channels, spending much of its time in deeper water rather than basking in the open. During the flood season it moves into floodplain lakes and flooded forest to feed, returning to river channels as the water falls. It is more omnivorous than most Podocnemis, eating fish, molluscs and insects as well as fruits and seeds. It gives off a strong odour when handled, the source of its local name, pitiú.",
+    "reproduction": "Females nest in groups on sandbars as the river falls, mostly between about August and October in the central Amazon, often on the same beaches used by the giant South American river turtle. Clutches contain about 6–25 elongate eggs, and incubation lasts roughly 50–70 days. Hatchling sex is determined by nest temperature.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, it is one of the most heavily consumed turtles in the Brazilian Amazon, caught in large numbers in gillnets and sold illegally in towns and cities. Its eggs are also collected from nesting beaches. Community-based programmes such as Brazil's Pé-de-Pincha project, together with beaches protected under Projeto Quelônios da Amazônia, guard nests and release hatchlings. Hydroelectric dams on rivers such as the Madeira also alter the sandbars on which it nests.",
+    "weight": "Unknown; females probably a few kg",
+    "population": "Unknown; declining",
+    "clutch": "About 6–25 eggs",
+    "dietItems": [
+      "Fish",
+      "Molluscs",
+      "Insects",
+      "Fruits",
+      "Seeds"
+    ],
+    "habitats": [
+      "Whitewater rivers",
+      "Floodplain lakes",
+      "River channels",
+      "Sandbars (nesting)"
+    ],
+    "threats": [
+      "Gillnet bycatch",
+      "Illegal meat trade",
+      "Egg collection",
+      "Hydroelectric dams"
+    ]
+  },
+  "podocnemis-erythrocephala": {
+    "appearance": "The smallest Podocnemis, with females reaching about 32 cm and males considerably smaller. The carapace is oval, low and dark grey-brown to black. Juveniles and adult males have bright red to orange markings on the top and sides of the head, which fade to a dull reddish-brown in adult females. The red head markings set it apart from the yellow-spotted river turtle, which can occur in the same rivers.",
+    "behavior": "It is a blackwater specialist, thriving in the acidic, tea-coloured waters of the Rio Negro and similar rivers, streams and flooded forest (igapó). During high water it disperses into flooded forest to feed on fruits and seeds, and as waters fall it concentrates in streams and lakes. It basks on logs and banks. It is mostly herbivorous but takes some invertebrates.",
+    "reproduction": "Females nest in the low-water season, around September to November on the Rio Negro, on small sandy beaches and in sandy forest-edge and open campina soils. Clutches are small, typically about 5–14 elongate eggs. Incubation takes roughly two to three months.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II, it is harvested for food in the Rio Negro region, where it is known as irapuca, and juveniles are collected for the pet trade. Because it lives in nutrient-poor blackwater systems, populations may be slow to recover from hunting. Much of its range lies in remote protected areas and indigenous territories that offer some protection. Its population size is unknown.",
+    "weight": "Unknown; probably under 3 kg",
+    "population": "Unknown",
+    "clutch": "About 5–14 eggs",
+    "dietItems": [
+      "Fruits",
+      "Seeds",
+      "Plant matter",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Blackwater rivers",
+      "Forest streams",
+      "Flooded forest (igapó)",
+      "Sandy beaches (nesting)"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Egg collection",
+      "Pet trade collection"
+    ]
+  },
+  "podocnemis-lewyana": {
+    "appearance": "A medium-sized river turtle with a smooth, oval, olive-brown to grey carapace; females reach about 45 cm, while males are markedly smaller. The head and limbs are grey to olive, and adults lack the bold head spots of some Amazonian relatives. Males have longer, thicker tails than females. It is the only Podocnemis in the Magdalena and Sinú basins, so within its range it cannot be confused with its Amazonian cousins.",
+    "behavior": "It lives in the main channels, floodplain lakes (ciénagas) and marshes of the Magdalena and Sinú river systems, moving between them as the water rises and falls. It basks on logs, rocks and riverbanks, often in groups. It is herbivorous, feeding on fruits, seeds, leaves and aquatic plants. During high water it uses the flooded vegetation of the ciénagas.",
+    "reproduction": "Females nest on sandy river beaches during the dry season, mainly from December to January, with a second season in June–July, laying clutches of roughly 10–35 elongate eggs. Incubation lasts about two months, and studies on the Magdalena have shown that nest temperature determines sex, so shading of nesting beaches can skew hatchling sex ratios towards males. Age at maturity in the wild is not well known.",
+    "conservation": "Listed as Critically Endangered, it has declined severely through hunting of nesting females, egg collection and trade in meat, especially around Holy Week, when turtle consumption peaks in Colombia. Dams such as Urrá on the Sinú and Hidroituango on the Cauca alter river flows and flood or strand nesting beaches, while sand mining, mercury pollution from gold mining and drainage of ciénagas for cattle ranching degrade its habitat. Colombian organisations, universities and riverside communities run nest-protection and education programmes, and it is listed on CITES Appendix II. Endemic to Colombia, it is a national conservation priority.",
+    "weight": "Unknown; females several kg",
+    "population": "Unknown; severely declined",
+    "clutch": "About 10–35 eggs",
+    "dietItems": [
+      "Fruits",
+      "Seeds",
+      "Leaves",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Rivers",
+      "Floodplain lakes (ciénagas)",
+      "Marshes",
+      "River beaches (nesting)"
+    ],
+    "threats": [
+      "Hunting & egg collection",
+      "Dams",
+      "Sand mining",
+      "Mercury pollution",
+      "Wetland drainage",
+      "Illegal trade"
+    ]
+  },
+  "podocnemis-vogli": {
+    "appearance": "A medium-sized Podocnemis with a flattened, oval, olive-brown to dark grey carapace reaching about 35 cm in females; males are smaller, with longer, thicker tails. The head is grey-brown to olive, with paler markings in juveniles, and there are usually two barbels under the chin. It can be told from the yellow-spotted river turtle, which shares some Orinoco waters, by its lack of bold yellow head spots and its smaller size.",
+    "behavior": "It lives in the seasonally flooded grasslands of the Llanos, using savanna lagoons (esteros), marshes, seasonal pools and slow rivers rather than large river channels. During the long dry season it concentrates in shrinking pools or buries itself in mud to wait for the rains. It basks readily on banks and floating vegetation. It is mostly herbivorous, eating aquatic plants, grasses and fallen fruit.",
+    "reproduction": "Unlike most of its relatives it often nests in open savanna soil some distance from the water, usually early in the dry season, roughly November to January. Clutches contain about 5–20 elongate eggs. Incubation and hatchling biology are less well studied than in the big river species.",
+    "conservation": "It has not been evaluated by the IUCN, but it is listed on CITES Appendix II along with all other Podocnemis. It is collected for food, especially during Lent, when turtle meat is traditionally eaten in the Llanos, and juveniles enter the pet trade. Conversion of savanna wetlands for rice farming and cattle pasture, drainage and dry-season fires reduce its habitat. Its population status is unknown, but it remains locally common in parts of the Llanos.",
+    "weight": "Unknown; probably under 4 kg",
+    "population": "Unknown; locally common",
+    "clutch": "About 5–20 eggs",
+    "dietItems": [
+      "Aquatic plants",
+      "Grasses",
+      "Fallen fruit",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Savanna lagoons",
+      "Seasonal pools",
+      "Marshes",
+      "Slow rivers",
+      "Open grassland (nesting)"
+    ],
+    "threats": [
+      "Harvest for food (Lent)",
+      "Rice farming",
+      "Wetland drainage",
+      "Dry-season fires",
+      "Pet trade"
+    ]
+  }
+}

@@ -1,0 +1,915 @@
+{
+  "carettochelys-insculpta": {
+    "appearance": "A medium-large, rounded turtle whose bony carapace is covered not by scutes but by soft, finely pitted grey to olive-brown skin, with a slightly serrated rear edge in juveniles. Its most striking feature is the fleshy, pig-like snout with nostrils at the tip, used as a snorkel. Unlike true softshells, the forelimbs are long paddle-shaped flippers with only two claws each, so it swims with the flapping stroke of a sea turtle. The underside is cream to white, and the sexes look alike, though males have longer, thicker tails. Hatchlings are miniature, grey-brown versions of the adults with a sharper keel and toothed shell margin.",
+    "behavior": "It is almost entirely aquatic, leaving the water only to nest, and is active by day and night in warm rivers and billabongs. In the Daly River of the Northern Territory, turtles forage over sandy bottoms and gather around warm thermal springs during the cool dry season. Adults are surprisingly tolerant of one another and are sometimes seen resting together, though males can be aggressive in captivity. A large share of the diet is fruit and leaves of riverside figs and pandanus that fall into the water, supplemented by molluscs, crustaceans and insect larvae.",
+    "reproduction": "Females come ashore at night late in the dry season (roughly July to November) to dig nests in river sandbanks, laying about 7–39 eggs, sometimes two clutches a season, and often nesting only every second year. Eggs take around 64–74 days to develop, and sex is set by nest temperature, with warmer nests producing females. Fully formed hatchlings stay dormant in the egg until the nest floods or oxygen drops, a strategy that times emergence to the start of the wet season.",
+    "conservation": "Listed as Endangered by the IUCN and on CITES Appendix II since 2005, the pig-nosed turtle is the last surviving member of the family Carettochelyidae. In New Guinea, studies on the Kikori River found that the great majority of nests are dug up and that the average size of nesting females and catches have fallen sharply over a few decades. Smuggling of hatchlings for the international pet trade is a second major pressure, with thousands seized at a time in Indonesia. Australian populations, protected under Northern Territory law, appear healthier but face habitat change from water extraction, feral buffalo and pigs trampling banks, and cane toad spread. Community nest-protection schemes in Papua New Guinea and refusing to buy wild-caught pets both help.",
+    "weight": "Up to ~22 kg",
+    "population": "Unknown; declining in New Guinea, apparently stable in Australia",
+    "clutch": "7–39 eggs, 1–2 clutches per season",
+    "dietItems": [
+      "Fallen figs",
+      "Pandanus fruit",
+      "Leaves",
+      "Molluscs",
+      "Crustaceans",
+      "Insect larvae"
+    ],
+    "habitats": [
+      "Sandy-bottomed rivers",
+      "Billabongs and lagoons",
+      "Estuaries",
+      "Thermal springs",
+      "River sandbank nests"
+    ],
+    "threats": [
+      "Egg harvest",
+      "Hunting for meat",
+      "Pet trade smuggling",
+      "Feral animal habitat damage",
+      "Water extraction"
+    ]
+  },
+  "cyclanorbis-elegans": {
+    "appearance": "A very large flapshell whose rounded, flattened carapace can reach about 70 cm, making it one of Africa's biggest softshells. Adults are olive to brown with fine yellowish speckling, and juveniles are more boldly spotted. Like other flapshells it has a hinged femoral flap at the rear of the plastron that drops over the hind limbs when the turtle withdraws, and well-developed plastral callosities (bony pads) on the underside. It can be told from the Senegal flapshell by its far larger adult size and the arrangement of those callosities.",
+    "behavior": "Almost nothing was recorded about it in the wild until recent surveys, which found adults in large savanna rivers and their seasonal floodplain pools. It appears to be highly aquatic and wary, spending long periods buried in soft bottom sediment. Seasonal flooding probably drives movements between main channels and floodplain waters. Fishermen's reports suggest it feeds mostly on fish, molluscs and other aquatic animals.",
+    "reproduction": "Nesting has hardly been documented. Like other flapshells it is presumed to lay its eggs in sandy or muddy riverbanks, but clutch size, incubation length and age at maturity are unknown.",
+    "conservation": "Listed as Critically Endangered by the IUCN, the Nubian flapshell is among the most threatened turtles in the world. It was known mainly from a handful of museum specimens until field surveys led by researchers including Luca Luiselli confirmed living animals in Togo, Ghana, Nigeria and South Sudan around 2017, often from fishermen's catches. Most records involve turtles killed as fishing bycatch or for meat, and dam building and drought are shrinking its river habitat. It was added to CITES Appendix II in 2016, and conservation now depends on working with fishing communities to release live captures and protect key river stretches.",
+    "weight": "Unknown; large adults likely several tens of kg",
+    "population": "Unknown; very few confirmed records",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Molluscs",
+      "Aquatic invertebrates",
+      "Frogs"
+    ],
+    "habitats": [
+      "Large savanna rivers",
+      "Floodplain pools",
+      "Seasonal wetlands"
+    ],
+    "threats": [
+      "Fishing bycatch",
+      "Hunting for meat",
+      "Dam construction",
+      "Drought",
+      "Habitat degradation"
+    ]
+  },
+  "cyclanorbis-senegalensis": {
+    "appearance": "A mid-sized flapshell with a smooth, rounded, olive-green to brown carapace usually 25–35 cm long, often finely speckled with yellow in young animals. The plastron is pale and bears large bony callosities, and a hinged flap on each side at the rear can be lowered over the hind legs. The head is relatively small with a short tubular snout. Hatchlings are greenish with bold yellow spots and a ridged shell edge.",
+    "behavior": "It lives in savanna rivers, ponds and swamps that may dry out for months each year. When the water disappears it digs into the drying mud and aestivates until the rains return, a key survival trick in the Sahel. It is mostly aquatic and forages over muddy bottoms for snails, insects, fish and frogs, and also takes some plant material. Adults are shy and dive at the first sign of danger.",
+    "reproduction": "Females nest during the rainy season in soft soil near water. Few data exist: clutches of roughly 7–25 eggs have been reported, and incubation can be long, with hatchlings emerging as conditions become favourable. Age at maturity is unknown.",
+    "conservation": "The IUCN lists the Senegal flapshell as Vulnerable. It is widespread across the savanna belt from Senegal to Sudan but heavily collected for food and traditional medicine, and parts of its shell are traded in markets in West Africa. It was added to CITES Appendix II in 2016 to regulate export trade. Drying wetlands, irrigation schemes and expanding agriculture also reduce available habitat.",
+    "weight": "Up to ~5 kg (approx.)",
+    "population": "Unknown; widespread but declining",
+    "clutch": "~7–25 eggs (few data)",
+    "dietItems": [
+      "Snails",
+      "Aquatic insects",
+      "Fish",
+      "Frogs",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Savanna rivers",
+      "Seasonal ponds",
+      "Swamps and marshes"
+    ],
+    "threats": [
+      "Collection for food",
+      "Traditional medicine trade",
+      "Wetland drainage",
+      "Drought"
+    ]
+  },
+  "cycloderma-aubryi": {
+    "appearance": "A large flapshell, up to about 60 cm in carapace length, with a smooth, oval, greyish-brown to olive carapace. The long neck ends in a narrow head with an extended, snorkel-like snout. Juveniles have dark stripes running along the head and neck and a darker central line on the back, markings that fade with age. Like all flapshells, it has femoral flaps on the plastron, but it lacks the bony callosities of the West African Cyclanorbis species.",
+    "behavior": "It is a secretive, mostly nocturnal inhabitant of slow, tea-coloured rainforest rivers, swamps and flooded forest in the Congo Basin. By day it usually lies buried in mud or leaf litter on the bottom. It hunts fish, frogs, crustaceans and aquatic invertebrates by sudden strikes of the neck. It is seldom seen except when caught by fishermen.",
+    "reproduction": "Very little is known. Females are thought to nest in sandy or muddy banks, and clutch sizes around 15–25 eggs have been reported, but incubation and maturity in the wild have not been studied.",
+    "conservation": "Listed as Vulnerable by the IUCN, Aubry's flapshell is one of the most frequently sold turtles in central African bushmeat markets, including those of Kinshasa and Brazzaville. Hunting with hooks, traps and nets is widespread and largely unregulated. Logging and mining also degrade its forest streams. It was added to CITES Appendix II in 2016, but enforcement is weak and population surveys are urgently needed.",
+    "weight": "Unknown; large adults probably 10–15+ kg",
+    "population": "Unknown",
+    "clutch": "~15–25 eggs reported (few data)",
+    "dietItems": [
+      "Fish",
+      "Frogs",
+      "Crustaceans",
+      "Aquatic insects"
+    ],
+    "habitats": [
+      "Slow rainforest rivers",
+      "Forest swamps",
+      "Flooded forest"
+    ],
+    "threats": [
+      "Bushmeat hunting",
+      "Fishing bycatch",
+      "Logging",
+      "Mining pollution"
+    ]
+  },
+  "cycloderma-frenatum": {
+    "appearance": "A large flapshell with a smooth, rounded olive to greenish-brown carapace reaching about 56 cm. The head is fairly broad, with wide, flat crushing surfaces inside the jaws. Juveniles have bold dark stripes on the head and neck (frenatum means bridled) and a pale-edged shell that darkens with age. Like Aubry's flapshell it has hinged femoral flaps but no plastral callosities.",
+    "behavior": "It lives in rivers, lakes and swamps of the Zambezi and Rovuma systems, including Lake Malawi. It spends much of its time buried in soft bottom sediment and forages on the lake and river bed for snails and freshwater mussels, which it crushes with its broad jaws. It is largely nocturnal and rarely basks. When disturbed it retreats into deep water or burrows into the mud.",
+    "reproduction": "Females come ashore to nest on sandy banks and shores. Clutches of roughly 15–25 eggs have been reported, and incubation is thought to be long. Age at maturity is unknown.",
+    "conservation": "The IUCN lists it as Endangered (assessed in 2016), up from Near Threatened in the 1990s. It is eaten locally and caught on fishing lines, and dam building on the Zambezi has changed flows and sandbank nesting areas. It was added to CITES Appendix II in 2016. Because it eats so many freshwater snails, including species that carry bilharzia, it may provide a valuable service to people living around its waters.",
+    "weight": "Up to ~14 kg (approx.)",
+    "population": "Unknown",
+    "clutch": "~15–25 eggs (few data)",
+    "dietItems": [
+      "Freshwater snails",
+      "Freshwater mussels",
+      "Aquatic insects",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lake Malawi shores",
+      "Swamps",
+      "Sandy nesting banks"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Fishing bycatch",
+      "Dam construction",
+      "Wetland degradation"
+    ]
+  },
+  "lissemys-punctata": {
+    "appearance": "A small to medium softshell with a domed, oval olive to brown carapace usually 20–30 cm long, rarely reaching about 37 cm. The head and limbs often carry yellow spots, especially in eastern populations. The plastron has large bony callosities and two hinged femoral flaps that close down over the hind legs, so it can shut itself in more completely than most softshells. The snout is short and the forelimbs bear three claws. Hatchlings have a scalloped edge and spotted shell.",
+    "behavior": "It is one of the most adaptable turtles of South Asia, living in ponds, canals, rice paddies, slow rivers and village tanks, often close to people. When water bodies dry up it buries itself in mud and aestivates for months, and it can travel overland to find new water. It is an opportunistic omnivore that forages on the bottom for snails, insects, frogs, fish, carrion and plants. When handled it withdraws completely and closes its flaps.",
+    "reproduction": "Females nest on land near water, laying roughly 2–16 brittle-shelled, spherical eggs and producing more than one clutch a year. Incubation commonly lasts several months, and hatchlings often emerge with the monsoon rains. Females mature at around 2–3 years in warm conditions.",
+    "conservation": "The IUCN lists the Indian flapshell as Vulnerable, a 2021 reassessment up from Least Concern. It is the most heavily traded freshwater turtle in India, with tonnes of live animals and meat smuggled to markets in eastern India and abroad, and it is listed on CITES Appendix II and protected under India's Wildlife (Protection) Act. Wildlife authorities regularly seize thousands of animals at a time. Its tolerance of farmland and urban ponds keeps it common in many places.",
+    "weight": "Up to ~4 kg (approx.)",
+    "population": "Unknown; common but heavily harvested",
+    "clutch": "2–16 eggs, 2–3 clutches per year",
+    "dietItems": [
+      "Snails",
+      "Insects",
+      "Frogs",
+      "Fish",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Ponds and village tanks",
+      "Irrigation canals",
+      "Rice paddies",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Illegal trade for meat",
+      "Collection for medicine",
+      "Wetland drainage",
+      "Pollution"
+    ]
+  },
+  "lissemys-ceylonensis": {
+    "appearance": "A small flapshell, usually 20–28 cm, with an olive to dark brown, oval carapace. It closely resembles the Indian flapshell but typically lacks the yellow head spots, giving it a plainer face. The plastron carries the hinged femoral flaps typical of Lissemys, which cover the hind limbs. It was recognised as a separate species in 2011 on genetic and morphological grounds.",
+    "behavior": "It is common in Sri Lanka's lowland ponds, marshes, slow streams and especially the ancient irrigation reservoirs known as tanks. During dry spells it burrows into mud and aestivates until the rains refill its pond. It is mostly active at night or in the early morning and feeds on aquatic invertebrates, frogs, small fish and plant matter. Animals often move between tanks and paddies through irrigation channels.",
+    "reproduction": "Few studies exist. Females nest in soil near water and are believed to lay small clutches of spherical eggs, probably several times a year as in the Indian flapshell. Incubation and age at maturity in the wild are not documented.",
+    "conservation": "Because it was split from the Indian flapshell only recently, the Sri Lankan flapshell received its own IUCN assessment in 2021, as Vulnerable. It is protected under Sri Lanka's Fauna and Flora Protection Ordinance and covered by the CITES Appendix II listing for Lissemys. It remains common in irrigated landscapes, but road traffic, pollution from agrochemicals and local consumption are local pressures. Keeping the island's old irrigation tanks healthy benefits it directly.",
+    "weight": "Up to ~2 kg (approx.)",
+    "population": "Unknown; locally common",
+    "clutch": "Small clutches; details unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Frogs",
+      "Small fish",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Irrigation tanks",
+      "Lowland ponds",
+      "Marshes",
+      "Slow streams",
+      "Rice paddies"
+    ],
+    "threats": [
+      "Road mortality",
+      "Agrochemical pollution",
+      "Local consumption",
+      "Wetland loss"
+    ]
+  },
+  "lissemys-scutata": {
+    "appearance": "A small flapshell with a dark olive to brown carapace up to about 27 cm and a pale plastron with hinged femoral flaps over the hind limbs. The head is usually plain, without the bright spots of some Indian flapshells. It is very similar to its relatives and is distinguished mainly by shell proportions, the plastral callosities and genetics. Juveniles are paler and slightly more patterned.",
+    "behavior": "Its wild ecology is very poorly documented. It is found in rivers, ponds and wetlands of Myanmar's dry zone and lowlands, and like other Lissemys it probably aestivates buried in mud when water dries up. It is an omnivore that feeds on invertebrates, small fish, frogs and plant matter.",
+    "reproduction": "Nesting has not been studied in the wild. It is presumed to lay small clutches of hard-shelled, spherical eggs in soil near water, as other flapshells do.",
+    "conservation": "The IUCN lists the Burmese flapshell as Least Concern (a 2021 reassessment; it was previously Data Deficient), even though it has been traded in large numbers to China for food and traditional medicine. It is listed on CITES Appendix II. Surveys of markets and wetlands in Myanmar are needed to know whether harvest is sustainable.",
+    "weight": "Unknown; probably under 2 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Frogs",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Dry-zone rivers",
+      "Ponds",
+      "Lowland wetlands"
+    ],
+    "threats": [
+      "Trade for food",
+      "Traditional medicine trade",
+      "Wetland loss"
+    ]
+  },
+  "amyda-cartilaginea": {
+    "appearance": "A large, flat softshell with an oval olive-brown to grey carapace that can reach about 80 cm, its front edge lined with a row of small blunt tubercles. The long neck ends in a head with a tubular, snorkel-like snout. Adults are fairly plain, often with fine yellow speckles, while juveniles show small yellow spots and dark-edged blotches. Males have longer, thicker tails than females. It can be told from Pelochelys giant softshells by its longer snout and the tubercles along the shell rim.",
+    "behavior": "It lives in rivers, swamps, lakes and canals across Sundaland and is mostly active at night. During the day it often lies buried in soft mud or sand in the shallows, reaching up with its long neck to breathe. It hunts fish, frogs, crustaceans and insects with a fast strike and also eats fallen fruit and seeds. When caught it bites hard and will not let go easily.",
+    "reproduction": "Females nest on riverbanks and lay several clutches a year, usually of about 5–30 spherical eggs. Incubation takes roughly 2–4 months depending on temperature. Age at maturity in the wild is unknown.",
+    "conservation": "Listed as Vulnerable by the IUCN (an assessment from 2000) and on CITES Appendix II since 2005, the Asiatic softshell is one of the most heavily traded wild turtles in the world. Indonesia sets annual export quotas for live animals and meat, much of it sent to China, and harvest from Sumatra and Borneo is intense. Large individuals are now rare in many areas. Better monitoring of quotas and protecting nesting banks are key conservation needs.",
+    "weight": "Up to ~35 kg",
+    "population": "Unknown; widespread but heavily harvested",
+    "clutch": "~5–30 eggs, several clutches per year",
+    "dietItems": [
+      "Fish",
+      "Frogs",
+      "Crustaceans",
+      "Insects",
+      "Fallen fruit",
+      "Seeds"
+    ],
+    "habitats": [
+      "Rivers",
+      "Swamps",
+      "Lakes",
+      "Canals and ponds"
+    ],
+    "threats": [
+      "Harvest for food trade",
+      "Export trade",
+      "Habitat loss",
+      "River pollution"
+    ]
+  },
+  "amyda-ornata": {
+    "appearance": "A large softshell with a flat, olive-brown carapace up to about 70 cm and a long, tubular snout. Young animals are often boldly patterned, with yellow spots and dark-edged ocelli (eyespots) on the shell and head, and many adults keep some of this ornamentation. Like the Asiatic softshell, it has a row of small tubercles along the front of the carapace. It was separated from Amyda cartilaginea in 2014 on genetic evidence, and the two can be hard to tell apart without knowing where an animal came from.",
+    "behavior": "It lives in rivers, floodplain lakes, swamps and rice paddies of mainland Southeast Asia, especially the Mekong and Chao Phraya basins. It is largely nocturnal and spends much of the day buried in soft bottom sediment. It ambushes fish, frogs and crustaceans with a fast neck strike and also eats molluscs and some plant matter.",
+    "reproduction": "Little has been published specifically for this species. It is believed to resemble the Asiatic softshell, nesting on riverbanks and laying several clutches of spherical eggs a year.",
+    "conservation": "The IUCN has not yet assessed the Indochinese softshell separately; its older assessment as part of the Asiatic softshell was Vulnerable. It is covered by the CITES Appendix II listing for Amyda and is widely harvested for food across the Mekong region, where wild turtles are sold in markets and to traders supplying China. Large individuals have become uncommon. Updated surveys are needed to judge its status.",
+    "weight": "Unknown; large adults probably 20–30 kg",
+    "population": "Unknown; heavily harvested",
+    "clutch": "Unknown; presumed several clutches per year",
+    "dietItems": [
+      "Fish",
+      "Frogs",
+      "Crustaceans",
+      "Molluscs",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Rivers",
+      "Floodplain lakes",
+      "Swamps",
+      "Rice paddies"
+    ],
+    "threats": [
+      "Harvest for food trade",
+      "Fishing bycatch",
+      "Habitat loss",
+      "Dams"
+    ]
+  },
+  "apalone-ferox": {
+    "appearance": "The largest softshell in North America, with a dark olive-brown to grey, oval carapace covered in leathery skin. A row of small, flattened bumps runs along the front edge of the shell. Juveniles are olive with dark spots and bright yellow-orange margins on the shell and stripes on the head, which fade with age. Females grow far larger than males, reaching about 60–67 cm compared with about 30 cm. It differs from the spiny softshell by its larger size, the bumps rather than spines on the shell rim, and its lack of pale lines on the snout.",
+    "behavior": "It is a common turtle of Florida's lakes, ponds, canals and slow rivers and is often seen basking on banks or floating at the surface, more openly than other softshells. It often buries itself in soft sand or mud in the shallows and extends its long neck to breathe. It eats fish, snails, frogs, crayfish, insects and sometimes waterbirds. It is famously aggressive when handled and can bite hard.",
+    "reproduction": "Females nest from spring into summer, digging nests in sandy soil and sometimes in alligator nest mounds. They lay clutches of about 4–38 eggs and can produce up to six or seven clutches a year, one of the highest outputs of any turtle. Incubation lasts roughly 60–70 days, and sex is determined genetically rather than by nest temperature, as in other softshells studied.",
+    "conservation": "The IUCN lists the Florida softshell as Least Concern. It remains common, but it is one of the turtles most heavily harvested for food markets, and Florida banned commercial wild harvest of freshwater turtles in 2009 to curb exports to Asia. The United States listed Apalone softshells on CITES Appendix III in 2016, and the genus moved to Appendix II in 2023. Road mortality of nesting females is an additional local threat.",
+    "weight": "Females up to ~40 kg (rare); males usually under 5 kg",
+    "population": "Unknown; common",
+    "clutch": "4–38 eggs, up to 6–7 clutches per year",
+    "dietItems": [
+      "Fish",
+      "Snails",
+      "Frogs",
+      "Crayfish",
+      "Insects",
+      "Waterbirds"
+    ],
+    "habitats": [
+      "Lakes and ponds",
+      "Canals",
+      "Marshes",
+      "Slow rivers"
+    ],
+    "threats": [
+      "Harvest for food trade",
+      "Road mortality",
+      "Habitat loss"
+    ]
+  },
+  "apalone-mutica": {
+    "appearance": "A sleek softshell with a smooth olive to brown carapace that lacks both the spines and bumps of its relatives. The shell is marked with small dark dots or dashes, more obvious in juveniles and males, while large females become mottled. The snout is long and tubular, with round nostrils lacking the ridge found in the spiny softshell. Females reach about 35 cm, while males stay under about 27 cm.",
+    "behavior": "It lives in large rivers with sandy bottoms and moderate to swift currents and is a powerful swimmer. It spends much of its time buried in shallow sand with only the snout reaching the surface, and it basks on open sandbars, sliding into the water at the slightest disturbance. It eats aquatic insects, crayfish, snails and small fish. In winter it hibernates buried in the riverbed.",
+    "reproduction": "Females nest from late spring to mid-summer on open sandbars and sandy banks, laying about 4–33 eggs, often in one or two clutches a year. Incubation takes around 60–90 days. As in other Apalone, sex is genetically determined, not set by nest temperature.",
+    "conservation": "The IUCN lists the smooth softshell as Least Concern, though some states consider it a species of concern. Channelisation, dams, dredging and sand mining destroy the sandbars it needs for nesting, and changes in water flow flood nests. Recreational use of sandbars can disturb nesting females. It is covered by the CITES listing of Apalone (Appendix III from 2016, Appendix II from 2023).",
+    "weight": "Females up to ~3 kg; males ~1 kg",
+    "population": "Unknown; locally common",
+    "clutch": "4–33 eggs, 1–2 clutches per year",
+    "dietItems": [
+      "Aquatic insects",
+      "Crayfish",
+      "Snails",
+      "Small fish"
+    ],
+    "habitats": [
+      "Large sandy rivers",
+      "Flowing streams",
+      "Sandbars"
+    ],
+    "threats": [
+      "Dams and channelisation",
+      "Sand dredging",
+      "Sandbar disturbance",
+      "Water pollution"
+    ]
+  },
+  "apalone-spinifera": {
+    "appearance": "A flat, round, olive to tan softshell named for the small cone-shaped spines along the front edge of its carapace. Males and juveniles have dark eyespots (ocelli) scattered over the shell, while adult females become blotched and much larger, reaching about 54 cm against about 22 cm in males. Each nostril has a small ridge projecting from the septum, and pale, dark-bordered stripes run along the side of the head. It is told from the smooth softshell by those nostril ridges and the spines on the shell rim.",
+    "behavior": "It lives in rivers, lakes, ponds and reservoirs with soft bottoms across a huge range from southern Canada to northern Mexico. It basks on logs and sandbars but is extremely wary and dives at the first sign of movement. It forages by probing the bottom for crayfish and insect larvae or ambushes prey while buried in sand. In northern winters it hibernates for months buried in mud under the water, taking up oxygen through its skin and the lining of its throat.",
+    "reproduction": "Mating takes place in spring, and females nest from late May to July on open sandy or gravelly banks, laying about 4–39 eggs (often around 15–20), sometimes twice a season. Incubation lasts about 55–80 days, and sex is fixed by chromosomes rather than nest temperature. Females mature at roughly 8–10 years in northern populations.",
+    "conservation": "The IUCN lists the spiny softshell as Least Concern overall, but some populations are in trouble. In Canada, where it survives mainly around Lake Erie, the St. Clair River and Lake Champlain, it is assessed as Endangered by COSEWIC and protected under the Species at Risk Act, and shoreline development and nest flooding are serious problems there. The black spiny softshell of Mexico's Cuatro Ciénegas basin (A. s. atra) is on CITES Appendix I, and other Apalone were listed on Appendix III by the US in 2016 and moved to Appendix II in 2023. Nest protection with cages and leaving nesting beaches undisturbed in summer help local populations.",
+    "weight": "Females up to ~11 kg; males under ~1.5 kg (approx.)",
+    "population": "Unknown; widespread and common in much of the US",
+    "clutch": "4–39 eggs, 1–2 clutches per season",
+    "dietItems": [
+      "Crayfish",
+      "Aquatic insects",
+      "Fish",
+      "Frogs",
+      "Snails"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Ponds and reservoirs",
+      "Sandbars"
+    ],
+    "threats": [
+      "Shoreline development",
+      "Nest flooding and predation",
+      "Fishing hooks",
+      "Water pollution",
+      "Human disturbance"
+    ]
+  },
+  "chitra-chitra": {
+    "appearance": "One of the largest freshwater turtles, with a very flat, broad carapace that can exceed 1 m in length. The olive to brown shell and skin are covered in a striking marbled pattern of pale and dark lines, which are especially intricate on the head and neck. The head is small and narrow with tiny eyes set close to the tip of the snout, and the neck is long and powerful. It is told from Cantor's giant softshell by this ornate pattern and the narrow head.",
+    "behavior": "It spends most of its life buried in the sandy beds of large, clear rivers with only its eyes and nostrils exposed. It is an ambush predator that waits motionless, sometimes for days, and then strikes with extraordinary speed at passing fish. It rarely leaves the water except to nest. Its stillness and burial make it very difficult to observe in the wild.",
+    "reproduction": "Females nest on riverside sandbanks during the dry season. Clutches are large, with reports of roughly 60–110 eggs, and incubation takes around two to three months. Age at maturity is unknown but probably late given its size.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I since 2013, the Asian narrow-headed softshell survives only in small, scattered populations in Thailand, Peninsular Malaysia and Java. Fishing hooks and nets, sand mining, dams and river pollution have all driven it toward extinction. Thailand's Department of Fisheries has bred it in captivity and released young into the Mae Klong river system, and nest protection with local communities has been tried. Stopping destructive sand extraction is essential for its survival.",
+    "weight": "100+ kg in large adults",
+    "population": "Unknown; very small and fragmented",
+    "clutch": "~60–110 eggs reported",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Large clear rivers",
+      "Sandy river beds",
+      "River sandbanks"
+    ],
+    "threats": [
+      "Fishing hooks and nets",
+      "Sand mining",
+      "Dams",
+      "River pollution",
+      "Collection for trade"
+    ]
+  },
+  "chitra-indica": {
+    "appearance": "A giant softshell of South Asia with a flat, round olive to grey carapace that can reach about 1 m or more. The shell and skin are covered in fine dark lines and vermiculations, often forming V-shaped marks on the head and neck. Its narrow head has very small eyes positioned near the tip of the snout. Its pattern is plainer and finer than the marbled Asian narrow-headed softshell, and it is told from Nilssonia softshells by its tiny, far-forward eyes.",
+    "behavior": "It lives in large, deep rivers with sandy bottoms, such as the Chambal, Ganges and Mahanadi, and spends most of its time buried under clear water. From this hiding place it ambushes fish, along with some crustaceans and molluscs. It is rarely seen except when it surfaces to breathe or is caught by fishermen. Adults are formidable and can inflict serious bites.",
+    "reproduction": "In the Chambal River, females nest on sandbanks mainly in late monsoon and early autumn, laying large clutches of roughly 65–190 small, spherical eggs. Incubation takes about two months. Age at maturity is unknown.",
+    "conservation": "The IUCN lists the Indian narrow-headed softshell as Endangered. It is protected under India's Wildlife (Protection) Act and listed on CITES Appendix II, but drowning on fishing lines and nets, dams that change river flows, sand mining of nesting banks and harvest for meat continue to reduce populations. The National Chambal Sanctuary, a protected stretch of river shared by three Indian states, holds one of its most important populations, where nests are protected and hatchlings released. Sustainable sand extraction rules would greatly help.",
+    "weight": "Large adults 100+ kg",
+    "population": "Unknown; declining across its range",
+    "clutch": "~65–190 eggs",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Large deep rivers",
+      "Sandy river beds",
+      "River sandbanks"
+    ],
+    "threats": [
+      "Fishing bycatch",
+      "Dams and water diversion",
+      "Sand mining",
+      "Harvest for meat",
+      "River pollution"
+    ]
+  },
+  "chitra-vandijki": {
+    "appearance": "A large narrow-headed softshell with a flat carapace up to about 1 m long. Its shell pattern is simpler than that of its relatives, with fewer and less complex pale lines and blotches. Like the other Chitra species, it has a small narrow head with eyes set near the tip of the snout and a long, muscular neck. It was described in 2003 by William McCord and Peter Pritchard.",
+    "behavior": "Its ecology is barely known. Like its relatives it is thought to spend most of its life buried in the sandy beds of large rivers such as the Ayeyarwady and Chindwin, ambushing fish with a lightning strike of the neck. It rarely comes ashore except to nest.",
+    "reproduction": "Females are believed to nest on riverside sandbanks during the dry season, as other Chitra do. Clutch size, incubation and age at maturity have not been documented in the wild.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I since 2013, the Burmese narrow-headed softshell is endemic to Myanmar. Fishermen catch it on hooks and nets, and adults and eggs are taken for food and for trade to China. Conservation groups working in Myanmar have begun surveys and community-based protection of nesting sandbanks. Its future depends on stopping the trade and safeguarding key river stretches.",
+    "weight": "Unknown; large adults likely 100+ kg",
+    "population": "Unknown; very small",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Large sandy rivers",
+      "River sandbanks"
+    ],
+    "threats": [
+      "Fishing hooks and nets",
+      "Egg collection",
+      "Trade to China",
+      "Sand mining"
+    ]
+  },
+  "dogania-subplana": {
+    "appearance": "A medium-sized softshell with a long, oval, rather flat carapace up to about 35 cm, olive to brown with fine dark speckles. Its head is very large for its body, and the jaws have broad crushing surfaces, especially in older animals, which become strongly megacephalic. Juveniles have a dark stripe down the centre of the back and two to three pairs of eyespots on the shell, markings that fade with age. The snout is short compared with many other softshells.",
+    "behavior": "Unlike most softshells, it prefers clear, rocky streams in forested hills and lowlands rather than muddy rivers. It often wedges itself beneath rocks or into crevices and is mostly active at night. It feeds largely on snails and crabs, cracking their shells with its powerful jaws, and also eats insects and other invertebrates. It bites readily when handled.",
+    "reproduction": "Very little is known about its breeding in the wild. Clutches are reported to be small, roughly 4–12 eggs, laid in sandy or gravelly stream banks. Incubation and age at maturity are undocumented.",
+    "conservation": "The IUCN lists the Malayan softshell as Least Concern, an assessment from 2021. It was added to CITES Appendix II in 2013 because of rising trade for food and pets. Deforestation, siltation of streams and dam construction degrade its clear-water habitat. Protecting forested watersheds protects this turtle along with many other stream species.",
+    "weight": "Up to ~4 kg (approx.)",
+    "population": "Unknown",
+    "clutch": "~4–12 eggs (few data)",
+    "dietItems": [
+      "Snails",
+      "Crabs",
+      "Insects",
+      "Aquatic invertebrates"
+    ],
+    "habitats": [
+      "Clear rocky streams",
+      "Forest rivers",
+      "Hill streams"
+    ],
+    "threats": [
+      "Harvest for food trade",
+      "Pet trade",
+      "Deforestation",
+      "Stream siltation"
+    ]
+  },
+  "nilssonia-formosa": {
+    "appearance": "A large softshell with an olive to brownish carapace reaching about 65 cm. Juveniles carry several large dark eyespots ringed in yellow on the carapace, which become less distinct with age, and the head is marked with yellow to orange spots and lines that many adults keep. The snout is moderately short and the plastron pale. It resembles the Indian peacock softshell but is restricted to Myanmar's rivers and differs in head and shell pattern and genetics.",
+    "behavior": "It lives in large rivers and their floodplain waters in the Ayeyarwady, Sittaung and Salween basins and is rarely seen in the wild. Like other Nilssonia it is mostly aquatic, spending long periods buried in soft sediment in the shallows. It forages for fish, molluscs and other animals and also scavenges carrion. Its detailed ecology, including seasonal movements and nesting sites, has not been studied.",
+    "reproduction": "Wild nesting is poorly documented. Females are thought to nest on riverbanks and sandbars in the dry season like other Nilssonia, and captive adults held in Myanmar have bred, producing young that are reared for release. Clutch size, incubation and age at maturity in the wild are unknown.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II since 2013, the Burmese peacock softshell has been heavily collected for food and for export to China. It is protected under Myanmar law. The Turtle Survival Alliance and Wildlife Conservation Society work with Myanmar's Forest Department to breed it in captivity and rear young for release. Its survival depends on reducing harvest in its few remaining river strongholds.",
+    "weight": "Unknown; large adults likely 15–25 kg",
+    "population": "Unknown; very rare in the wild",
+    "clutch": "Poorly documented",
+    "dietItems": [
+      "Fish",
+      "Molluscs",
+      "Aquatic invertebrates",
+      "Carrion"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Floodplain waters"
+    ],
+    "threats": [
+      "Harvest for food",
+      "Export trade",
+      "Fishing bycatch",
+      "Habitat degradation"
+    ]
+  },
+  "nilssonia-gangetica": {
+    "appearance": "A large softshell with a flat, olive to greenish carapace up to about 90 cm, often with faint yellow spots or lines. The head is olive green with distinctive dark longitudinal stripes running back from the snout, and the snout is moderately long. The plastron is pale grey to white. It can be told from the Indian peacock softshell by its striped rather than spotted head and lack of eyespots.",
+    "behavior": "It lives in the great rivers of northern South Asia, as well as lakes, reservoirs and canals, and is active by day and night. It basks on sandbanks and often buries itself in mud or sand in the shallows. It is an important scavenger, eating dead fish, carcasses and even cremation remains, and it also eats live fish, molluscs, insects and aquatic plants. It can be aggressive when handled and delivers a hard bite.",
+    "reproduction": "Females nest mainly during and after the monsoon, laying about 6–35 spherical eggs in sandy riverbanks. Incubation is long, and hatchlings may not emerge until many months later. Age at maturity is not well known.",
+    "conservation": "Listed as Endangered by the IUCN and on CITES Appendix I, the Indian softshell is protected under India's Wildlife (Protection) Act, yet it remains one of the most frequently smuggled turtles in South Asia, sold for meat and for calipee, the dried cartilage of the shell rim. Thousands are seized each year in raids in India and Bangladesh. Pollution of the Ganges and dam construction also harm it. In the 1980s and 1990s the Ganga Action Plan released captive-raised softshells to help clean the river, highlighting its role as a scavenger.",
+    "weight": "Large adults several tens of kg",
+    "population": "Unknown; declining",
+    "clutch": "6–35 eggs",
+    "dietItems": [
+      "Fish",
+      "Carrion",
+      "Molluscs",
+      "Insects",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Lakes",
+      "Reservoirs",
+      "Canals"
+    ],
+    "threats": [
+      "Illegal trade for meat",
+      "Calipee trade",
+      "River pollution",
+      "Dams",
+      "Fishing bycatch"
+    ]
+  },
+  "nilssonia-hurum": {
+    "appearance": "A large softshell with an olive to dark green carapace up to about 60 cm. Juveniles carry four to six large dark eyespots ringed in yellow on the carapace, like the eyes on a peacock's tail. These fade in adults, but the yellow to orange patches and spots on the head usually remain, especially behind the eyes. It is told from the Indian softshell by its spotted, not striped, head.",
+    "behavior": "It lives in rivers, streams, lakes and ponds of the Ganges and Brahmaputra basins, including temple ponds. It is mostly aquatic and often buries itself in muddy bottoms. It is an omnivore and scavenger that feeds on snails, fish, frogs, carrion and plant matter. It basks on banks and dives quickly when disturbed.",
+    "reproduction": "Females nest on sandy or muddy banks, mainly from late summer through autumn, laying clutches of about 20–30 eggs. Incubation is lengthy, and hatchlings often emerge in spring or early summer. Age at maturity is not documented.",
+    "conservation": "Listed as Endangered by the IUCN and on CITES Appendix I, the Indian peacock softshell is protected under India's Wildlife (Protection) Act but suffers intense illegal trade for meat and calipee. Large numbers are seized in smuggling raids in India and Bangladesh. Wetland drainage, pollution and fishing bycatch add to the pressure. Some temple ponds act as informal refuges where the turtles are revered.",
+    "weight": "Unknown; large adults probably 15–25 kg",
+    "population": "Unknown; declining",
+    "clutch": "~20–30 eggs",
+    "dietItems": [
+      "Snails",
+      "Fish",
+      "Frogs",
+      "Carrion",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Rivers",
+      "Streams",
+      "Lakes and ponds",
+      "Temple ponds"
+    ],
+    "threats": [
+      "Illegal trade for meat",
+      "Calipee trade",
+      "Wetland loss",
+      "Fishing bycatch",
+      "Pollution"
+    ]
+  },
+  "nilssonia-leithii": {
+    "appearance": "A large softshell with a grey-olive carapace up to about 63 cm. Juveniles have several dark, sometimes pale-ringed eyespots on the shell and dark-edged markings on the head, which fade with age. Adults are fairly plain grey to olive. It is the only Nilssonia found in peninsular India south of the Ganges basin.",
+    "behavior": "It lives in the rivers and reservoirs of the Deccan Plateau, including the Godavari, Krishna and Kaveri systems. It is mostly aquatic and buries itself in sandy or muddy bottoms. It feeds on fish, snails and other invertebrates and scavenges carrion. It is little studied and known mainly from fishermen's catches.",
+    "reproduction": "Almost nothing is documented about its breeding. Females are presumed to nest on riverbanks like other Nilssonia, but clutch size, incubation and maturity are unknown.",
+    "conservation": "The IUCN lists Leith's softshell as Critically Endangered after estimating steep declines over recent generations, driven mainly by illegal harvest for meat. It is protected under India's Wildlife (Protection) Act and listed on CITES Appendix I (moved up from Appendix II, with the change taking effect in 2023). Sand mining, dam construction and pollution in peninsular rivers add further pressure. Better enforcement against poaching and basic population surveys are urgently needed.",
+    "weight": "Unknown; large adults probably 15–20+ kg",
+    "population": "Unknown; steeply declining",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Snails",
+      "Aquatic invertebrates",
+      "Carrion"
+    ],
+    "habitats": [
+      "Deccan rivers",
+      "Reservoirs",
+      "Sandy river beds"
+    ],
+    "threats": [
+      "Illegal harvest for meat",
+      "Sand mining",
+      "Dams",
+      "River pollution",
+      "Fishing bycatch"
+    ]
+  },
+  "nilssonia-nigricans": {
+    "appearance": "A large softshell with a dark brown to almost black carapace up to about 90 cm. Juveniles have dark eyespots on the shell and yellow-orange markings on the head that fade with age, leaving adults very dark. The head is fairly broad with a short snout. It is closely related to the Indian peacock softshell and was once considered the same species.",
+    "behavior": "It lives in temple ponds, rivers and wetlands of the Brahmaputra basin. At shrine ponds such as the Bayazid Bostami shrine in Chittagong, the turtles crowd to the steps to take bread, bananas and meat from visitors. In the wild it is mostly aquatic and secretive, feeding on fish, invertebrates and carrion. Temple turtles are believed to live for many decades.",
+    "reproduction": "Females nest on pond banks or riverbanks, laying clutches of roughly 10–30 eggs. At temple ponds, eggs are now often collected and incubated in protected hatcheries. Age at maturity is not documented.",
+    "conservation": "The black softshell was listed as Extinct in the Wild by the IUCN in 2002, when it was thought to survive only in the pond of the Bayazid Bostami shrine. Wild animals were later found in rivers and temple ponds in Assam, and it is now listed as Critically Endangered and on CITES Appendix I. The Turtle Survival Alliance and local partners run hatcheries at temple ponds in Assam and release young turtles into the Brahmaputra. Temple communities who protect the turtles have been crucial to the species' survival.",
+    "weight": "Large adults several tens of kg",
+    "population": "Unknown; a few hundred known, many in temple ponds",
+    "clutch": "~10–30 eggs",
+    "dietItems": [
+      "Fish",
+      "Aquatic invertebrates",
+      "Carrion",
+      "Food offerings"
+    ],
+    "habitats": [
+      "Temple ponds",
+      "Rivers",
+      "Wetlands"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Wetland loss",
+      "Pollution",
+      "Inappropriate feeding"
+    ]
+  },
+  "palea-steindachneri": {
+    "appearance": "A medium-sized softshell with an olive to dark brown carapace up to about 45 cm. Its most distinctive feature is the clusters of fleshy, wart-like tubercles (wattles) on the back and sides of the neck, absent in all other softshells. Older adults develop a thick, rough-edged carapace with a raised ridge of tubercles along the front. The snout is long and pointed, and juveniles are dark with small black spots and often a pale yellow stripe behind the eye. The neck wattles separate it at once from the Chinese softshell, which shares much of its range.",
+    "behavior": "It lives in hill and lowland streams and rivers of southern China, Hainan and northern Vietnam, typically in clearer, rockier water than the Chinese softshell. It is largely aquatic and nocturnal, spending the day buried in sand or under debris. It eats fish, crustaceans, insects and molluscs and some plant matter. Introduced populations persist in streams and reservoirs on the Hawaiian island of Kauai and on Mauritius.",
+    "reproduction": "Few data exist from the wild. Females nest on sandy or muddy banks in late spring and summer, and clutches of roughly 3–28 eggs have been reported, mostly from captive and farmed animals. Incubation is around two months on farms, and age at maturity in the wild is not documented.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, the wattle-necked softshell has been heavily collected for food and traditional medicine in its native range, and wild animals are now rare in much of southern China and Vietnam. It is farmed commercially, but farming has not removed demand for wild-caught turtles, which fetch premium prices. Dams and stream pollution further reduce its habitat. The introduced populations in Hawaii and Mauritius are not considered a conservation substitute and may affect native freshwater life.",
+    "weight": "Up to ~10 kg (approx.)",
+    "population": "Unknown; rare in native range",
+    "clutch": "~3–28 eggs (few data)",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Insects",
+      "Molluscs",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Hill streams",
+      "Lowland rivers",
+      "Reservoirs (introduced range)"
+    ],
+    "threats": [
+      "Harvest for food",
+      "Traditional medicine trade",
+      "Dams",
+      "Stream pollution"
+    ]
+  },
+  "pelochelys-bibroni": {
+    "appearance": "A giant softshell with a very broad, flat, almost circular carapace up to about 1 m long, covered in olive-brown to grey leathery skin. The head is wide and blunt, with a very short snout and small eyes set close to its tip, quite unlike the long snorkel of Amyda. Adults are fairly plain, while juveniles show fine dark spotting and lines on the shell. It is separated from the northern New Guinea giant softshell by the island's central mountain chain, and the two are distinguished mainly by juvenile shell pattern and range.",
+    "behavior": "It lives in large rivers, estuaries and the tidal reaches of rivers in southern New Guinea and readily enters brackish water. Most of its life is spent buried in sand or mud with only its eyes and nostrils exposed, surfacing rarely to breathe. From this hiding place it ambushes fish, crustaceans and molluscs with a sudden lunge of its long neck. It comes ashore only to nest, and its broader ecology has hardly been studied.",
+    "reproduction": "Few data exist. Females are reported to nest on river sandbanks and estuarine beaches in the dry season, with clutches of roughly 20–30 spherical eggs. Incubation length and age at maturity are unknown.",
+    "conservation": "The IUCN lists the southern New Guinea giant softshell as Vulnerable, assessed in 2020. Local people hunt adults for meat and dig up eggs, and large animals have become scarcer near villages along rivers such as the Fly and Kikori. It is listed on CITES Appendix II along with all Pelochelys. Its remote range still offers some refuge, but population surveys are badly needed.",
+    "weight": "Unknown; large adults likely 50+ kg",
+    "population": "Unknown",
+    "clutch": "~20–30 eggs (few data)",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Large lowland rivers",
+      "Estuaries",
+      "Tidal river reaches",
+      "Sandbank nesting sites"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Egg collection",
+      "Fishing bycatch"
+    ]
+  },
+  "pelochelys-cantorii": {
+    "appearance": "One of the largest freshwater turtles alive, with a broad, smooth olive-green to brown carapace that can exceed 1 m and a total length up to about 2 m. The head is wide and frog-like, with small eyes set near the tip of a very short snout. Adults are plain, while hatchlings and juveniles are olive with fine dark spots and wavy lines. It is told from the narrow-headed Chitra softshells by its broad head and lack of a marbled pattern.",
+    "behavior": "It lives in slow inland rivers, estuaries and sometimes coastal waters across South and Southeast Asia. It is reported to spend about 95 percent of its life buried and motionless in sand or mud, rising to breathe only a couple of times a day. It ambushes fish, crabs, shrimp and molluscs with a lightning strike of the head and also eats some aquatic vegetation. It comes ashore only to nest and is rarely seen even where it still occurs.",
+    "reproduction": "On the Mekong in Cambodia, females nest on exposed sandbanks during the dry season, around February to May, laying roughly 20–30 eggs. Incubation takes about two months. Age at maturity is unknown.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, Cantor's giant softshell has vanished from much of its former range, and there are few recent records outside Cambodia. In 2007 a Conservation International team with Cambodia's Fisheries Administration rediscovered a population on a stretch of the Mekong near Kratie. Former turtle hunters are now paid to find and guard nests, and the programme has released thousands of hatchlings from a turtle centre at Sambor. Hunting, egg collection, fishing bycatch, dams and sand mining remain serious threats.",
+    "weight": "50–100+ kg",
+    "population": "Unknown; very small and fragmented",
+    "clutch": "~20–30 eggs",
+    "dietItems": [
+      "Fish",
+      "Crabs",
+      "Shrimp",
+      "Molluscs",
+      "Aquatic vegetation"
+    ],
+    "habitats": [
+      "Slow inland rivers",
+      "Estuaries",
+      "Coastal waters",
+      "River sandbanks"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Egg collection",
+      "Fishing bycatch",
+      "Dams",
+      "Sand mining"
+    ]
+  },
+  "pelochelys-signifera": {
+    "appearance": "A giant softshell with a broad, flat, rounded carapace likely approaching 1 m in large adults. Juveniles carry distinctive dark markings on the carapace, a pattern that gives the species its name signifera (bearing marks) and separates it from the southern New Guinea giant softshell. Like other Pelochelys it has a wide head with small eyes set near the tip of a very short snout. It was described by Robert Webb in 2002 from specimens collected north of New Guinea's central ranges.",
+    "behavior": "Almost nothing is known of its natural history. It lives in large lowland rivers, such as the Sepik and Mamberamo systems, and nearby coastal waters of northern New Guinea. It is presumed to behave like other giant softshells, spending most of its life buried in sand or mud and ambushing fish, crustaceans and molluscs.",
+    "reproduction": "Nesting has never been documented in the wild. It is presumed to lay eggs on river sandbanks like other giant softshells.",
+    "conservation": "The IUCN lists the northern New Guinea giant softshell as Vulnerable (assessed in 2018), but little population data exist. It is covered by the CITES Appendix II listing for all Pelochelys. Like its southern relative it is probably hunted for meat and its eggs collected by riverside communities, while logging and mining in northern New Guinea may degrade its rivers. Basic surveys are the first conservation need.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Large lowland rivers",
+      "Coastal waters"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Egg collection",
+      "Logging and mining runoff"
+    ]
+  },
+  "pelodiscus-sinensis": {
+    "appearance": "A small to medium softshell with a round, olive to grey-brown carapace usually 20–30 cm long, with rows of small tubercles in younger animals. The snout is long and pointed, and dark lines often radiate from the eyes across the head. Hatchlings and juveniles have a bright orange to red plastron with dark blotches and small dark spots on the carapace, colours that fade in adults. It is far smaller than Amyda or Palea, and lacks the neck wattles of the latter.",
+    "behavior": "It lives in rivers, lakes, ponds, canals and rice fields across East Asia and spends much of its time buried in soft mud or sand in the shallows with its snout raised to breathe. It hunts fish, crustaceans, molluscs and insects, and also eats some seeds. It is quick-tempered and bites readily. In the north of its range it hibernates through winter, and it is remarkable for excreting much of its urea by rinsing its mouth in water rather than through the kidneys.",
+    "reproduction": "Females nest on sandy banks from late spring through summer, laying about 8–30 eggs (often 15–28) in 2–5 clutches a year. Incubation takes roughly 40–80 days, and sex is fixed by ZZ/ZW chromosomes rather than nest temperature. Females mature at about 4–6 years in the wild, and much faster on heated farms.",
+    "conservation": "The IUCN lists the Chinese softshell as Vulnerable. It is the most farmed turtle on Earth, with hundreds of millions raised each year in China for food and traditional medicine, yet truly wild populations have declined through harvest, wetland loss and pollution. Escaped and released farm animals have established populations in Japan, Hawaii, Guam and elsewhere, and mixing of farm stock from different lineages blurs the genetic identity of wild populations. Protecting wild wetlands and stopping releases of farmed turtles are key conservation measures.",
+    "weight": "Up to ~2 kg (approx.)",
+    "population": "Unknown; wild populations declining",
+    "clutch": "8–30 eggs, 2–5 clutches per year",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Molluscs",
+      "Insects",
+      "Seeds"
+    ],
+    "habitats": [
+      "Rivers and lakes",
+      "Ponds",
+      "Canals",
+      "Rice fields"
+    ],
+    "threats": [
+      "Harvest for food",
+      "Wetland loss",
+      "Pollution",
+      "Genetic mixing with farm stock"
+    ]
+  },
+  "pelodiscus-maackii": {
+    "appearance": "The largest member of its genus, with a round, olive-grey to brownish carapace reaching about 30–35 cm. The snout is long and pointed, and the head is often marked with fine dark lines. Juveniles have a dark-spotted carapace and an orange-tinted plastron. It differs from the Chinese softshell in its larger size, genetics and far northern range.",
+    "behavior": "It lives in rivers, lakes and oxbows with soft bottoms in the Amur and Ussuri basins, around Lake Khanka, and in northeastern China and Korea. It hibernates for more than half the year buried in mud beneath ice-covered water and is active only from about May to September. In summer it basks on shores and shallows and spends much of its time buried in sand or silt. It hunts fish, crustaceans, insects and molluscs.",
+    "reproduction": "Females nest on sandy shores and banks in June and July, laying roughly 20–70 eggs, sometimes in two clutches a season. Incubation takes around 40–70 days depending on summer warmth. Age at maturity is not well documented.",
+    "conservation": "The IUCN has not assessed the Amur softshell separately. In Russia it is protected and listed in the national Red Data Book, and the population at Lake Khanka is monitored within the Khanka nature reserve. Collection of eggs and adults, including for sale across the border in China, is the main threat, along with disturbance of nesting beaches by tourists and floods that drown nests. Guarding nest beaches has been a focus of local protection.",
+    "weight": "Up to ~4 kg (approx.)",
+    "population": "Unknown",
+    "clutch": "~20–70 eggs, up to 2 clutches per season",
+    "dietItems": [
+      "Fish",
+      "Crustaceans",
+      "Insects",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Oxbow lakes",
+      "Sandy nesting shores"
+    ],
+    "threats": [
+      "Egg collection",
+      "Harvest for trade",
+      "Beach disturbance",
+      "Nest flooding"
+    ]
+  },
+  "pelodiscus-parviformis": {
+    "appearance": "A small softshell with a round olive to brownish carapace up to about 20 cm. It resembles a slim Chinese softshell but matures at a smaller size and differs in head and shell proportions. Juveniles have small dark spots on the carapace. It was described by Tang in 1997 from southern China.",
+    "behavior": "It lives in clear upland streams and rivers of southern China, including Hunan and Guangxi. Its wild ecology is poorly known, but it is presumed to be mostly aquatic, burying itself in sandy or gravelly beds and hunting aquatic insects, small fish, crustaceans and molluscs.",
+    "reproduction": "Nesting has not been documented in the wild. It is presumed to lay small clutches of eggs in sandy banks, as other Pelodiscus do.",
+    "conservation": "The IUCN has not assessed the lesser Chinese softshell, but it was added to CITES Appendix II in 2013 because of concern over trade. Collection for food is a major threat, and genetic studies show that farmed Chinese softshells released or escaped into its streams can interbreed with it. Surveys and genetic monitoring are needed to know how many pure populations remain.",
+    "weight": "Unknown; probably under 1 kg",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic insects",
+      "Small fish",
+      "Crustaceans",
+      "Molluscs"
+    ],
+    "habitats": [
+      "Clear upland streams",
+      "Hill rivers"
+    ],
+    "threats": [
+      "Collection for food",
+      "Hybridisation with farm stock",
+      "Stream degradation"
+    ]
+  },
+  "pelodiscus-axenaria": {
+    "appearance": "One of the smallest softshells, with a round olive to brown carapace roughly 10–15 cm long and a short, pointed snout. Adults keep a rather juvenile look, which led some experts to suspect it was simply a young Chinese softshell. It was described from Hunan Province in 1991 by Zhou, Zhang and Fang.",
+    "behavior": "Almost nothing is known of its life in the wild. It has been recorded from small hill streams and rivers in Hunan, Guangxi, Guangdong and Jiangxi, where it presumably buries itself in the stream bed and feeds on small invertebrates and fish.",
+    "reproduction": "Nesting has never been documented in the wild. It is presumed to lay small clutches of spherical eggs in sandy stream banks, as other Pelodiscus do, but clutch size, incubation and maturity are unknown.",
+    "conservation": "The IUCN has not formally assessed the Hunan softshell; the specialist group’s provisional assessment is Data Deficient. It was added to CITES Appendix II in 2013. Genetic studies have supported it as a distinct species, but almost no information exists on its numbers in the wild. Collection for food and the spread of farmed Chinese softshells into its streams are likely threats.",
+    "weight": "Unknown; probably under 500 g",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Small invertebrates",
+      "Small fish"
+    ],
+    "habitats": [
+      "Small hill streams",
+      "Upland rivers"
+    ],
+    "threats": [
+      "Collection for food",
+      "Hybridisation with farm stock",
+      "Habitat loss"
+    ]
+  },
+  "pelodiscus-variegatus": {
+    "appearance": "A small to medium softshell with an olive to brownish carapace roughly 20 cm long and the typical pointed Pelodiscus snout. Its name refers to the bold, variegated dark blotches on the plastron, which are larger and more extensive than in related species. It was described in 2019 by Farkas, Ziegler, Pham, Ong and Fritz after combined genetic and morphological study.",
+    "behavior": "Its ecology in the wild is largely unstudied. It lives in streams, rivers and wetlands of Hainan Island and central and northern Vietnam and is presumed to feed on invertebrates, small fish and crustaceans like its relatives.",
+    "reproduction": "Nesting has not been documented in the wild. Like other Pelodiscus it presumably lays clutches of spherical eggs in sandy banks during the warm season, with sex fixed by chromosomes, but no species-specific data exist.",
+    "conservation": "The IUCN has not yet assessed the variegated softshell. Wild Pelodiscus in Vietnam and Hainan are collected for food and the turtle trade, and widespread farming of Chinese softshells there risks escapes and genetic mixing. Surveys are needed to understand its distribution and status.",
+    "weight": "Unknown",
+    "population": "Unknown",
+    "clutch": "Unknown",
+    "dietItems": [
+      "Aquatic invertebrates",
+      "Small fish",
+      "Crustaceans"
+    ],
+    "habitats": [
+      "Streams",
+      "Rivers",
+      "Wetlands"
+    ],
+    "threats": [
+      "Collection for food",
+      "Genetic mixing with farm stock",
+      "Habitat loss"
+    ]
+  },
+  "rafetus-euphraticus": {
+    "appearance": "A medium-large softshell with a smooth, oval olive-green to grey-brown carapace reaching about 70 cm. Hatchlings and juveniles are sprinkled with small white or cream spots, which fade with age. The head is relatively small, with a short snout and a pale underside. It is the only softshell in the Tigris and Euphrates basins, so it is unlikely to be confused with any other turtle there.",
+    "behavior": "It lives in rivers, irrigation canals and marshes in hot, dry country, from southeastern Turkey through Syria and Iraq to Iran's Khuzestan. It basks on muddy banks and often buries itself in soft sediment in the shallows. It is an omnivore that eats fish, frogs, insects, carrion and plant matter. It is generally shy, but can bite hard when handled.",
+    "reproduction": "Females nest on riverside sandbanks and soft banks in early summer, roughly May to June in Turkey. Clutches of about 20–40 spherical eggs have been reported, and hatchlings emerge after about two months. Age at maturity is not documented.",
+    "conservation": "Listed as Endangered by the IUCN, the Euphrates softshell has lost much of its habitat to large dams such as Turkey's Atatürk and Ilısu dams, which flood nesting banks and alter river flows. The drainage of Iraq's Mesopotamian marshes in the 1990s and recent droughts further reduced its range. It was added to CITES Appendix II in 2016, and fishermen sometimes kill it because it damages nets. Conflict in Syria and Iraq has made monitoring and protection very difficult.",
+    "weight": "Unknown; large adults probably 15–25 kg",
+    "population": "Unknown; declining",
+    "clutch": "~20–40 eggs (few data)",
+    "dietItems": [
+      "Fish",
+      "Frogs",
+      "Insects",
+      "Carrion",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Desert rivers",
+      "Irrigation canals",
+      "Marshes",
+      "Riverside sandbanks"
+    ],
+    "threats": [
+      "Dams",
+      "Water extraction and drought",
+      "Pollution",
+      "Killing by fishermen",
+      "Marsh drainage"
+    ]
+  },
+  "rafetus-swinhoei": {
+    "appearance": "A gigantic softshell with a broad, smooth, grey to olive carapace that can exceed 1 m, and one of the largest freshwater turtles known; the Hoan Kiem Lake individual reportedly weighed about 160 kg. The head is deep and massive, with a short, pig-like snout and small eyes. Old animals are dull grey-brown with faint pale mottling on the head and shell. Its large head and very broad, rounded shell distinguish it from Pelochelys and Chitra.",
+    "behavior": "It once lived in large rivers and lakes of the lower Yangtze region and the Red River basin of China and Vietnam. Like other big softshells it spends long periods resting on the bottom or buried in mud and surfaces only occasionally to breathe. It feeds on fish, crabs, snails and frogs and also eats some plant matter. In Hoan Kiem Lake, the last resident turtle would occasionally surface or bask on a small island in view of crowds of onlookers.",
+    "reproduction": "Wild nesting was almost never recorded before the species collapsed. The Suzhou Zoo female, kept in China from 2008, laid clutches of dozens of eggs most years, but none hatched despite repeated natural pairing and artificial insemination attempts.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, the Yangtze giant softshell is one of the rarest animals on Earth, destroyed by hunting, dam building, pollution and the loss of its large-river habitat. The Suzhou Zoo female, long thought to be the last, died in April 2019 shortly after an artificial insemination attempt, and the revered Hoan Kiem Lake turtle in Hanoi died in 2016. A wild turtle captured in Vietnam's Dong Mo Lake in 2020 was confirmed to be female, raising hopes, but she was found dead in April 2023 and is now regarded as the last known female. Only two or three individuals are now known, including an old male at Suzhou Zoo, none of them known to be female, and surveys continue for any survivors.",
+    "weight": "100–170+ kg",
+    "population": "Only 2–3 known individuals",
+    "clutch": "Dozens of eggs (captive female; all infertile)",
+    "dietItems": [
+      "Fish",
+      "Crabs",
+      "Snails",
+      "Frogs",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Large rivers",
+      "Lakes",
+      "Reservoirs"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Dams",
+      "Habitat loss",
+      "Pollution",
+      "No breeding pair"
+    ]
+  },
+  "trionyx-triunguis": {
+    "appearance": "A big softshell with a flat, oval olive to brown carapace up to about 95 cm, usually sprinkled with small pale spots. The head is relatively large with a short, tubular snout and pale markings behind the eyes. Each limb has three claws, the trait behind the name triunguis. Hatchlings are greenish with white or yellow spots and pale-edged shells.",
+    "behavior": "It lives in rivers, lakes, lagoons and estuaries over much of sub-Saharan Africa and the Nile, and is one of very few softshells that regularly swims into brackish water and the open sea. It spends much of its time buried in soft sediment and also basks on banks. It eats fish, molluscs, crustaceans and carrion, plus fallen fruit. In Israel's Alexander River it has become a tourist attraction, gathering below a bridge where visitors watch it feed.",
+    "reproduction": "In Turkey, females nest from May to August on sandy beaches and riverbanks, laying about 25–80 eggs, several times a season; African clutches can exceed 100. Incubation takes about 60–80 days. Age at maturity is not well documented.",
+    "conservation": "Listed as Vulnerable by the IUCN and on CITES Appendix II since 2016, the African softshell is still widespread but is heavily harvested for meat and is caught as bycatch across Africa. The isolated Mediterranean population, which nests at a few sites in southwestern Turkey such as Dalyan and Dalaman and survives in Israel and Lebanon, is assessed as Critically Endangered on its own and probably numbers fewer than 1,000 adults. Coastal development, river pollution and beach disturbance threaten its nesting sites. Turkish and Israeli conservation projects protect nests and monitor these small populations.",
+    "weight": "40+ kg",
+    "population": "Unknown in Africa; Mediterranean population probably under 1,000 adults",
+    "clutch": "~25–80 eggs, several clutches per season",
+    "dietItems": [
+      "Fish",
+      "Molluscs",
+      "Crustaceans",
+      "Carrion",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Rivers",
+      "Lakes",
+      "Lagoons",
+      "Estuaries",
+      "Nearshore sea"
+    ],
+    "threats": [
+      "Harvest for meat",
+      "Fishing bycatch",
+      "Coastal development",
+      "River pollution",
+      "Beach disturbance"
+    ]
+  }
+}

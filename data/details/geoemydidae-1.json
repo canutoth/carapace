@@ -1,0 +1,1218 @@
+{
+  "batagur-affinis": {
+    "appearance": "A massive, smooth-shelled river terrapin with a broad, domed carapace up to about 60 cm long that is olive-grey to dark brown in adults. The head is relatively small with a pointed, slightly upturned snout, and the webbed feet are large and paddle-like for swimming against tidal currents. Outside the breeding season both sexes are drab grey-olive, but breeding males turn almost black on the head and neck while the iris becomes pale cream, giving them a startling staring look. It was split from the northern river terrapin (Batagur baska) in the late 2000s; the two are best told apart by range and DNA, as both have four claws on each front foot.",
+    "behavior": "It lives in the brackish, tidal reaches of large rivers, moving with the tides to feed among mangroves and on riverbanks, and basks on mudflats and logs. Adults are strong swimmers that may travel many kilometres upstream or downstream to reach traditional nesting sandbanks. It feeds largely on fallen mangrove fruits, leaves and riverside vegetation, supplemented with clams and other molluscs. Like other Batagur it is wary and quickly slips into the water when disturbed.",
+    "reproduction": "Females haul out at night on riverine sandbanks during the dry season, from about December to March in Peninsular Malaysia, often nesting in groups at the same sites year after year. Clutches average around 25 eggs (roughly 10–35), and a female may lay more than once per season. Eggs incubate for about 70–100 days, and nest temperature determines hatchling sex. Maturity is thought to take well over a decade.",
+    "conservation": "The IUCN lists it as Critically Endangered, meaning it faces an extremely high risk of extinction in the wild, and it is on CITES Appendix I, banning commercial international trade. Centuries of egg collection, sand mining that destroys nesting banks, drowning in gill nets and loss of mangroves have reduced it to a few small populations. In Cambodia, a remnant population rediscovered on the Sre Ambel River in 2000 is guarded by local nest-protectors and supported by a captive breeding centre run by the Fisheries Administration and the Wildlife Conservation Society. In Malaysia, hatcheries on rivers such as the Perak, Kedah and Terengganu rear and release thousands of hatchlings, but nesting females remain scarce.",
+    "weight": "Up to ~30 kg (females largest)",
+    "population": "A few hundred adults at most; Cambodian wild population tiny",
+    "clutch": "~10–35 eggs (average ~25), sometimes 2 clutches per season",
+    "dietItems": [
+      "Mangrove fruits",
+      "Mangrove leaves",
+      "Riverside plants",
+      "Clams",
+      "Snails"
+    ],
+    "habitats": [
+      "Tidal rivers",
+      "Estuaries",
+      "Mangrove channels",
+      "River sandbanks (nesting)"
+    ],
+    "threats": [
+      "Egg collection",
+      "Sand mining",
+      "Gill-net drowning",
+      "Mangrove clearance",
+      "Dams and river engineering",
+      "Hunting for meat"
+    ]
+  },
+  "batagur-baska": {
+    "appearance": "A large, heavy-bodied river terrapin with a smooth, domed carapace up to about 60 cm long, olive-brown to grey in colour, and a pale yellowish plastron. The snout is pointed and slightly upturned, and the webbed limbs are broad and powerful. It has only four claws on each front foot, as does the otherwise similar southern river terrapin, so the two are best told apart by range or DNA. In the breeding season males transform, with the head and neck turning glossy black and the neck and forelimbs flushing crimson, while the iris becomes pale.",
+    "behavior": "It inhabits tidal creeks, estuaries and the lower reaches of large rivers, tolerating brackish water and moving with the tides to feed. Adults are omnivorous, browsing aquatic plants and fallen fruits and also taking molluscs, crustaceans and fish. In the dry season breeding adults migrate considerable distances downstream to coastal sandbanks and beaches to nest. Wild animals are extremely shy, and almost nothing is known of their behaviour away from nesting sites.",
+    "reproduction": "Mating takes place in the water during the cool season, after which females nest on sandy banks and coastal beaches roughly from December to March. Clutches typically contain 10–35 large, elongated eggs, and a female may lay up to three clutches in a season. In captive programmes eggs hatch after about 60–70 days, and sex is determined by incubation temperature. Age at maturity in the wild is unknown but likely well over a decade.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix I, the northern river terrapin is among the rarest turtles on Earth. Egg collecting, hunting for meat, loss of nesting beaches and drowning in fishing nets wiped out most wild populations, and for years the species was thought lost from India. Its survival now rests largely on captive breeding at the Sajnekhali centre in India's Sundarbans Tiger Reserve and at the Bhawal National Park and Karamjal facilities in Bangladesh, the latter supported by the Turtle Survival Alliance and partners, which have bred and begun releasing hundreds of young. Protecting the few remaining nesting beaches and keeping nets away from estuaries are vital.",
+    "weight": "18–30 kg",
+    "population": "Very few wild adults (~100 mature estimated); hundreds in captive programmes",
+    "clutch": "10–35 eggs, up to 3 clutches per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Fallen fruits",
+      "Mangrove leaves",
+      "Molluscs",
+      "Crustaceans",
+      "Fish"
+    ],
+    "habitats": [
+      "Estuaries",
+      "Tidal mangrove creeks",
+      "Large rivers",
+      "Coastal sandbanks (nesting)"
+    ],
+    "threats": [
+      "Egg collection",
+      "Hunting for meat",
+      "Fishing-net drowning",
+      "Loss of nesting beaches",
+      "Sand mining",
+      "Pollution"
+    ]
+  },
+  "batagur-borneoensis": {
+    "appearance": "A large estuarine turtle with a smooth, low carapace; females reach about 60 cm, while males are much smaller at roughly 40 cm. Outside the breeding season both sexes are grey-brown with three faint dark stripes along the shell and a grey head marked with a reddish-orange stripe between the eyes. Breeding males undergo one of the most spectacular colour changes of any reptile: the head turns almost pure white with a vivid red stripe running from the snout between the eyes, and the shell pales to cream with three bold black stripes. Its broad, webbed feet and pointed snout mark it as a member of the river-terrapin genus Batagur.",
+    "behavior": "It lives in the lower, tidal reaches of rivers lined by mangroves, swimming with the tides to feed. It is largely herbivorous, favouring the leaves and fruits of mangrove trees, especially Sonneratia, as well as other bankside vegetation. Females undertake journeys of many kilometres downstream and out to the coast to nest on ocean beaches, an unusual habit for a freshwater turtle. Males remain in the rivers, where they display their bright breeding colours from about October to January.",
+    "reproduction": "Females nest at night on sandy sea beaches near river mouths, mainly between June and August in Peninsular Malaysia, sometimes alongside nesting sea turtles. A clutch usually holds about 10–25 eggs, and a female may lay up to three times in a season. Incubation lasts roughly 70–90 days, and sex is determined by nest temperature. Females are thought to need 15–20 years or more to mature.",
+    "conservation": "The IUCN lists the painted terrapin as Critically Endangered, and international trade is regulated under CITES Appendix II. Eggs have been harvested for generations on nesting beaches, and the species also suffers from mangrove loss, coastal development, sand mining and drowning in fishing nets. In Terengganu, Malaysia, the Turtle Conservation Society of Malaysia and partners buy back eggs, run beach hatcheries at Setiu and release hatchlings, alongside education work with local communities. Supporting mangrove protection and refusing turtle eggs on sale both make a direct difference.",
+    "weight": "Females ~15–25 kg; males much lighter",
+    "population": "Unknown; probably a few thousand adults at most, declining",
+    "clutch": "~10–25 eggs, up to 3 clutches per season",
+    "dietItems": [
+      "Mangrove leaves",
+      "Mangrove fruits",
+      "Sonneratia fruit",
+      "Riverside plants"
+    ],
+    "habitats": [
+      "Mangrove estuaries",
+      "Tidal rivers",
+      "Sandy sea beaches (nesting)"
+    ],
+    "threats": [
+      "Egg harvest",
+      "Mangrove loss",
+      "Coastal development",
+      "Fishing-net drowning",
+      "Sand mining"
+    ]
+  },
+  "batagur-dhongoka": {
+    "appearance": "A large river turtle with a high, roof-shaped carapace bearing a distinct central keel; females reach about 48 cm, while males are much smaller at around 26 cm. The olive-brown to grey shell carries three dark longitudinal stripes, one along the keel and one on each side, which give the species its name. The head is olive with a yellowish stripe from the eye towards the neck, and the snout is pointed and slightly projecting. It differs from the red-crowned roofed turtle by its striped shell and the lack of bright red head colours in males.",
+    "behavior": "It prefers deep, flowing stretches of large rivers, where it feeds and shelters in the main channel and basks on sandbanks and rocks. It is omnivorous, eating aquatic plants as well as molluscs, fish and carrion. Before the nesting season, females make long upstream or downstream journeys of tens of kilometres to reach favoured sandbars, as shown by radio-tracking in the Chambal River. It is wary and dives at the first sign of danger.",
+    "reproduction": "Nesting takes place on exposed riverine sandbars in the dry season, mainly March and April along the Chambal, often with many females using the same banks. Clutches typically contain about 20–35 eggs, laid at night in a nest dug in the sand. Eggs hatch after roughly 60–80 days, coinciding with the onset of the monsoon floods. Sex is believed to be temperature-dependent, as in other Batagur.",
+    "conservation": "The IUCN lists the three-striped roofed turtle as Critically Endangered, and it is protected under India's Wildlife (Protection) Act and listed on CITES Appendix II. Dams and barrages fragment its rivers and flood or strand nesting sandbars, while sand mining, egg collection, fishing nets and pollution have caused steep declines across the Ganges system. Its stronghold is the National Chambal Sanctuary, where the Turtle Survival Alliance India programme protects nests in riverside hatcheries and releases thousands of hatchlings each year. Keeping water flowing in rivers and controlling sand mining are key to its recovery.",
+    "weight": "Females ~10–15 kg (est.); males much lighter",
+    "population": "Unknown; largest population in the Chambal River",
+    "clutch": "~20–35 eggs, usually 1 clutch per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Molluscs",
+      "Fish",
+      "Carrion"
+    ],
+    "habitats": [
+      "Large flowing rivers",
+      "Deep river pools",
+      "River sandbanks"
+    ],
+    "threats": [
+      "Dams and barrages",
+      "Sand mining",
+      "Egg collection",
+      "Fishing-net drowning",
+      "Water pollution",
+      "Hunting for meat"
+    ]
+  },
+  "batagur-kachuga": {
+    "appearance": "A large roofed river turtle with an elongated, keeled carapace that is olive-brown to grey; females reach about 56 cm and 25 kg, while males are only around half that length. Females and non-breeding males have dull olive heads. In the breeding season males become dazzling: the top of the head turns crimson, yellow and red markings appear on the sides, and bold red, yellow and blue-black bands run along the neck. The snout is pointed and the jaws have serrated edges suited to a mostly plant diet.",
+    "behavior": "It lives in deep, clear, flowing rivers, where adults feed on aquatic plants and spend long periods basking in groups on sandbanks during the cool winter months. Because it depends on deep, permanent water, it disappears from stretches where dams or irrigation reduce the flow. Males display their breeding colours from roughly February to April. It is shy and quickly slides off sandbanks when boats or people approach.",
+    "reproduction": "Females nest on high, sandy riverbanks of the Chambal in March and April, frequently in loose groups on the same banks used by other turtles and gharials. Clutches contain around 11–30 eggs, and hatchlings emerge after about 60–70 days, just before or at the start of the monsoon. Sex is determined by nest temperature. Age at maturity is unknown in the wild but is likely more than a decade.",
+    "conservation": "The IUCN lists the red-crowned roofed turtle as Critically Endangered; it is legally protected in India and listed on CITES Appendix I (moved up from Appendix II in 2023). Once found across the Ganges basin, it has vanished from most of its range because of dams, water extraction, pollution, sand mining, drowning in nets and egg collection, and the Chambal population is thought to hold only a few hundred nesting females. The Turtle Survival Alliance India programme protects nests in hatcheries along the National Chambal Sanctuary and has released thousands of head-started young. Safeguarding river flow in the Chambal is critical, because so much of the species depends on this single river.",
+    "weight": "Females up to ~25 kg; males much lighter",
+    "population": "Probably fewer than 500 nesting females, mostly in the Chambal",
+    "clutch": "~11–30 eggs, 1 clutch per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Water weeds",
+      "Riverside grasses",
+      "Fallen fruits"
+    ],
+    "habitats": [
+      "Deep flowing rivers",
+      "Clear river pools",
+      "River sandbanks"
+    ],
+    "threats": [
+      "Dams and water extraction",
+      "Sand mining",
+      "Water pollution",
+      "Fishing-net drowning",
+      "Egg collection"
+    ]
+  },
+  "batagur-trivittata": {
+    "appearance": "A large river turtle with a smooth, moderately domed carapace; females reach about 58 cm, while males are markedly smaller. Females and juveniles are plain olive-grey to brown, sometimes with three faint dark stripes along the shell that give the species its scientific name. Breeding males become strikingly coloured, with a bright lime-green to yellow head marked by a black patch on the crown, and the shell turning bronze with three bold black stripes. The broad, fully webbed feet and pointed snout are typical of the genus Batagur.",
+    "behavior": "It lives in the main channels of large rivers, feeding mostly on aquatic plants and riverside vegetation, with occasional molluscs and fish. Adults bask on sandbanks and move along the river with seasonal changes in water level. Females gather at a handful of traditional nesting sandbanks in the dry season. Much of what is known about its behaviour comes from captive and head-started animals, because so few wild individuals remain.",
+    "reproduction": "Females nest on exposed sandbanks during the dry season, from about February to April, laying clutches of roughly 20–30 eggs. In captivity eggs hatch after about 60–70 days, and nest temperature is thought to influence hatchling sex. Age at maturity in the wild is unknown, but captive-raised females have bred in their teens.",
+    "conservation": "Listed as Critically Endangered by the IUCN, this Myanmar endemic was feared extinct until it was rediscovered in the early 2000s, when surveys found only a handful of nesting females on the upper Chindwin. The Wildlife Conservation Society, the Turtle Survival Alliance and Myanmar's Forest Department responded with nest protection, captive breeding and head-starting at sites including Mandalay's Yadanabon Zoo and Lawkananda Wildlife Sanctuary in Bagan, raising hundreds and eventually more than a thousand young. Released head-started animals are being monitored in the Chindwin. Sand mining, gold mining, fishing nets, dams and egg collection remain serious threats.",
+    "weight": "Females ~15–25 kg (est.); males lighter",
+    "population": "Very few wild adults; 1,000+ in assurance and head-start programmes",
+    "clutch": "~20–30 eggs, 1 clutch per season",
+    "dietItems": [
+      "Aquatic plants",
+      "Riverside vegetation",
+      "Molluscs",
+      "Fish"
+    ],
+    "habitats": [
+      "Large rivers",
+      "River sandbanks",
+      "Floodplain channels"
+    ],
+    "threats": [
+      "Egg collection",
+      "Sand and gold mining",
+      "Fishing-net drowning",
+      "Dams",
+      "Hunting for meat"
+    ]
+  },
+  "cuora-amboinensis": {
+    "appearance": "A medium-sized box turtle with a smooth, dark olive-brown to black carapace up to about 20–25 cm long, ranging from low and flat in western populations to high and domed in the east. The head is dark olive on top with three bright yellow stripes along each side, and the plastron is pale yellow with a black blotch on each scute. A well-developed hinge across the plastron allows the turtle to close both front and rear lobes tightly against the carapace. Four subspecies are generally recognised, differing mainly in shell height and plastron markings.",
+    "behavior": "It is semi-aquatic and mostly active by day, especially in the morning and after rain. Juveniles stay mainly in the water, while adults often wander through damp grassland, gardens and rice paddies near ponds and marshes. It is an opportunistic omnivore, eating plants, fruit, fungi, worms, snails and insects. When threatened it withdraws and closes its hinged shell completely, and it adapts well to farmland and disturbed habitats.",
+    "reproduction": "Courtship occurs in the water, with the male sniffing and mounting the female. Females lay small clutches of usually 2 (range 1–4) large, elongated, brittle-shelled eggs, and may produce several clutches a year. Incubation takes about 70–85 days. Maturity is reached at roughly 5–8 years.",
+    "conservation": "The IUCN assessed the Southeast Asian box turtle as Endangered in 2020, after decades of enormous harvests, and it is listed on CITES Appendix II. Millions were exported from Indonesia and elsewhere for food, traditional medicine and the pet trade, and wild populations have collapsed in many regions. Indonesia now sets export quotas, and enforcement efforts target illegal smuggling routes. Because it lives close to people, protecting wetlands and paddies and not buying wild-caught animals are the most effective ways to help.",
+    "weight": "~0.8–1.5 kg",
+    "population": "Unknown; widespread but declining sharply",
+    "clutch": "1–4 eggs (usually 2), several clutches per year",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Fungi",
+      "Worms",
+      "Snails",
+      "Insects"
+    ],
+    "habitats": [
+      "Ponds and marshes",
+      "Rice paddies",
+      "Slow streams",
+      "Damp grassland"
+    ],
+    "threats": [
+      "Food trade",
+      "Pet trade",
+      "Traditional medicine trade",
+      "Wetland drainage"
+    ]
+  },
+  "cuora-aurocapitata": {
+    "appearance": "A small, rather flat box turtle with a carapace up to about 16 cm long, chestnut to dark brown in colour, sometimes with a faint light keel. Its most striking feature is the head, which is a brilliant golden yellow outlined and divided by fine black lines. The plastron is largely black with a yellow rim, and a strong hinge lets the shell close completely. It resembles Pan's box turtle but has a much brighter, more boldly marked yellow head.",
+    "behavior": "It lives in slow-flowing, clear streams and small ponds in forested hills, spending much of its time in shallow water but often resting on banks. It is mainly carnivorous, eating insects, worms, snails and small fish, with occasional fruit. During cold winters it hibernates, usually in burrows or under rocks and leaf litter near water. Wild individuals are secretive and seldom seen.",
+    "reproduction": "Mating takes place mainly in spring and autumn. Females lay small clutches of about 1–4 eggs in summer, and eggs hatch after roughly 70–90 days. In captivity females mature in about 8–10 years.",
+    "conservation": "The golden-headed box turtle is listed as Critically Endangered by the IUCN and is on CITES Appendix II, like most Cuora species. Described only in 1988 from southern Anhui, it was almost immediately targeted by collectors, and prices for adults soared, driving intense poaching across its tiny range. Habitat loss from tea plantations, dams and development further threatens the few remaining wild populations. Captive breeding by zoos and private breeders, along with stronger protection under Chinese wildlife law, are its main safeguards.",
+    "weight": "~300–500 g",
+    "population": "Very small; possibly a few hundred wild individuals",
+    "clutch": "1–4 eggs per clutch",
+    "dietItems": [
+      "Insects",
+      "Earthworms",
+      "Snails",
+      "Small fish",
+      "Fruit"
+    ],
+    "habitats": [
+      "Clear hill streams",
+      "Forest ponds",
+      "Forested foothills"
+    ],
+    "threats": [
+      "Collection for pet trade",
+      "Habitat loss",
+      "Tea plantations",
+      "Dam construction"
+    ]
+  },
+  "cuora-bourreti": {
+    "appearance": "A high-domed terrestrial box turtle with a carapace up to about 19 cm long, light brown to yellowish with dark brown flecks, blotches and a dark-edged pale keel stripe. The head is pale yellow to cream with fine dark markings on the sides, and the neck and limbs are yellowish to brown. The plastron is yellowish with dark blotches, and its strong hinge allows a complete closure. It differs from the Indochinese box turtle mainly in its paler, more evenly speckled shell and distribution in the central Annamites.",
+    "behavior": "It is almost wholly terrestrial, living on the floor of humid evergreen mountain forest and entering water only to drink or soak. Activity peaks in cool mornings, evenings and after rain, when it forages through leaf litter for earthworms, insects, snails, fruit and fungi. In hot or dry spells it hides under leaf litter or in hollows. It is slow-moving and relies on its closing shell for defence.",
+    "reproduction": "Little is known from the wild. In captivity females lay small clutches of 1–3 large eggs, and incubation lasts around 80–100 days. Maturity is slow, probably taking 10 years or more.",
+    "conservation": "The IUCN lists Bourret's box turtle as Critically Endangered, and it has been on CITES Appendix I since 2023. Snare lines strung across the forest floor by hunters catch turtles along with other ground animals, and dedicated collectors supply the Chinese food, medicine and pet trades. Forest clearance in the Annamites removes its habitat further. The Turtle Conservation Center in Vietnam's Cuc Phuong National Park and partner institutions keep assurance colonies, and patrols that remove snares in protected areas help wild populations.",
+    "weight": "~600–900 g",
+    "population": "Unknown; severely depleted",
+    "clutch": "1–3 eggs",
+    "dietItems": [
+      "Earthworms",
+      "Insects",
+      "Snails",
+      "Fruit",
+      "Fungi"
+    ],
+    "habitats": [
+      "Evergreen mountain forest",
+      "Moist forest floor",
+      "Leaf litter"
+    ],
+    "threats": [
+      "Snare hunting",
+      "Trade collection",
+      "Deforestation"
+    ]
+  },
+  "cuora-cyclornata": {
+    "appearance": "The largest of the three-striped box turtles, with a carapace that can reach about 25 cm or slightly more. The brown to reddish-brown carapace carries three dark longitudinal stripes, one along the central keel and one on each side. The head is olive-yellow to yellowish with a black-edged pattern and a dark stripe behind the eye, and the throat and limb skin are orange-red to pinkish. It was separated from the golden coin turtle in 2006 on the basis of genetics, size and colour, and two subspecies are recognised.",
+    "behavior": "It inhabits forest streams in hilly country, resting along banks or under rocks by day and foraging mainly at dusk and at night. It is omnivorous but leans towards animal food, taking invertebrates, fish and carrion, along with fallen fruit. Like other box turtles, it closes its hinged plastron completely when threatened. Very few observations of wild individuals have ever been published.",
+    "reproduction": "Breeding biology in the wild is undocumented. In captivity it lays small clutches of a few large eggs, typically 2–5, and eggs hatch after about 60–90 days. Age at maturity is unknown but probably around 8–12 years.",
+    "conservation": "Listed as Critically Endangered by the IUCN and on CITES Appendix II, it is caught up in the same demand that has devastated the golden coin turtle, with individuals fetching extremely high prices in the Chinese market. Intensive hunting with dogs and traps has left wild populations scarce or absent across much of its range. It survives in a few assurance colonies in Vietnam, Europe and North America, and turtle farms in China hold some animals. Strict protection of remaining forest streams and enforcement against trafficking are essential.",
+    "weight": "~1–1.5 kg",
+    "population": "Unknown; very rare in the wild",
+    "clutch": "~2–5 eggs (captive data)",
+    "dietItems": [
+      "Invertebrates",
+      "Fish",
+      "Carrion",
+      "Fruit"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Stream banks",
+      "Hill forest"
+    ],
+    "threats": [
+      "Collection for traditional medicine",
+      "Pet trade",
+      "Hunting with dogs",
+      "Deforestation"
+    ]
+  },
+  "cuora-flavomarginata": {
+    "appearance": "A mostly terrestrial box turtle with a high-domed, chestnut to dark brown carapace up to about 19 cm long and a pale yellow keel stripe along the top. A conspicuous bright yellow stripe runs from behind each eye along the side of the olive head, and the plastron is dark with yellow edges. The plastral hinge allows the shell to close almost perfectly. The Yaeyama subspecies C. f. evelynae is somewhat smaller with a paler, more olive head.",
+    "behavior": "It is active mainly by day, especially in the morning and after rain, wandering forest floors, hillsides and field margins near streams and paddies. It prefers to soak in shallow water rather than swim and can drown in deep water. It is an omnivore, eating worms, insects, snails, fruit and leafy plants. In cooler parts of its range it hibernates through winter under leaf litter or in burrows.",
+    "reproduction": "Mating can occur from spring to autumn. Females lay 1–4 eggs (usually 2) per clutch, often several times a year, from about May to August. Eggs hatch after roughly 70–80 days, and sex is temperature-dependent. Females mature at about 8–10 years.",
+    "conservation": "The IUCN lists the yellow-margined box turtle as Endangered, and it is on CITES Appendix II. Heavy collection for the pet and medicinal trades has emptied much of mainland China of wild animals, while habitat loss and road deaths add pressure in Taiwan. The Yaeyama population on Ishigaki and Iriomote is a protected Natural Monument of Japan. It breeds well in captivity, and captive-bred animals help reduce demand for wild-caught turtles.",
+    "weight": "~500–800 g",
+    "population": "Unknown; declining on the mainland",
+    "clutch": "1–4 eggs (usually 2), multiple clutches",
+    "dietItems": [
+      "Earthworms",
+      "Insects",
+      "Snails",
+      "Fruit",
+      "Leafy plants"
+    ],
+    "habitats": [
+      "Forest edges",
+      "Wooded hillsides",
+      "Field margins",
+      "Stream and paddy edges"
+    ],
+    "threats": [
+      "Pet trade",
+      "Traditional medicine trade",
+      "Habitat loss",
+      "Road traffic"
+    ]
+  },
+  "cuora-galbinifrons": {
+    "appearance": "A very high-domed, almost spherical forest box turtle with a carapace up to about 19 cm long. The carapace is a variable patchwork: a pale cream to yellow central band along the back flanked by dark brown or black sides, often mottled with lighter flecks. The head is pale yellow to cream on top, giving the species its name, with the sides of the head and neck tinged greyish or pinkish. The plastron is black with yellowish edges and a strong hinge for complete closure.",
+    "behavior": "It is almost entirely terrestrial, living on the floor of humid hill and mountain forest and rarely entering water deeper than a puddle. It is most active in cool, damp weather, foraging through leaf litter for worms, slugs, insects, fungi and fallen fruit. During dry or cold spells it buries itself in leaf litter or soil and becomes inactive. It is shy and withdraws completely into its shell when disturbed.",
+    "reproduction": "Females lay small clutches of 1–3 large, elongated eggs, mainly in early summer. Incubation in captivity takes roughly 70–100 days. It matures slowly, probably at 10 years or more, giving it a very low reproductive rate.",
+    "conservation": "The IUCN lists the Indochinese box turtle as Critically Endangered, and it has been on CITES Appendix I since 2023. Collection for food and medicine markets in China has been relentless for decades, and snares set for other forest animals take many more. Forest loss in northern Vietnam, Guangxi and Hainan reduces its habitat. Assurance colonies at Vietnam's Cuc Phuong Turtle Conservation Center and in zoos keep genetically managed populations, while protected-area patrols remove snares and deter collectors.",
+    "weight": "~600–1,000 g",
+    "population": "Unknown; severely depleted",
+    "clutch": "1–3 eggs",
+    "dietItems": [
+      "Earthworms",
+      "Slugs",
+      "Insects",
+      "Fungi",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Hill forest",
+      "Mountain forest floor",
+      "Leaf litter"
+    ],
+    "threats": [
+      "Food and medicine trade",
+      "Snare hunting",
+      "Deforestation"
+    ]
+  },
+  "cuora-mccordi": {
+    "appearance": "A small box turtle with a moderately domed, chestnut-red to reddish-brown carapace up to about 16 cm long. The head is yellow with a distinctive dark stripe running backwards from the eye, and the neck and limbs are yellowish to orange. The plastron is largely black with yellow edges and has a well-developed hinge. It resembles a small Indochinese-type box turtle but has a uniformly reddish carapace without dark mottling.",
+    "behavior": "Its natural behaviour is essentially unknown because scientists have never studied it in the wild. It is presumed to be semi-aquatic, living along hill streams and in adjacent forest near Baise in western Guangxi. Captive animals are omnivorous, eating invertebrates, small fish and plant matter, and spend time both in shallow water and on land. Like other Cuora, it closes its hinged shell when threatened.",
+    "reproduction": "Breeding in the wild has never been documented. In captivity females lay small clutches of 1–3 eggs, which hatch after about 70–90 days. Age at maturity is unknown.",
+    "conservation": "McCord's box turtle is listed as Critically Endangered by the IUCN and is on CITES Appendix II. Described in 1988 from animals bought in markets, it has been so intensively collected that it may already be extinct in the wild, and no wild population has been confirmed by field surveys. The species now depends almost entirely on assurance colonies held by zoos and dedicated private breeders, coordinated through programmes such as studbooks and the Turtle Survival Alliance. Locating any surviving wild animals and protecting their streams is a priority.",
+    "weight": "~400–600 g",
+    "population": "Possibly extinct in the wild; a few hundred in captivity",
+    "clutch": "1–3 eggs (captive data)",
+    "dietItems": [
+      "Invertebrates",
+      "Small fish",
+      "Fruit",
+      "Plant matter"
+    ],
+    "habitats": [
+      "Hill streams",
+      "Forest edges"
+    ],
+    "threats": [
+      "Collection for trade",
+      "Habitat loss"
+    ]
+  },
+  "cuora-mouhotii": {
+    "appearance": "An unusual box turtle with a flat-topped carapace up to about 18 cm long, bordered by three prominent keels, one down the centre and one on each side. The rear edge of the carapace is sharply serrated, and the brown to reddish-brown colour helps it vanish among dead leaves. The head is brown to yellowish with fine dark markings, and the plastron is yellowish brown with dark blotches. Its plastral hinge is weaker than in other Cuora, so it cannot seal the shell as tightly; it was long placed in its own genus, Pyxidea.",
+    "behavior": "It is a terrestrial forest-floor turtle of hills and mountains, often found far from water and rarely swimming. It forages in leaf litter for insects, worms and snails and eats fruit and leaves. It is mainly active in the wet season and after rain, and spends dry periods buried in leaf litter or soil. Its leaf-like shell is its main defence against predators.",
+    "reproduction": "Females lay 1–3 elongated eggs, mainly from spring to early summer, sometimes more than one clutch a year. Incubation lasts roughly 70–100 days depending on temperature. Maturity probably comes after about 8–10 years.",
+    "conservation": "The IUCN lists the keeled box turtle as Endangered, and it is on CITES Appendix II. Huge numbers have been collected for the Chinese food and medicine trade and for the international pet market, and it is also caught in snares. Deforestation across northeast India, Myanmar and Indochina reduces its habitat. It breeds reliably in captivity, and protected areas in its range give some refuge where hunting is controlled.",
+    "weight": "~500–800 g",
+    "population": "Unknown; declining",
+    "clutch": "1–3 eggs",
+    "dietItems": [
+      "Insects",
+      "Earthworms",
+      "Snails",
+      "Fruit",
+      "Leaves"
+    ],
+    "habitats": [
+      "Hill forest",
+      "Mountain forest floor",
+      "Leaf litter"
+    ],
+    "threats": [
+      "Food and medicine trade",
+      "Pet trade",
+      "Snare hunting",
+      "Deforestation"
+    ]
+  },
+  "cuora-pani": {
+    "appearance": "A rather flat, mostly aquatic box turtle with an oval carapace up to about 19 cm long that is olive-brown to chestnut. The head is yellowish to olive with a thin dark stripe running backwards from each eye, and the neck is yellowish. The plastron is yellow with dark blotches along the seams, and the hinge allows complete closure. It differs from the golden-headed box turtle in having a much duller, less boldly patterned head.",
+    "behavior": "It lives in clear, cool mountain streams and nearby pools, spending most of its time in the water. It is mostly carnivorous, eating fish, shrimp, insects and worms. During cold winters in central China it hibernates for several months, typically under stones or in burrows near water. Wild individuals are secretive and very rarely observed.",
+    "reproduction": "Little is known from the wild. In captivity females lay small clutches of about 1–4 eggs in early summer, and incubation lasts around 70–90 days. Age at maturity is unknown.",
+    "conservation": "Pan's box turtle is listed as Critically Endangered by the IUCN and is on CITES Appendix II. Described only in 1984 from southern Shaanxi, it has been heavily collected for the pet and food trades, and only a handful of wild populations are known. Dam building, pollution and development along mountain streams further reduce its habitat. Captive breeding in China, Europe and North America maintains assurance populations, but protected stream habitats are needed for its long-term survival.",
+    "weight": "~400–600 g",
+    "population": "Very small; few wild populations known",
+    "clutch": "1–4 eggs (captive data)",
+    "dietItems": [
+      "Fish",
+      "Shrimp",
+      "Insects",
+      "Worms"
+    ],
+    "habitats": [
+      "Clear mountain streams",
+      "Stream pools"
+    ],
+    "threats": [
+      "Pet trade",
+      "Food trade",
+      "Dams",
+      "Stream pollution"
+    ]
+  },
+  "cuora-picturata": {
+    "appearance": "A high-domed forest box turtle with a carapace up to about 19 cm long, strikingly mottled in dark brown, cream and yellow so that each animal's pattern is unique. The head is yellowish to cream, and the neck and limbs are greyish to pinkish. The plastron is mostly dark with pale edges and a strong hinge. It is the southernmost member of the Indochinese box turtle group and is distinguished from its relatives by its bold, mosaic-like shell pattern and southern range.",
+    "behavior": "It is a shy, almost entirely terrestrial turtle of humid hill forest, foraging in leaf litter for invertebrates, fungi and fallen fruit. It is most active during the wet season and after rain, and spends hot, dry spells hidden under leaves or in soil. It rarely enters water except to soak. Wild behaviour is poorly studied.",
+    "reproduction": "Breeding in the wild is undocumented. In captivity it lays 1–3 large eggs per clutch, with incubation of roughly 70–100 days. Like its relatives, it is probably slow to mature.",
+    "conservation": "The IUCN lists the Southern Vietnam box turtle as Critically Endangered, and it has been on CITES Appendix I since 2023. Its tiny range in the southern Annamites and Central Highlands has been heavily hunted for the Chinese trade, and its beautiful shell makes it a prized pet. Forest clearance for coffee and other crops reduces its habitat. Assurance colonies in Vietnam and abroad, together with anti-snare patrols in protected forests, are its main hope.",
+    "weight": "~600–900 g",
+    "population": "Unknown; severely depleted",
+    "clutch": "1–3 eggs (captive data)",
+    "dietItems": [
+      "Invertebrates",
+      "Earthworms",
+      "Fungi",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Humid hill forest",
+      "Forest floor",
+      "Leaf litter"
+    ],
+    "threats": [
+      "Trade collection",
+      "Snare hunting",
+      "Deforestation"
+    ]
+  },
+  "cuora-trifasciata": {
+    "appearance": "A striking box turtle with a reddish-brown carapace up to about 20 cm long marked by three black longitudinal stripes. The head is golden yellow on top, with a dark band behind the eye, and the throat, neck and limbs are bright orange-red. The plastron is largely black with a yellowish rim and a strong hinge. It is smaller than the closely related Vietnamese three-striped box turtle and has a more vivid golden head.",
+    "behavior": "It lives along clear, rocky hill streams in forest, hiding by day under rocks, in crevices or in burrows along the banks. It becomes active at dusk and at night, hunting fish, shrimp, worms, insects and carrion. In cooler months it becomes less active and may hibernate. It spends much time on stream banks rather than in open water.",
+    "reproduction": "Females lay clutches of about 2–7 large eggs in summer, usually in sandy or soft soil near streams. Incubation lasts around 60–80 days, and sex is temperature-dependent. Maturity is reached at roughly 7–10 years.",
+    "conservation": "The golden coin turtle is listed as Critically Endangered by the IUCN and is on CITES Appendix II. Folk beliefs that a jelly made from it can cure cancer have made it one of the most valuable turtles in the world, and wild populations across southern China have collapsed under intensive hunting. Turtle farms in China breed it in large numbers, but demand for wild animals persists. Hong Kong's small population is protected, and groups such as Kadoorie Farm and Botanic Garden study and safeguard it.",
+    "weight": "~700 g–1.2 kg",
+    "population": "Very small; wild numbers collapsed",
+    "clutch": "~2–7 eggs",
+    "dietItems": [
+      "Fish",
+      "Shrimp",
+      "Worms",
+      "Insects",
+      "Carrion"
+    ],
+    "habitats": [
+      "Clear hill streams",
+      "Stream banks",
+      "Forest"
+    ],
+    "threats": [
+      "Traditional medicine trade",
+      "Illegal poaching",
+      "Habitat loss"
+    ]
+  },
+  "cuora-yunnanensis": {
+    "appearance": "A small, dark, semi-aquatic box turtle with a carapace up to about 14 cm long that is olive-brown to dark brown, with three low keels. The head is olive-brown with yellow to orange stripes running along the sides of the head and neck. The plastron is yellowish with dark blotches and has a functional hinge. It is one of the smallest Cuora species.",
+    "behavior": "Very little is known of its wild behaviour. It is believed to inhabit streams, ponds and wet fields on the high plateau of central Yunnan, where winters are cool and it likely hibernates. Captive animals are omnivorous, eating invertebrates, small fish and plants. It is thought to be mainly aquatic.",
+    "reproduction": "Breeding in the wild is undocumented. In captivity at the Kunming Institute of Zoology, females have laid small clutches of a few eggs, and captive breeding has succeeded on a small scale. Age at maturity is unknown.",
+    "conservation": "Described by Boulenger in 1906 and then unseen for decades, the Yunnan box turtle was long feared extinct, but live animals surfaced in 2004 and it is now listed as Critically Endangered. Wetland drainage, urban growth around Kunming, pollution, introduced species and collection probably drove it close to extinction. Only a few individuals are known, most in captivity at the Kunming Institute of Zoology, where breeding efforts are under way. Genetic studies have also checked that captive animals are not hybrids.",
+    "weight": "~200–400 g (est.)",
+    "population": "Only a few individuals known",
+    "clutch": "A few eggs (captive data)",
+    "dietItems": [
+      "Invertebrates",
+      "Small fish",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Plateau streams",
+      "Ponds",
+      "Wet fields"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Pollution",
+      "Urbanisation",
+      "Collection for trade",
+      "Introduced species"
+    ]
+  },
+  "cuora-zhoui": {
+    "appearance": "A dark, rather flat, largely aquatic box turtle with an olive-brown to black carapace up to about 19 cm long. The plastron is black and yellow, and the head is olive with pale yellowish markings on the sides. The skin of the neck and limbs is greyish to olive. Its low, dark shell and drab head distinguish it from most other Cuora species.",
+    "behavior": "Nothing is known of its behaviour in the wild because no confirmed wild population has been found. It is presumed to live in slow streams, ponds and marshes. Captive animals are highly aquatic and eat fish, invertebrates and some plant matter. It is known to be quite shy in captivity.",
+    "reproduction": "Breeding in the wild is unknown. In captivity females lay small clutches of 1–3 eggs, and captive breeding has been very slow, with relatively few young produced. Age at maturity is unknown.",
+    "conservation": "Zhou's box turtle is listed as Critically Endangered by the IUCN and is on CITES Appendix II. Described in 1990 from market animals, its wild home has never been located, and it may already be extinct in the wild. Almost all known individuals live in private collections and zoo breeding programmes in Europe, North America and China, coordinated by studbooks and conservation organisations. Finding any wild population and strengthening captive breeding are priorities.",
+    "weight": "~600–900 g",
+    "population": "No confirmed wild population; small captive population",
+    "clutch": "1–3 eggs (captive data)",
+    "dietItems": [
+      "Fish",
+      "Invertebrates",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Slow streams (presumed)",
+      "Ponds and marshes (presumed)"
+    ],
+    "threats": [
+      "Collection for trade",
+      "Habitat loss"
+    ]
+  },
+  "cyclemys-atripons": {
+    "appearance": "A medium-sized leaf turtle with a flattened, oval brown carapace up to about 24 cm long, a low central keel and a finely serrated rear edge that recalls a fallen leaf. Its defining feature is the black or black-striped bridge joining the upper and lower shell, set against a mostly yellow plastron. The head is brown, and the neck carries pale stripes that are less crisp than in its eastern relative, C. pulchristriata. Adults develop a weak plastral hinge that lets the front lobe flex slightly, but the shell cannot close.",
+    "behavior": "It lives in the forested hills of southeastern Thailand and the Cardamom Mountains of Cambodia east into southern Vietnam, using shallow forest streams, seepages and swamps along with the surrounding damp forest. Juveniles are almost wholly aquatic, while adults spend more time foraging on the forest floor, especially after rain. It is an opportunistic omnivore, eating invertebrates, fallen fruit and aquatic plants. When picked up it often bites or releases a strong musky smell.",
+    "reproduction": "Wild nesting has been little studied. Like other Cyclemys it lays small clutches of about 2–4 large, elongated eggs, and captive females may nest more than once a year. Incubation and age at maturity have not been well documented for this species.",
+    "conservation": "The IUCN lists the western black-bridged leaf turtle as Endangered, meaning it faces a very high risk of extinction in the wild, and all Cyclemys are on CITES Appendix II. It was described in 1997 by Iverson and McCord and still occurs across forested hills of southern Indochina, but it is collected for local food markets and for export to the Chinese and pet trades. Logging and conversion of lowland forest to plantations reduce its stream habitat. Large protected areas such as the Cardamom Mountains are important refuges.",
+    "weight": "~600–900 g",
+    "population": "Unknown; locally common in forested hills",
+    "clutch": "~2–4 eggs",
+    "dietItems": [
+      "Invertebrates",
+      "Fallen fruit",
+      "Aquatic plants",
+      "Snails"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Swamps and seepages",
+      "Moist forest floor"
+    ],
+    "threats": [
+      "Food trade",
+      "Pet trade",
+      "Logging",
+      "Plantation expansion"
+    ]
+  },
+  "cyclemys-dentata": {
+    "appearance": "The classic leaf turtle, with a flattened, oval brown carapace up to about 24 cm long whose strongly serrated rear edge mimics a dead leaf. The carapace often shows fine dark radiating lines on each scute, and the plastron is pale yellowish to brown with thin dark radiating lines rather than the solid dark colour of several relatives. The head is brown to olive, often with faint pale stripes on the neck. Hatchlings are almost circular, with spiky, cogwheel-like shell edges that wear smoother as they grow.",
+    "behavior": "It lives in shallow, clear forest streams, swamps and the wet forest floor from the Malay Peninsula to Borneo, Java and Palawan. Hatchlings and juveniles are strongly aquatic, while adults increasingly roam on land, especially in the early morning and after rain. It is an omnivore and scavenger, taking fallen fruit, plants, worms, snails, insects and carrion. Lying motionless on a stream bed among dead leaves, it is extremely well camouflaged.",
+    "reproduction": "Females lay small clutches of about 2–4 elongated, hard-shelled eggs and may nest several times a year. Incubation lasts roughly 70–80 days in captivity. Maturity is thought to take about 6–10 years.",
+    "conservation": "The IUCN lists the Asian leaf turtle as Near Threatened, and it is on CITES Appendix II. Although widespread and tolerant of secondary forest and plantations near streams, it is harvested in large numbers in Indonesia and Malaysia for food markets and the international pet trade, with exports regulated by quotas. Its taxonomy was overhauled in 2008, when several look-alike species were split off, so older records and trade data often lumped multiple species together. Protecting riparian forest and enforcing trade quotas help keep it common.",
+    "weight": "~1–1.5 kg",
+    "population": "Unknown; widespread and fairly common",
+    "clutch": "~2–4 eggs, several clutches per year",
+    "dietItems": [
+      "Fallen fruit",
+      "Plants",
+      "Worms",
+      "Snails",
+      "Insects",
+      "Carrion"
+    ],
+    "habitats": [
+      "Shallow forest streams",
+      "Swamps",
+      "Wet forest floor",
+      "Plantation streams"
+    ],
+    "threats": [
+      "Food trade",
+      "Pet trade",
+      "Forest loss"
+    ]
+  },
+  "cyclemys-enigmatica": {
+    "appearance": "A dark leaf turtle with a flattened, oval, deep brown carapace up to about 22 cm long and the serrated rear edge typical of the genus. Its plastron is largely dark brown to blackish in adults, and the head and neck are dark with only faint, indistinct markings. It is so similar to the Asian leaf turtle, which shares its streams in Sumatra and Borneo, that it was only recognised from DNA; its darker belly and overall colour are the best visual clues. Juveniles have the spiny shell rim common to young Cyclemys.",
+    "behavior": "It inhabits lowland forest streams and swamps in the Malay Peninsula, Sumatra and Borneo. Its ecology has hardly been studied, but it is presumed to be semi-aquatic and omnivorous like its relatives, foraging both in water and on the forest floor. It occurs alongside C. dentata at some sites, raising unanswered questions about how the two divide resources. Wild observations are few because it is easily mistaken for its common relative.",
+    "reproduction": "Breeding has not been documented in the wild. It presumably lays small clutches of a few elongated eggs like other Cyclemys, but clutch size, incubation and maturity are unknown.",
+    "conservation": "The enigmatic leaf turtle is rated Near Threatened by the IUCN, and it is covered by the CITES Appendix II listing for all Cyclemys. It was described in 2008 by Uwe Fritz and colleagues after mitochondrial and nuclear DNA showed it was a separate lineage. Because traders and even scientists cannot easily tell it from the Asian leaf turtle, its share of the large regional harvest is unknown. Loss of lowland forest in Sumatra and Borneo, especially to oil-palm plantations, is likely its biggest long-term threat.",
+    "weight": "~600–900 g (est.)",
+    "population": "Unknown",
+    "clutch": "Unknown; probably a few eggs",
+    "dietItems": [
+      "Invertebrates",
+      "Fallen fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Lowland forest streams",
+      "Peat and forest swamps"
+    ],
+    "threats": [
+      "Oil-palm expansion",
+      "Lowland deforestation",
+      "Food and pet trade"
+    ]
+  },
+  "cyclemys-fusca": {
+    "appearance": "A dusky brown leaf turtle with a flattened, oval carapace up to about 22 cm long and a serrated rear margin. As its Latin name suggests, it is dark overall, with a dark brown carapace, a largely dark plastron and a dark head whose crown has a greenish-yellow tinge in life. It is told from other Myanmar Cyclemys mainly by genetics, belly colour and head pattern. Juveniles have the spiny rim common to the genus.",
+    "behavior": "It is known from forest streams and wet lowland forest in northern and central Myanmar, but its behaviour has scarcely been recorded. It is presumed, like other Cyclemys, to forage both in streams and on land, eating invertebrates, fallen fruit and plants. Seasonal activity probably follows Myanmar's monsoon, with more movement in the rainy season. It is one of the least studied members of its genus.",
+    "reproduction": "Breeding biology is undocumented. It presumably lays small clutches of a few elongated eggs like its relatives, but no wild nests or clutch sizes have been reported.",
+    "conservation": "The Myanmar brown leaf turtle is rated Least Concern by the IUCN and is covered by the CITES Appendix II listing for Cyclemys. It was described in 2008 by Fritz and colleagues during a genetic revision of the genus. Myanmar has been a major source of turtles for the Chinese market, and forest clearance there has accelerated, so it is likely under pressure. Field surveys are needed to confirm how it is faring.",
+    "weight": "~600–900 g (est.)",
+    "population": "Unknown",
+    "clutch": "Unknown; probably a few eggs",
+    "dietItems": [
+      "Invertebrates",
+      "Fallen fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Wet lowland forest"
+    ],
+    "threats": [
+      "Collection for Chinese markets",
+      "Deforestation"
+    ]
+  },
+  "cyclemys-gemeli": {
+    "appearance": "The westernmost leaf turtle, with a flattened, oval brown carapace up to about 22 cm long and a serrated rear edge. The plastron is pale with dark radiating lines on each scute, placing it among the light-bellied species of the genus. The head is brownish with faint pale stripes along the neck. It was long confused with Oldham's leaf turtle until a 2008 genetic revision separated it.",
+    "behavior": "It lives in hill streams and surrounding forest in the Himalayan foothills of northeast India, Bhutan, Nepal, Bangladesh and western Myanmar. These areas have cooler winters than the rest of the genus's range, and it probably becomes inactive during the coldest weeks. Like other Cyclemys it forages both in water and on the forest floor, eating invertebrates, fallen fruit and plants. Juveniles are more aquatic than adults.",
+    "reproduction": "Wild breeding is undocumented. It presumably lays small clutches of a few elongated eggs like other Cyclemys, but clutch size, nesting season and maturity are not known.",
+    "conservation": "The Assam leaf turtle is rated Near Threatened by the IUCN and is covered by the CITES Appendix II listing for Cyclemys; in India it is also protected under the Wildlife (Protection) Act. Turtles are widely hunted for food in northeast India, and slash-and-burn farming, logging and dams reduce its forest streams. Protected areas in Assam, Arunachal Pradesh and Bhutan give it some refuge. Its distribution and abundance still need proper study.",
+    "weight": "~600–900 g (est.)",
+    "population": "Unknown",
+    "clutch": "Unknown; probably a few eggs",
+    "dietItems": [
+      "Invertebrates",
+      "Fallen fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Hill streams",
+      "Foothill forest"
+    ],
+    "threats": [
+      "Hunting for food",
+      "Deforestation",
+      "Shifting cultivation",
+      "Dams"
+    ]
+  },
+  "cyclemys-oldhamii": {
+    "appearance": "The largest and most widespread mainland leaf turtle, with a broad, flattened brown carapace up to about 26 cm long, a low central keel and a serrated rear edge. Young animals have strongly toothed, almost spiky shell rims that become smoother with age. The plastron shows dark radiating lines in younger animals and in many adults becomes largely dark. The head is brown, often with faint pale stripes on the neck and sides of the head.",
+    "behavior": "It ranges from Myanmar and Thailand through Laos, Cambodia and Vietnam to southern Yunnan, living in forest streams, swamps and moist forest. Adults spend a great deal of time foraging on land, returning to streams and pools to soak and shelter. It is omnivorous, eating fallen fruit, plants, invertebrates and carrion. It is most active by day and after rain, and hides under leaf litter or in water when disturbed.",
+    "reproduction": "Females lay small clutches of a few elongated eggs, typically about 2–4. Incubation length and age at maturity are poorly documented in the wild.",
+    "conservation": "The IUCN lists Oldham's leaf turtle as Endangered, and it is on CITES Appendix II. It has a wide range and tolerates some degraded forest, but it is heavily harvested for regional food markets and exported to China. It is named after Thomas Oldham, the Irish geologist who led the Geological Survey of India. Controlling commercial harvest and protecting riparian forest are the main conservation needs.",
+    "weight": "~1–1.5 kg",
+    "population": "Unknown; widespread",
+    "clutch": "~2–4 eggs",
+    "dietItems": [
+      "Fallen fruit",
+      "Plants",
+      "Invertebrates",
+      "Carrion"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Swamps",
+      "Moist forest"
+    ],
+    "threats": [
+      "Food trade",
+      "Export to China",
+      "Deforestation"
+    ]
+  },
+  "cyclemys-pulchristriata": {
+    "appearance": "A leaf turtle with a flattened, oval brown carapace up to about 22 cm long and a serrated rear edge. It is best recognised by the fine, crisp pale pinstripes running along its head and neck, which are sharper and more numerous than in other Cyclemys. Like its western counterpart, C. atripons, it has a black or black-striped bridge and a mostly yellow plastron. The rest of the skin is brown to olive.",
+    "behavior": "It lives along forest streams in the hills of central and southern Vietnam and eastern Cambodia. Like other leaf turtles it divides its time between shallow streams and the damp forest floor, with juveniles more aquatic than adults. It is omnivorous, taking invertebrates, fallen fruit and plants. Field observations of wild animals remain scarce.",
+    "reproduction": "Breeding in the wild is undocumented. Captive animals of the genus lay small clutches of a few elongated eggs, and this species is presumed to do the same.",
+    "conservation": "The eastern black-bridged leaf turtle is rated Endangered by the IUCN and is covered by the CITES Appendix II listing for Cyclemys. It was described by Fritz, Gaulke and Lehr in 1997 from Vietnamese specimens. It is collected for food and the wildlife trade, and hill forests in its range are being cleared for agriculture. Animals confiscated from traders are cared for at rescue centres such as the Turtle Conservation Center in Cuc Phuong National Park.",
+    "weight": "~600–900 g (est.)",
+    "population": "Unknown",
+    "clutch": "Unknown; probably a few eggs",
+    "dietItems": [
+      "Invertebrates",
+      "Fallen fruit",
+      "Plants"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Moist hill forest"
+    ],
+    "threats": [
+      "Trade collection",
+      "Hunting for food",
+      "Deforestation"
+    ]
+  },
+  "geoemyda-japonica": {
+    "appearance": "A small terrestrial leaf turtle with a carapace up to about 16 cm long, reddish-brown to chestnut, with three low keels and a serrated rear edge that gives it a leaf-like outline. The plastron is almost entirely black, the feature behind the name black-breasted leaf turtle. The head is brown with a pale, yellowish stripe running back from the eye, and the limbs carry enlarged scales suited to walking on the forest floor. It is larger and more reddish than its close relative G. spengleri and has a less jagged shell rim.",
+    "behavior": "It lives on the floor of damp subtropical evergreen forest near small streams, mainly in the Yambaru forests of northern Okinawa and on Kumejima and Tokashiki. It is most active at dusk, at night and after rain, foraging in leaf litter for earthworms, snails and insects and occasionally eating fallen fruit. On hot or dry days it hides beneath leaves, roots or rocks. Activity slows in the cooler winter months.",
+    "reproduction": "Mating occurs mainly in spring, and females nest from about May to July, laying 1–3 large, elongated eggs per clutch, sometimes more than once a year. Incubation lasts roughly 80–100 days, with hatchlings emerging in late summer and autumn. Age at maturity in the wild is not well known.",
+    "conservation": "The IUCN lists the Ryukyu black-breasted leaf turtle as Endangered, and it has been a protected Natural Monument of Japan since 1975, so capturing or keeping it requires government permission; international trade is also regulated under CITES Appendix II. Its tiny island range has been reduced by forest clearance, dams and road building, and many turtles are killed by cars or trapped in roadside gutters. Introduced small Indian mongooses and feral cats prey on it, and illegal collection for the pet trade has been detected. Mongoose eradication in Yambaru, turtle-friendly gutter designs and the 2021 listing of northern Okinawa as a UNESCO World Heritage site support its protection.",
+    "weight": "~250–450 g (est.)",
+    "population": "Unknown; restricted to three islands",
+    "clutch": "1–3 eggs",
+    "dietItems": [
+      "Earthworms",
+      "Snails",
+      "Insects",
+      "Fallen fruit"
+    ],
+    "habitats": [
+      "Subtropical evergreen forest",
+      "Forest floor near streams",
+      "Leaf litter"
+    ],
+    "threats": [
+      "Forest loss",
+      "Road deaths and gutters",
+      "Introduced mongooses",
+      "Feral cats",
+      "Illegal collection"
+    ]
+  },
+  "geoemyda-spengleri": {
+    "appearance": "One of the smallest Asian turtles, with a flattened, orange-brown to reddish carapace only about 11–13 cm long. Three sharp keels run along the back, and the front and rear edges of the shell are jagged and saw-toothed, so that the whole turtle looks like a crinkled fallen leaf. The plastron is dark brown to black, and the head is brown with a yellowish stripe behind the eye. Its pale, almost white irises are unusual among turtles and make it easy to recognise.",
+    "behavior": "It lives in the leaf litter of cool, humid montane forest, generally near small streams, and avoids heat, reportedly becoming stressed at temperatures much above 25°C. It is active mainly at dawn, dusk and after rain, hunting earthworms, insects, snails and other invertebrates. It rarely enters water deeper than its own shell. Its camouflage is so effective that it often goes unnoticed even when walked past.",
+    "reproduction": "Females lay very small clutches of usually 1–2 relatively large, elongated eggs, and may nest several times a year. In captivity eggs hatch after roughly 70–90 days. Maturity is thought to come at about 5–8 years.",
+    "conservation": "The IUCN lists the black-breasted leaf turtle as Endangered, and it has been on CITES Appendix II since 2013. It has been heavily collected in southern China and northern Vietnam for the international pet trade, which prizes its unusual looks, and for regional food markets. Montane forest loss further fragments its populations. Captive breeding by zoos and hobbyists now supplies many animals, reducing pressure on wild populations, and it occurs in protected areas such as Vietnam's Tam Dao National Park.",
+    "weight": "~150–250 g",
+    "population": "Unknown; declining",
+    "clutch": "1–2 eggs, several clutches per year",
+    "dietItems": [
+      "Earthworms",
+      "Insects",
+      "Snails",
+      "Slugs",
+      "Other invertebrates"
+    ],
+    "habitats": [
+      "Montane forest",
+      "Cool forest floor",
+      "Leaf litter near streams"
+    ],
+    "threats": [
+      "Pet trade",
+      "Food trade",
+      "Montane forest loss"
+    ]
+  },
+  "hardella-thurjii": {
+    "appearance": "A big, dark river turtle with an elongated, keeled carapace that is dark brown to black, often with orange or reddish edges to the marginal scutes. Females reach about 61 cm, while males grow to only about 18 cm, one of the most extreme sexual size differences in any turtle. The dark head carries bright yellow or orange stripes running from the snout over and behind the eyes, forming the crown-like pattern behind its common name. The plastron is yellow with dark blotches, and the jaws are broad and finely serrated for cropping vegetation.",
+    "behavior": "It lives in large, slow rivers, oxbow lakes, canals, reservoirs and ponds across the Indus, Ganges and Brahmaputra basins. Mostly diurnal and highly aquatic, it grazes on aquatic plants, grasses and fallen fruit, and basks on banks and floating vegetation. It tolerates turbid and man-made waters better than many river turtles, which has helped it persist in irrigation canals. Its small males are more often seen basking than the large, wary females.",
+    "reproduction": "Unusually for the region, nesting takes place in the late monsoon and winter, roughly September to January. Females lay about 8–15 elongated eggs per clutch in riverbanks and sandy soil, and hatchlings are thought to emerge after a long incubation of several months. Age at maturity is poorly known.",
+    "conservation": "The IUCN lists the crowned river turtle as Endangered, and it was added to CITES Appendix II in 2013; it is also protected under national wildlife laws in India and Pakistan. Large females are prized for meat, and the species is caught in huge numbers in fishing nets and by targeted hunting, with dried meat and calipee traded across borders. Dams, water extraction and pollution degrade its rivers. Enforcement against the trade in turtle meat and protecting nesting banks are urgent priorities.",
+    "weight": "Females up to ~20 kg (est.); males well under 1 kg",
+    "population": "Unknown; steep declines reported",
+    "clutch": "~8–15 eggs",
+    "dietItems": [
+      "Aquatic plants",
+      "Grasses",
+      "Fallen fruit",
+      "Water hyacinth"
+    ],
+    "habitats": [
+      "Large slow rivers",
+      "Oxbow lakes",
+      "Canals and reservoirs",
+      "Village ponds"
+    ],
+    "threats": [
+      "Hunting for meat",
+      "Fishing-net bycatch",
+      "Illegal trade",
+      "Dams and water extraction",
+      "Pollution"
+    ]
+  },
+  "heosemys-annandalii": {
+    "appearance": "A large, high-domed freshwater turtle with a smooth, dark brown to black carapace up to about 50 cm long and a low central keel in younger animals. Its head is the giveaway: yellow to yellowish-green with fine dark lines along the sides, contrasting sharply with the dark shell and grey limbs. The plastron is yellowish with dark blotches and has no hinge. It is told from the giant Asian pond turtle by its yellow head and smooth, unserrated rear shell margin.",
+    "behavior": "It lives in lowland swamps, slow rivers, canals and flooded rice paddies, and is far more aquatic than its relative H. grandis. It is one of the most strictly herbivorous Asian turtles, feeding on aquatic plants, fallen fruit and leaves. During the dry season it is thought to bury itself in mud as waters recede. It is commonly kept, sometimes in large numbers, in Buddhist temple ponds where people release turtles to earn merit.",
+    "reproduction": "Breeding in the wild is poorly documented. Captive females lay small clutches of a few large, elongated eggs, reportedly around 3–6, and incubation is long, often well over 100 days. Age at maturity is unknown.",
+    "conservation": "The IUCN lists the yellow-headed temple turtle as Critically Endangered, and it is on CITES Appendix II. Wild populations in the lowland wetlands of Thailand, Cambodia, Laos and Vietnam have been heavily collected for food and export to China, while swamps have been drained for agriculture. Temple ponds hold many adults but rarely sustain breeding, and released animals are often recaptured for trade. It is named after Nelson Annandale, founding director of the Zoological Survey of India; protecting remaining swamp forest and curbing trade are its main needs.",
+    "weight": "Up to ~12 kg (est.)",
+    "population": "Unknown; wild populations badly depleted",
+    "clutch": "~3–6 large eggs (captive data)",
+    "dietItems": [
+      "Aquatic plants",
+      "Fallen fruit",
+      "Leaves",
+      "Water grasses"
+    ],
+    "habitats": [
+      "Lowland swamps",
+      "Slow rivers and canals",
+      "Rice paddies",
+      "Temple ponds"
+    ],
+    "threats": [
+      "Collection for food and export",
+      "Wetland drainage",
+      "Agricultural conversion"
+    ]
+  },
+  "heosemys-depressa": {
+    "appearance": "A medium-sized forest turtle with an unusually flat, light to dark brown carapace up to about 28 cm long, a low central keel and a serrated rear edge. The very low profile, flatter than any other Heosemys, lets it wedge under logs and deep leaf litter. The head is brown to greyish with faint darker markings, and the plastron is yellowish to brown with dark radiating patterns. Its flatness separates it at a glance from the domed giant Asian pond turtle and the spiny turtle.",
+    "behavior": "It lives on hill slopes clothed in bamboo and evergreen forest in Myanmar's Rakhine (Arakan) Hills and adjacent Bangladesh. Field studies in the Rakhine Yoma found it hiding by day under leaf litter and becoming more active in the wet season, while it appears to be largely inactive during the hot dry months. It is omnivorous, feeding on fruit, plants, fungi and invertebrates. It is almost entirely terrestrial and seldom found in water.",
+    "reproduction": "Wild nesting has not been documented. Captive breeding has been achieved only a handful of times, with small clutches of a few large eggs. Age at maturity is unknown.",
+    "conservation": "The IUCN lists the Arakan forest turtle as Critically Endangered, and it is on CITES Appendix II. Described by Anderson in 1875 and then essentially unseen by science for about 90 years, it resurfaced in Asian wildlife markets in the 1990s. In 2009 a Wildlife Conservation Society team found and photographed wild animals in the Rakhine Yoma Elephant Range, which remains its key stronghold. Hunting with dogs, collection for the Chinese trade and shifting cultivation threaten it, and assurance colonies in Myanmar and abroad provide a safety net.",
+    "weight": "~1.5–2.5 kg (est.)",
+    "population": "Unknown; very rare",
+    "clutch": "A few eggs (limited captive data)",
+    "dietItems": [
+      "Fallen fruit",
+      "Plants",
+      "Fungi",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Bamboo forest",
+      "Evergreen hill forest",
+      "Deep leaf litter"
+    ],
+    "threats": [
+      "Hunting with dogs",
+      "Collection for trade",
+      "Shifting cultivation",
+      "Deforestation"
+    ]
+  },
+  "heosemys-grandis": {
+    "appearance": "One of the largest hard-shelled freshwater turtles of mainland Southeast Asia, with a brown, keeled carapace up to about 48 cm long and around 12 kg. The rear margin of the shell is serrated, especially in younger animals, and the plastron is yellowish with fine dark radiating lines. The head is grey to brown, mottled or spotted with pale yellow or orange. Its size, serrated shell and mottled head distinguish it from the yellow-headed temple turtle.",
+    "behavior": "It is semi-aquatic, living in streams, rivers and marshes in lowland and hill forest, and frequently forages on land, sometimes far from water. It is omnivorous, eating plants, fallen fruit, invertebrates and carrion. It is active mainly at dusk and at night, resting by day in water or under vegetation. It is often kept in temple ponds alongside the yellow-headed temple turtle.",
+    "reproduction": "Females lay small clutches of about 3–8 large, elongated eggs. Incubation is long, often more than 100 days. Age at maturity is not well documented.",
+    "conservation": "The IUCN lists the giant Asian pond turtle as Critically Endangered, and it has been on CITES Appendix II since 2003. It is heavily traded for food, especially to China, and wild populations across its wide range have declined sharply. Deforestation and wetland drainage add to the pressure. Temple ponds hold many individuals, and a few protected areas still support wild populations.",
+    "weight": "Up to ~12 kg",
+    "population": "Unknown; declining",
+    "clutch": "~3–8 large eggs",
+    "dietItems": [
+      "Plants",
+      "Fallen fruit",
+      "Invertebrates",
+      "Carrion"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Rivers and marshes",
+      "Moist forest floor"
+    ],
+    "threats": [
+      "Food trade",
+      "Export to China",
+      "Deforestation",
+      "Wetland drainage"
+    ]
+  },
+  "heosemys-spinosa": {
+    "appearance": "A forest turtle famous for the ring of sharp spines around the edge of its brown carapace, which can reach about 22 cm. Each marginal scute ends in a spiky point, and in juveniles the spines are so prominent that the shell looks like a cogwheel; with age the spines wear down and older adults have a smoother rim. A pale keel runs down the centre of the carapace, and the plastron is yellowish with dark radiating lines. The head is brown, often with a yellow or orange spot behind the eye.",
+    "behavior": "It lives secretively in shaded lowland and hill rainforest near small streams, sheltering under leaf litter, logs and roots. It is mostly herbivorous, eating fruit, leaves and other plants, with some invertebrates. It is active mainly at dawn, dusk and after rain, and is rarely seen basking. Its spiny rim and dull colours provide both camouflage and protection from predators such as snakes.",
+    "reproduction": "Females lay very small clutches of 1–3 large, elongated eggs, and may nest several times a year. Incubation lasts roughly 100–110 days. Hatchlings are relatively large and strikingly spiky.",
+    "conservation": "The IUCN lists the spiny turtle as Endangered, and it has been on CITES Appendix II since 2003. Logging and conversion of lowland rainforest to oil-palm and rubber plantations destroy its habitat, and it is collected for the pet and food trades. It is notoriously hard to keep and breed in captivity, so wild-caught animals often die in trade. Protecting lowland rainforest in Borneo, Sumatra and the Malay Peninsula is key.",
+    "weight": "~1–2 kg",
+    "population": "Unknown; declining",
+    "clutch": "1–3 eggs, several clutches per year",
+    "dietItems": [
+      "Fallen fruit",
+      "Leaves",
+      "Plants",
+      "Invertebrates"
+    ],
+    "habitats": [
+      "Lowland rainforest",
+      "Hill rainforest",
+      "Forest streams"
+    ],
+    "threats": [
+      "Logging",
+      "Oil-palm expansion",
+      "Pet trade",
+      "Food trade"
+    ]
+  },
+  "leucocephalon-yuwonoi": {
+    "appearance": "A medium-sized forest turtle with a long, narrow, brown to dark brown carapace up to about 30 cm long, a prominent central keel and a slightly serrated rear edge. Adult males develop striking pale, cream to almost white heads, which inspired the genus name meaning 'white head', while females and juveniles have darker olive-brown heads with yellowish markings. The plastron is yellowish to brown with dark blotches and has no hinge. It is the only species in its genus and the only geoemydid found solely on Sulawesi.",
+    "behavior": "It inhabits clear forest streams and the surrounding hilly forest of north-central Sulawesi, moving between shallow water and the forest floor. It is omnivorous, eating fallen fruit, plants, snails and insects. Most activity appears to take place in the early morning, evening and after rain. In captivity males are notoriously aggressive, often biting rivals and even females during courtship, which complicates breeding programmes.",
+    "reproduction": "Females lay small clutches of 1–3 large, elongated eggs and may produce several clutches a year. Captive incubation takes roughly 90–120 days. Age at maturity in the wild is unknown.",
+    "conservation": "The IUCN lists the Sulawesi forest turtle as Critically Endangered, and it has been on CITES Appendix II since 2003. Described in 1995 by McCord, Iverson and Boeadi and named after Frank Yuwono, who brought it to scientists' attention, it was immediately collected in thousands for the Asian food trade and the international pet market. Forest clearance for agriculture and mining on Sulawesi continues to shrink its habitat. Indonesia now restricts harvest and export, and zoo and private assurance colonies in Europe, North America and Indonesia help secure the species.",
+    "weight": "~1.5–2 kg (est.)",
+    "population": "Unknown; severely depleted",
+    "clutch": "1–3 eggs, several clutches per year",
+    "dietItems": [
+      "Fallen fruit",
+      "Plants",
+      "Snails",
+      "Insects"
+    ],
+    "habitats": [
+      "Forest streams",
+      "Hill forest"
+    ],
+    "threats": [
+      "Pet trade",
+      "Food trade",
+      "Deforestation",
+      "Mining"
+    ]
+  },
+  "malayemys-khoratensis": {
+    "appearance": "A small snail-eating turtle with a brown carapace up to about 18 cm long carrying three low keels. Like other Malayemys it has a strikingly large head with broad, flattened crushing surfaces on the jaws and pale stripes on the face. It is distinguished from the Mekong and Malayan snail-eating turtles by DNA and by subtle differences in the arrangement of its pale facial stripes, especially around the nostrils and below the eye. The plastron is yellowish with a dark blotch on each scute.",
+    "behavior": "It lives in slow streams, ponds, marshes and rice paddies on the Khorat Plateau of northeastern Thailand and adjacent Laos, a region with a long, hot dry season. It hunts aquatic snails in shallow, weedy water and also takes other invertebrates. Like its relatives it probably buries itself in mud or leaf litter when pools dry out. It often lives close to farms and villages.",
+    "reproduction": "Breeding biology has not been studied. Related Malayemys nest in the cool dry season and lay small clutches of a few eggs, and this species probably does the same.",
+    "conservation": "The Khorat snail-eating turtle is rated Least Concern by the IUCN, and it falls under the CITES Appendix II listing for the genus Malayemys. It was described in 2016 by Ihlow and colleagues after genetic and morphological study showed that the Khorat Plateau population formed a separate species. It is likely affected by the same pressures as its relatives: harvest for food markets and merit release, pesticide use in rice fields and drainage of wetlands. Surveys are needed to understand its range and abundance.",
+    "weight": "~500–800 g (est.)",
+    "population": "Unknown",
+    "clutch": "Unknown; probably a few eggs",
+    "dietItems": [
+      "Aquatic snails",
+      "Insects",
+      "Worms"
+    ],
+    "habitats": [
+      "Slow streams",
+      "Ponds and marshes",
+      "Rice paddies"
+    ],
+    "threats": [
+      "Food trade",
+      "Merit release trade",
+      "Agricultural pesticides",
+      "Wetland drainage"
+    ]
+  },
+  "malayemys-macrocephala": {
+    "appearance": "A big-headed, medium-sized turtle with a brown carapace up to about 22 cm long bearing three low keels, the central one most obvious. The head is dark and disproportionately large, marked with bold white or cream stripes: one from the snout over the eye and one below the eye, plus pale lines around the nostrils. The broad jaw surfaces house powerful muscles for crushing snail shells. It was separated from the Mekong snail-eating turtle in 2004, mainly on differences in its facial stripe pattern.",
+    "behavior": "It thrives in rice paddies, irrigation canals, marshes and slow streams in central and southern Thailand, Peninsular Malaysia and southern Myanmar, where apple snails and other aquatic snails are plentiful. It is mostly nocturnal, foraging in shallow water and resting buried in mud or vegetation by day. It also eats worms, insects and small fish. During the dry season it may bury itself in mud as paddies dry out.",
+    "reproduction": "Nesting takes place in the cool dry season, roughly December to February, with females laying clutches of about 4–10 eggs in paddy dykes and banks. Incubation is reported to be long, often well over 100 days, so hatchlings emerge around the start of the rains.",
+    "conservation": "The IUCN lists the Malayan snail-eating turtle as Least Concern, and Malayemys species are on CITES Appendix II. It is collected in large numbers for food and for merit release at Buddhist temples, where captured turtles are bought and freed, often to be caught again. Pesticide use in rice farming and drainage of wetlands also affect it. Because it lives so close to people, sustainable rice farming and an end to merit-release trade would help it greatly.",
+    "weight": "~0.8–1.5 kg",
+    "population": "Unknown; locally common but declining",
+    "clutch": "~4–10 eggs",
+    "dietItems": [
+      "Apple snails",
+      "Aquatic snails",
+      "Worms",
+      "Insects",
+      "Small fish"
+    ],
+    "habitats": [
+      "Rice paddies",
+      "Irrigation canals",
+      "Marshes",
+      "Slow streams"
+    ],
+    "threats": [
+      "Food trade",
+      "Merit release trade",
+      "Agricultural pesticides",
+      "Wetland drainage"
+    ]
+  },
+  "malayemys-subtrijuga": {
+    "appearance": "A medium-sized snail-eating turtle with a brown carapace up to about 21 cm long, marked by three low keels that give the species its Latin name. The large head is dark with pale stripes, including one running from the nose over the eye and one below the eye. The plastron is yellowish with dark blotches on each scute. It closely resembles the Malayan species and was considered the same until 2004.",
+    "behavior": "It inhabits the floodplains of the lower Mekong, including the vast Tonle Sap system in Cambodia, moving with seasonal floods across marshes, ponds, rice paddies and canals. It feeds mainly on aquatic snails, crushing their shells with its broad jaws, and also takes other invertebrates. When floodwaters recede in the dry season it buries itself in mud and becomes inactive. It is mainly active at night.",
+    "reproduction": "Nesting takes place in the dry season, roughly December to March, with clutches of about 3–10 eggs. Incubation is reported to be long, often well over 100 days. Age at maturity is not well documented.",
+    "conservation": "The IUCN lists the Mekong snail-eating turtle as Near Threatened, and it has been on CITES Appendix II since 2005. It is common in local food markets in Cambodia, Vietnam and Laos, and huge numbers are harvested each year, especially from the Tonle Sap and Mekong Delta. Wetland conversion, pesticides and dams that alter seasonal flooding are additional threats. Sustainable harvest limits and protection of floodplain wetlands are key.",
+    "weight": "~0.8–1.5 kg",
+    "population": "Unknown; locally common but declining",
+    "clutch": "~3–10 eggs",
+    "dietItems": [
+      "Aquatic snails",
+      "Apple snails",
+      "Worms",
+      "Insects"
+    ],
+    "habitats": [
+      "Floodplain marshes",
+      "Ponds",
+      "Rice paddies",
+      "Canals"
+    ],
+    "threats": [
+      "Food trade",
+      "Wetland conversion",
+      "Agricultural pesticides",
+      "Dams altering floods"
+    ]
+  },
+  "mauremys-annamensis": {
+    "appearance": "A medium-sized pond turtle with a dark brown to black, slightly keeled carapace up to about 20 cm long. The dark head and neck are marked by several bright yellow stripes, including a broad one running back from the eye, which makes it one of the most distinctive Mauremys. The plastron is yellowish with a large dark blotch on each scute, and the limbs are dark grey with webbed feet. Males have longer, thicker tails and a slightly concave plastron.",
+    "behavior": "It is a lowland species of slow streams, ponds and marshes in central Vietnam. It is largely aquatic and omnivorous, eating aquatic plants, fruit, invertebrates and fish. It basks on banks and floating vegetation. Little is known of its seasonal activity in the wild, since so few wild animals have been studied.",
+    "reproduction": "In captivity females lay about 2–5 eggs per clutch, sometimes several times a year, with incubation of roughly 60–80 days. Maturity is reached in about 5–8 years in captivity. Wild breeding has scarcely been documented.",
+    "conservation": "The IUCN lists the Vietnamese pond turtle as Critically Endangered, and it was transferred to CITES Appendix I in 2013, banning commercial international trade. Its lowland wetlands in central Vietnam have largely been converted to rice paddies, aquaculture and settlements, and collection for the Chinese trade was intense in the 1990s and 2000s. It now survives mainly in captive-breeding programmes, including the Turtle Conservation Center in Cuc Phuong National Park and the Asian Turtle Program, with only a few scattered wild sites known. Releases of captive-bred animals into protected wetlands have begun.",
+    "weight": "~500–800 g",
+    "population": "Very few wild; several hundred in assurance colonies",
+    "clutch": "~2–5 eggs, several clutches per year",
+    "dietItems": [
+      "Aquatic plants",
+      "Fruit",
+      "Invertebrates",
+      "Fish"
+    ],
+    "habitats": [
+      "Slow streams",
+      "Ponds",
+      "Lowland marshes"
+    ],
+    "threats": [
+      "Wetland conversion",
+      "Collection for trade",
+      "Aquaculture expansion"
+    ]
+  },
+  "mauremys-caspica": {
+    "appearance": "A hardy, olive-brown to grey-brown pond turtle with a low, oval carapace up to about 25 cm long. Younger animals have a delicate net-like pattern of pale lines on the carapace that fades with age. The head and neck are marked by cream to yellow stripes, and the plastron is dark with yellowish edges. Females are larger than males, which have longer tails.",
+    "behavior": "It lives in almost any permanent water across the Middle East and around the Caspian Sea, from mountain streams to irrigation canals and slightly salty lagoons. It is omnivorous and opportunistic, eating fish, amphibians, invertebrates, carrion and plants. It basks readily, often in groups. In the north it hibernates through winter, and in hot southern regions it may aestivate in mud when water dries up.",
+    "reproduction": "Mating occurs in spring, and females nest from May to July, laying clutches of about 4–10 eggs, sometimes twice a season. Incubation lasts roughly 65–80 days, and sex is temperature-dependent. Maturity is reached at about 6–8 years.",
+    "conservation": "The Caspian turtle is rated Least Concern by the IUCN, as it remains widespread. It is protected under the Bern Convention in its European range and under national laws in several countries. Pollution, wetland drainage, water extraction and road deaths are the main threats, and drought is increasingly affecting southern populations. Iran and Iraq hold large populations, but these are poorly monitored.",
+    "weight": "~0.5–1 kg",
+    "population": "Unknown; widespread and locally common",
+    "clutch": "~4–10 eggs, up to 2 clutches per season",
+    "dietItems": [
+      "Fish",
+      "Amphibians",
+      "Invertebrates",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Rivers and canals",
+      "Ponds and marshes",
+      "Irrigation ditches",
+      "Brackish lagoons"
+    ],
+    "threats": [
+      "Pollution",
+      "Wetland drainage",
+      "Water extraction",
+      "Drought",
+      "Road deaths"
+    ]
+  },
+  "mauremys-japonica": {
+    "appearance": "Japan's own pond turtle, with an olive-brown to yellowish-brown carapace that has a single low keel and a distinctly serrated rear edge. Females reach about 21 cm, while males are smaller, around 14 cm, with longer, thicker tails. The plastron is dark brown to black, often with orange-tinged edges, and the skin of the neck and limbs is yellowish to orange beneath. Unlike Reeves's turtle it lacks bold head stripes and has only one keel rather than three.",
+    "behavior": "It favours cleaner, flowing water than many turtles, living in mountain streams, rivers, ponds and rice paddies from lowlands into hills on Honshu, Shikoku and Kyushu. It is omnivorous, eating insects, crustaceans, fish, snails and plants. It basks on rocks and banks and is notably tolerant of cool water. It hibernates through cold winters, often under water in stream beds, and sometimes stays partly active on mild winter days.",
+    "reproduction": "Mating takes place mainly in autumn and spring, and females nest from about June to August, laying clutches of around 4–12 eggs, sometimes twice a season. Eggs hatch after roughly 60–80 days, and sex is temperature-dependent. Females mature at about 7–10 years, males earlier.",
+    "conservation": "The IUCN lists the Japanese pond turtle as Near Threatened, and it was added to CITES Appendix II in 2013 after large numbers appeared in the pet trade. Introduced red-eared sliders now outnumber it in many lowland waters, and hybridisation with Reeves's turtle, itself probably introduced to Japan, erodes its genetic integrity. River concrete-lining, dams, road deaths and predation by introduced raccoons add to the pressure. Japan's 2023 restrictions on releasing red-eared sliders, local slider removal projects and restoration of natural riverbanks help this endemic species.",
+    "weight": "~300–800 g",
+    "population": "Unknown; declining in lowlands",
+    "clutch": "~4–12 eggs, up to 2 clutches per season",
+    "dietItems": [
+      "Insects",
+      "Crustaceans",
+      "Fish",
+      "Snails",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Mountain streams",
+      "Rivers",
+      "Ponds",
+      "Rice paddies"
+    ],
+    "threats": [
+      "Invasive red-eared sliders",
+      "Hybridisation",
+      "River engineering",
+      "Introduced raccoons",
+      "Pet trade",
+      "Road deaths"
+    ]
+  },
+  "mauremys-leprosa": {
+    "appearance": "A tough, olive-brown to grey pond turtle with a low, oval carapace up to about 25 cm long and, in young animals, a low central keel. Juveniles often show orange spots on the carapace scutes that fade with age. The neck carries yellowish to orange stripes, and there is often an orange spot behind the eye. Its shell often looks scabby and corroded, which inspired its scientific name. Females are larger than males.",
+    "behavior": "It lives in rivers, streams, ponds and reservoirs of Spain, Portugal, southwestern France and northwestern Africa, tolerating warm, murky, nutrient-rich and even somewhat salty water better than most turtles. It is often seen basking in groups along rivers and reservoirs. It is an omnivore and scavenger, eating invertebrates, amphibians, fish, carrion and plants. In arid regions it aestivates when pools dry out.",
+    "reproduction": "Mating occurs mainly in spring and autumn, and females nest from May to July, laying clutches of about 1–13 eggs (average around 6), sometimes up to three times a season. Incubation lasts roughly 60–90 days, and sex is temperature-dependent. Females mature at about 7–10 years.",
+    "conservation": "The IUCN lists the Mediterranean pond turtle as Vulnerable. It is protected under the Bern Convention (Appendix II) and the EU Habitats Directive (Annexes II and IV), and by national laws in Spain, Portugal and France. Drought, water extraction, pollution and competition from introduced red-eared sliders are the main threats. Removing invasive sliders, restoring river habitats and maintaining water flow during droughts are important conservation measures.",
+    "weight": "~0.5–1 kg",
+    "population": "Unknown; declining in parts of its range",
+    "clutch": "1–13 eggs (average ~6), up to 3 clutches per season",
+    "dietItems": [
+      "Invertebrates",
+      "Amphibians",
+      "Fish",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Rivers and streams",
+      "Ponds",
+      "Reservoirs",
+      "Brackish pools"
+    ],
+    "threats": [
+      "Drought",
+      "Water extraction",
+      "Pollution",
+      "Invasive red-eared sliders"
+    ]
+  },
+  "mauremys-mutica": {
+    "appearance": "A modest-looking pond turtle with a smooth, brown to olive carapace up to about 19 cm long, a low central keel and, in older animals, a slightly flattened top. A yellowish stripe runs back from each eye along the side of the otherwise olive-brown head, and the plastron is pale, often bright yellow, with a dark blotch on each scute. The skin of the neck and limbs is yellowish to olive. The Yaeyama Islands subspecies, M. m. kami, is paler and more yellow than mainland animals.",
+    "behavior": "It lives in lowland wetlands of southern and eastern China, Taiwan, northern Vietnam and the Yaeyama Islands, using slow streams, ponds, marshes and rice paddies. It is mostly active by day, basking on banks and vegetation and foraging both in water and on nearby land. It is omnivorous, eating insects, snails, worms, fish, fruit and plants. In cooler parts of its range it hibernates for several winter months.",
+    "reproduction": "Mating takes place in spring and autumn, and females lay clutches of about 2–6 eggs, sometimes several times a year, in summer. Incubation lasts roughly 60–80 days, and sex is temperature-dependent. Maturity is reached in about 5–8 years.",
+    "conservation": "The IUCN lists the yellow pond turtle as Critically Endangered, and it has been on CITES Appendix II since 2003. Although farmed in large numbers in China, wild populations have crashed through collection for food, medicine and pets, and through drainage and pollution of lowland wetlands. It hybridises readily, and several supposed new species described from markets, such as Mauremys iversoni and Mauremys pritchardi, proved to be hybrids involving it. Protecting the remaining wild populations in Taiwan and the Yaeyamas, and keeping farmed animals out of the wild, are priorities.",
+    "weight": "~400–700 g",
+    "population": "Unknown; wild populations crashed",
+    "clutch": "~2–6 eggs, several clutches per year",
+    "dietItems": [
+      "Insects",
+      "Snails",
+      "Worms",
+      "Fish",
+      "Fruit",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Slow streams",
+      "Ponds and marshes",
+      "Rice paddies"
+    ],
+    "threats": [
+      "Collection for trade",
+      "Wetland drainage",
+      "Pollution",
+      "Hybridisation"
+    ]
+  },
+  "mauremys-nigricans": {
+    "appearance": "A dark pond turtle with a brown to almost black carapace up to about 30 cm in females (males reach about 18 cm) long, a low central keel and a slightly serrated rear edge. It hides a flash of colour: the underside of the neck, throat and limbs is marked with red or orange, brightest in young animals and fading with age, especially in females. The head is dark olive to grey with fine pale lines, and the plastron is yellowish with large dark blotches. Hatchlings have vivid scarlet necks and orange edges to the shell.",
+    "behavior": "It lives in clear hill streams, ponds and marshes in Guangdong and Guangxi in southern China. It is largely aquatic and omnivorous, eating invertebrates, fish, fruit and aquatic plants. It basks on rocks and banks. Wild individuals are now so rare that its behaviour in nature is poorly known.",
+    "reproduction": "Females lay clutches of about 3–8 eggs, sometimes more than once a year, in summer. Incubation lasts roughly 60–80 days, and sex is temperature-dependent. Maturity is reached at about 5–8 years in captivity.",
+    "conservation": "The IUCN lists the red-necked pond turtle as Endangered, and it was added to CITES Appendix II in 2013. Decades of collection for food and traditional medicine have made it very rare in the wild, and dams and pollution of hill streams add to the pressure. It is bred in Chinese turtle farms and by zoos and private keepers abroad. Its former name, Chinemys kwangtungensis, still appears in older literature.",
+    "weight": "~600 g–1 kg",
+    "population": "Unknown; very rare in the wild",
+    "clutch": "~3–8 eggs",
+    "dietItems": [
+      "Invertebrates",
+      "Fish",
+      "Fruit",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Clear hill streams",
+      "Ponds",
+      "Marshes"
+    ],
+    "threats": [
+      "Food and medicine trade",
+      "Dams",
+      "Stream pollution"
+    ]
+  },
+  "mauremys-reevesii": {
+    "appearance": "A sturdy pond turtle with a brown to olive carapace bearing three distinct keels, one down the centre and one along each side, which earned it the alternative name Chinese three-keeled pond turtle. Females reach about 30 cm, while males stay considerably smaller with longer, thicker tails. The head and neck are greyish to olive with irregular yellow-green lines and blotches, and the plastron is yellowish with large dark blotches. Older males often become completely black, a colour change called melanism that hides their head markings.",
+    "behavior": "It is one of the most familiar turtles in East Asia, living in ponds, marshes, slow rivers, canals and rice paddies from central and eastern China to Korea and Taiwan. It is active by day, basks frequently and is an opportunistic omnivore, eating snails, insects, worms, fish and plants. It tolerates cold winters, hibernating for several months on pond bottoms or in banks. It readily colonises farm ponds and park lakes.",
+    "reproduction": "Mating occurs mainly in spring, and females lay clutches of about 4–9 eggs, often two or three times between May and August. Incubation lasts roughly 60–80 days, and sex is temperature-dependent. Maturity is reached in about 5–8 years.",
+    "conservation": "The IUCN lists Reeves's turtle as Endangered, and its international trade is regulated under CITES. Millions are farmed in China for food, medicine and the pet trade, but genuinely wild populations have become scarce through collection, wetland loss and pollution. Genetic studies indicate that the Japanese population was introduced from Korea and China, probably in the 18th century, and it now hybridises with the native Japanese pond turtle. Identifying and protecting the remaining wild populations in China and Korea, and keeping farmed animals from mixing with them, are priorities.",
+    "weight": "~0.5–1.5 kg",
+    "population": "Unknown; abundant in farms, scarce in the wild",
+    "clutch": "~4–9 eggs, 2–3 clutches per year",
+    "dietItems": [
+      "Snails",
+      "Insects",
+      "Worms",
+      "Fish",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Ponds",
+      "Marshes",
+      "Slow rivers and canals",
+      "Rice paddies"
+    ],
+    "threats": [
+      "Collection for trade",
+      "Wetland loss",
+      "Pollution",
+      "Hybridisation"
+    ]
+  },
+  "mauremys-rivulata": {
+    "appearance": "A common, olive-grey to dark brown pond turtle with a low, oval, smooth carapace up to about 24 cm long. The grey neck carries fine pale yellowish or cream stripes, and the head has a few light lines running back from the eye. The plastron is dark, often almost black in adults. It was long treated as a subspecies of the Caspian turtle until genetic and morphological studies separated the two; it is the species found in the Balkans, Greece, Cyprus and the Levant.",
+    "behavior": "It forms sociable basking groups along rivers, streams, ponds, ditches and coastal marshes, sometimes stacking onto a single log or rock and diving en masse when disturbed. It is omnivorous, eating invertebrates, amphibians, fish, carrion and plants. It tolerates brackish water near coasts and quickly colonises man-made canals and reservoirs. In hot summers it may aestivate in mud when pools dry, and it hibernates in cooler upland areas.",
+    "reproduction": "Mating occurs in spring, and females nest from May to July, laying clutches of about 4–8 eggs, often twice a season. Incubation lasts roughly 60–80 days, and sex is temperature-dependent. Maturity is reached at about 6–8 years.",
+    "conservation": "The IUCN lists the Balkan pond turtle as Least Concern, as it remains widespread and often common. It is protected under the Bern Convention (Appendix II) and the EU Habitats Directive (Annexes II and IV), which require member states such as Greece, Croatia and Cyprus to safeguard its habitats. Local declines are caused by wetland drainage, water extraction for irrigation, pollution and road deaths. Keeping summer water in streams and preventing the release of invasive red-eared sliders help keep it common.",
+    "weight": "~0.5–1 kg",
+    "population": "Unknown; widespread and common",
+    "clutch": "~4–8 eggs, often 2 clutches per season",
+    "dietItems": [
+      "Invertebrates",
+      "Amphibians",
+      "Fish",
+      "Carrion",
+      "Aquatic plants"
+    ],
+    "habitats": [
+      "Streams and rivers",
+      "Ponds and ditches",
+      "Coastal marshes"
+    ],
+    "threats": [
+      "Wetland drainage",
+      "Water extraction",
+      "Pollution",
+      "Road deaths",
+      "Invasive sliders"
+    ]
+  },
+  "mauremys-sinensis": {
+    "appearance": "A sleek, highly aquatic pond turtle with a brown to black carapace up to about 27 cm long, with three low keels in younger animals. Its head and neck are covered in numerous fine yellow-green to yellow stripes, more than almost any other Asian pond turtle, which gives it its common name. The plastron is yellowish with a dark blotch on each scute. Females are noticeably larger than males; the species was formerly placed in the genus Ocadia.",
+    "behavior": "It lives in lowland ponds, canals, slow rivers and marshes, and is mostly active by day. It basks frequently on banks and logs but seldom leaves the water otherwise. Adults lean towards plants, eating aquatic vegetation and fallen fruit, while juveniles take more snails, insects and fish. In cooler parts of its range it becomes inactive in winter.",
+    "reproduction": "Females lay clutches of about 5–20 eggs, often several times a year from spring to summer. Incubation lasts roughly 60–80 days, and sex is temperature-dependent. Maturity is reached in about 4–6 years.",
+    "conservation": "The IUCN lists the Chinese stripe-necked turtle as Critically Endangered, and its international trade is regulated under CITES. It is farmed in enormous numbers for food and the pet trade, yet natural populations in mainland China and Vietnam have been devastated by overharvesting and loss of lowland wetlands, and Taiwan now holds some of the best remaining wild populations. Escaped and released farm animals have turned up in several countries, and it hybridises with other species: market turtles once described as Ocadia glyphistoma and Ocadia philippeni proved to be its hybrids. Protecting wild wetlands and keeping farmed animals out of the wild are priorities.",
+    "weight": "~0.5–1.5 kg",
+    "population": "Unknown; wild populations critically depleted",
+    "clutch": "~5–20 eggs, several clutches per year",
+    "dietItems": [
+      "Aquatic plants",
+      "Fallen fruit",
+      "Snails",
+      "Insects",
+      "Fish"
+    ],
+    "habitats": [
+      "Lowland ponds",
+      "Canals",
+      "Slow rivers",
+      "Marshes"
+    ],
+    "threats": [
+      "Overharvesting",
+      "Wetland loss",
+      "Genetic pollution from farms",
+      "Hybridisation"
+    ]
+  }
+}
