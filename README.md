@@ -1,42 +1,56 @@
 # 🐢 Carapace: Which turtle are you?
 
+**Live at https://carapace.canutoth.workers.dev**
+
 A 67-question personality quiz that matches you with one of **431 turtle species**: every living turtle and tortoise, the recently extinct ones, and 63 fossil species from deep time. It comes with a searchable field guide where anyone can read about each species and leave anonymous comments.
 
-## Run it
+- **The quiz** runs entirely in the browser: answers map to 14 biological traits, and the closest species wins (with region and family votes as tie-breakers). Progress is saved, so it survives a closed tab.
+- **The result** explains itself: shared traits, a side-by-side "shell-print" of you and your turtle, and the next five closest species. People can rate the match or say which turtle they really are, and that feedback retrains the model.
+- **The field guide** lists every species with photos, field notes, a full profile for each one, search, filters and comments without an account.
+- **The model** was tuned on 300 simulated personas and is checked by a simulator and a test suite. Every choice and its measurements are in [docs/DESIGN.md](docs/DESIGN.md).
 
-Needs **Node.js 22.5 or newer**. The server has no dependencies and needs nothing installed.
+## Run it locally
 
-```bash
-node server.js            # → http://localhost:3000   (PORT=8080 node server.js to change)
-```
-
-Data is stored in `data/carapace.sqlite`, which is created automatically.
-
-## Deploying to Cloudflare (free)
-
-The same site also runs on Cloudflare Workers + D1, inside the free plan. `public/` is served as static assets and `worker/index.js` runs the same api routes against a D1 (SQLite) database. The free plan allows 10 ms of CPU per request, which is plenty to predict (< 1 ms) but not to retrain, so training runs offline (`npm run cf:retrain`, or daily from the GitHub action).
-
-Once, to set it up:
+Needs **Node.js 22.5 or newer**. The server itself has no dependencies.
 
 ```bash
-npm install                                   # installs wrangler (the only dependency, dev only)
-npx wrangler login                            # opens the browser to log in to cloudflare
-npx wrangler d1 create carapace               # prints a database_id: paste it into wrangler.jsonc
-npx wrangler secret put IP_SALT               # any long random string, salts the hashed ips
+npm start                 # → http://localhost:3000   (PORT=8080 npm start to change)
+npm run dev               # same, restarts when a file changes
 ```
 
-Then, every time you want to publish:
+Data is stored in `data/carapace.sqlite` (created automatically, not tracked by git).
+
+## Deploy (Cloudflare Workers + D1, free plan)
+
+The live site runs on Cloudflare: `public/` is served as static assets and `worker/index.js` runs the same api routes as the Node server against a D1 (SQLite) database. Everything is already set up in `wrangler.jsonc`, so publishing a change is:
 
 ```bash
-npm run cf:deploy                             # applies migrations/ to d1, then deploys
+npm install               # once, installs wrangler (dev only)
+npm run cf:deploy         # applies migrations/ to d1, then deploys
 ```
 
-The site goes live at `https://carapace.<your-subdomain>.workers.dev` (a custom domain can be added in the Cloudflare dashboard).
+The free plan allows 10 ms of CPU per request: plenty to predict (< 1 ms), not enough to retrain. So the model's calibration is computed at build time and retraining runs offline:
 
-- **Try it locally first:** `npm run cf:dev` → http://localhost:8787, with a local D1 in `.wrangler/`.
-- **Retrain the model** from the feedback in D1: `npm run cf:retrain` (add `-- --local` for the dev database). The worker picks the new params up within a minute.
-- **Daily retrain:** `.github/workflows/retrain.yml` runs it every night once the repo has the secrets `CLOUDFLARE_API_TOKEN` (a token with D1 edit permission) and `CLOUDFLARE_ACCOUNT_ID`.
-- **Read the data:** `npx wrangler d1 execute carapace --remote --command "SELECT COUNT(*) FROM results"`.
+- `npm run cf:retrain` pulls every feedback row from D1, retrains and writes the params back. The site picks them up within a minute.
+- `.github/workflows/retrain.yml` does the same every night, once the repo has the secrets `CLOUDFLARE_API_TOKEN` (a token with D1 edit permission) and `CLOUDFLARE_ACCOUNT_ID`.
+
+Other useful commands:
+
+```bash
+npm run cf:dev            # the cloudflare version locally → http://localhost:8787, with a local d1 in .wrangler/
+npx wrangler d1 execute carapace --remote --command "SELECT COUNT(*) FROM results"   # query the live data
+```
+
+<details>
+<summary>Setting it up on a new Cloudflare account</summary>
+
+```bash
+npx wrangler login
+npx wrangler d1 create carapace           # paste the printed database_id into wrangler.jsonc
+npx wrangler secret put IP_SALT           # any long random string, salts the hashed ips
+npm run cf:deploy                         # the first time, it asks for a workers.dev subdomain
+```
+</details>
 
 ## Project layout
 
@@ -56,6 +70,7 @@ worker/
   model.js                  predict-only model, params trained offline and read from d1
 migrations/*.sql            the database schema, for d1 and node
 wrangler.jsonc              cloudflare config
+.github/workflows/          nightly model retrain on cloudflare
 public/
   index.html, css/          turtle-themed single-page app
   js/app.js                 boot + hash router
@@ -97,3 +112,8 @@ docs/DETAILS_SCHEMA.md      field-guide schema
    node scripts/personas/fit.mjs      # how the model does on the llm personas (--cv to compare tuning strategies)
    ```
    A photo found to show the wrong species goes in `REJECTED_PHOTOS` in `scripts/build-data.mjs`.
+4. Publish with `npm run cf:deploy`.
+
+## Editing questions
+
+Questions and their trait targets live in `public/js/questions.js`. Persona-fitted targets from `public/js/tuning.js` are applied on top, and only while a question's text is unchanged, so editing a question's wording drops its tuning (`check-model.mjs` flags those). To refit after editing, run `node scripts/personas/fit.mjs --write`.
