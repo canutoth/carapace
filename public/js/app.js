@@ -13,6 +13,7 @@ import { viewResult } from './views/result.js';
 import { viewCatalog } from './views/catalog.js';
 import { viewSpecies } from './views/species.js';
 import { viewAbout } from './views/about.js';
+import { viewInvolved } from './views/involved.js';
 
 const main = document.getElementById('main');
 const DEFAULT_TITLE = 'Carapace · Which Turtle Are You?';
@@ -45,6 +46,7 @@ function route() {
   else if (page === 'catalog') viewCatalog(main, params);
   else if (page === 'species' && known) viewSpecies(main, arg);
   else if (page === 'about') viewAbout(main);
+  else if (page === 'get-involved') viewInvolved(main);
   else viewNotFound();
   window.scrollTo({ top: 0, behavior: 'instant' });
 }

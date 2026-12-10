@@ -75,10 +75,13 @@ p { margin: 0 0 1em; }
 .nav a { color: var(--sand-200); text-decoration: none; font-weight: 700; padding: 8px 14px; border-radius: 999px; font-size: .95rem; transition: background .2s; }
 .nav a:hover { background: rgba(255,255,255,.08); }
 .nav a.active { background: var(--shell-500); color: var(--sea-900); }
+.nav .short { display: none; } /* shorter labels so four links fit on a phone */
 @media (max-width: 640px) {
   .brand span { display: none; }
   .nav { flex-wrap: nowrap; gap: 0; }
   .nav a { padding: 6px 8px; font-size: .82rem; white-space: nowrap; }
+  .nav .long { display: none; }
+  .nav .short { display: inline; }
 }
 
 /* buttons + pills */
@@ -337,6 +340,20 @@ mark { background: #ffe8a6; color: inherit; border-radius: 3px; padding: 0 2px; 
 .facts dd { margin: 0; }
 .funfact { display: flex; gap: 14px; align-items: flex-start; background: linear-gradient(135deg, #fff4d8, #fbe7bd); border-radius: var(--radius); padding: 18px 20px; margin: 20px 0; border: 1px solid #f0d697; }
 .funfact .ico { font-size: 1.8rem; }
+
+/* get involved */
+.funfact.wip { align-items: center; }
+.channels { display: flex; flex-direction: column; gap: 12px; margin: 8px 0 32px; }
+.channels .channel { margin: 0; padding: 18px 22px; display: grid; grid-template-columns: 2.4rem 1fr auto; align-items: center; column-gap: 18px; }
+.channel-ico { font-size: 1.8rem; line-height: 1; text-align: center; }
+.channel h3 { margin: 0; }
+.channel p { margin: 4px 0 0; }
+.channel .soon { white-space: nowrap; opacity: .8; }
+@media (max-width: 560px) {
+  .channels .channel { grid-template-columns: 2rem 1fr; column-gap: 14px; row-gap: 10px; align-items: start; }
+  .channel-ico { font-size: 1.5rem; }
+  .channel .soon { grid-column: 2; justify-self: start; }
+}
 .lead-text { font-size: 1.12rem; }
 .persona { background: linear-gradient(135deg, var(--sea-800), var(--sea-700)); color: var(--sand-100); border-radius: var(--radius); padding: clamp(22px, 3vw, 32px); margin-top: 24px; }
 .persona h3 { color: var(--shell-500); }

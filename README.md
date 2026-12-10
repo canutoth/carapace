@@ -74,7 +74,7 @@ wrangler.jsonc              cloudflare config
 public/
   index.html, css/          turtle-themed single-page app
   js/app.js                 boot + hash router
-  js/views/                 one module per page: home, quiz, result, catalog, species, about
+  js/views/                 one module per page: home, quiz, result, catalog, species, about, get involved
   js/ui/                    svg art, photos + credits, diet/habitat icons, shared markup
   js/lib/                   dom, api, localStorage, text and seeded-rng helpers
   js/model.js               the decision model, shared by browser and server
