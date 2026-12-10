@@ -1,1 +1,6 @@
 /.claude
+node_modules/
+.wrangler/
+.dev.vars
+worker/generated/
+data/*.sqlite*

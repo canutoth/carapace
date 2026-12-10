@@ -1,0 +1,377 @@
+[
+ {
+  "pid": "p151",
+  "bio": "Marisol, 34, lives in a humid apartment near the estuary in Guayaquil, where she has worked as a pharmacy technician for nine years and has no plans to leave. Tiny and soft-spoken, she takes up almost no room on the bus and apologizes when others bump her. Weekends mean kayaking mangrove channels alone rather than going to any party. She eats fish and chicken with plenty of plantain, stays up late painting odd little frogs on pebbles, and keeps the fan off because she craves heat. She cries at films, avoids arguments, and prefers new gadgets to museums. She plans loosely past next month and gets flustered when her routine breaks.",
+  "style": "normal"
+ },
+ {
+  "pid": "p152",
+  "bio": "Tendai, 47, is a high school geography teacher in Manchester, England, with Zimbabwean parents and a lifelong pull toward southern Africa. He is a thoughtful, steady man who rarely raises his voice, and he is guarded about his feelings, handling criticism with a calm, unbothered face. Average build, average habits: he walks to work, eats a bit of everything, and goes to bed around eleven, though he reads late. He plans pensions and school terms carefully but enjoys the occasional spontaneous city break. He likes busy dinners but needs a quiet Sunday. Hot weather is his favorite; he hates the English drizzle and spends August in Harare when he can. He is more modern than historical.",
+  "style": "normal"
+ },
+ {
+  "pid": "p153",
+  "bio": "Camila, 29, is a barista and part-time swim coach in Lisbon who grew up partly in Medellín and still hums cumbia while making flat whites. She swims in the Atlantic most mornings and takes any beach trip offered. Small and wiry, she stays out of trouble but will politely stand her ground. She loves ceviche, grilled meat and fried everything, and will try whatever a street vendor hands her. She adapts easily to new flatmates and cities, though she likes a coffee ritual. Midweek she is mostly in bed by midnight. Not much of a planner, she can't say where she'll be in five years. She loves new music, phones and apps, and finds ruins a bit dull.",
+  "style": "normal"
+ },
+ {
+  "pid": "p154",
+  "bio": "Walter, 62, is a retired postal supervisor in Duluth, Minnesota, living in the house he bought in 1991. A vegetarian since a heart scare, he cooks lentil stews and grows beans in raised beds. He is a large-ish, easy-moving man with a measured manner who avoids confrontation, and prefers fishing alone on shore to boat parties. Mornings are slow, though he is oddly alert at ten at night. He's lived within thirty miles of home forever, and likes his routine: same diner, same trail, same radio show. His savings are carefully planned for twenty years out. Cold winters suit him. He is conventional and drily humorous, and thinks old things should be kept but not obsessed over.",
+  "style": "normal"
+ },
+ {
+  "pid": "p155",
+  "bio": "Dani, 41, runs a small marine-supply shop in Key West, and has lived on a sailboat since her divorce. She swims before sunrise every day and is asleep by nine. Petite and cheerful, she's gregarious to the point of hosting dockside barbecues for forty neighbors, grilling grouper, steak and the odd sausage. She is gentle, conflict-averse and does not enjoy taking charge. She takes jobs and weather as they come, saving little. The sun and the tropical air are her home; she wilts below fifty degrees. She wears mismatched shoes, collects vintage ship radios, and is moderately restless. She's never stayed far from the Gulf coast, and she loves old shipwreck stories. She admits she sometimes jokes through the questions in a quiz.",
+  "style": "joker"
+ },
+ {
+  "pid": "p156",
+  "bio": "Pete, 55, is a lifeguard-turned-pool-manager in San Diego who has the Pacific in his bones. He swims laps at dawn and goes to bed with the news at nine. Small-framed and mild, he avoids arguments and apologizes first. He is a lively, sociable man whose house is always full of neighbors, grandkids and friends from the swim club. He eats mostly fish and rice, with occasional chicken. He is fairly conventional, thick with routines, though he manages when plans change. His wife handles the retirement spreadsheets, and he is happy planning only a month ahead. He prefers mild coastal weather, from cool mornings to warm afternoons. He loves modern surf tech and has zero interest in history museums. He's a decent hiker but never leaves California.",
+  "style": "normal"
+ },
+ {
+  "pid": "p157",
+  "bio": "Nomvula, 38, is a veterinary nurse in Cape Town who is happiest on any terrain, whether trail runs on Table Mountain or chilly weekends in the Karoo. She is practical and adaptable, and has lived in four cities in six years without trouble. Medium-sized and sturdy, she holds her own at a braai and will happily eat a whole plate of boerewors and then a salad. She tends to be a bit wary and quick to defend herself, and she's slow to share her private worries. She likes a small circle of friends and quiet evenings. A normal early-bird and sleeper, she plans some, improvises more. She has no great love of heat or cold, nor of history, and likes simple modern things.",
+  "style": "normal"
+ },
+ {
+  "pid": "p158",
+  "bio": "Jack, 36, is a surf instructor in Byron Bay, Australia, who got his mellow nature from his mum's Fijian family and likes tropical places everywhere. He's in the sea every morning, and takes boat trips whenever possible. Medium build, easygoing, he's neither shy nor a fighter and gets along with most people. He eats a little of everything and doesn't fuss about meals. He likes company on the beach but takes a quiet night in as well. He is balanced: goes to bed around eleven, plans a little, spontaneous a little. A few oddities such as collecting driftwood, but he's mostly ordinary. He loves heat and humidity, travels once or twice a year, and is more into new surfboard tech than ancient history.",
+  "style": "normal"
+ },
+ {
+  "pid": "p159",
+  "bio": "Luz Marina, 44, is an outspoken charter boat captain in Fort Lauderdale, with Colombian roots and a huge appetite for tropical places. She is in the water daily, and she'll argue with a dockmaster or a customer without a flinch. Broad-shouldered and loud, she takes up plenty of room and likes it. She is a prodigious meat and seafood eater, happiest with a grill and a dozen friends, but she disappears alone for peace sometimes. She plans her seasons well ahead, and she is up at six but happy anywhere. Wide-ranging, she'll fly anywhere for a week. Fairly conventional, rarely quiet, she feels heat is life itself. She wants history to stay in books and loves new tech boats.",
+  "style": "normal"
+ },
+ {
+  "pid": "p160",
+  "bio": "Ricardo, 52, is a tall, heavyset engineer from Lima who loves the Pacific and spends weekends diving and fishing off Paracas. He is also an amateur archaeologist, obsessed with pre-Inca civilizations, and he reads about Chavín and Caral nightly. Warm places suit him best; he finds the highlands too cold. He plans the next decade in detail, from savings to retirement, yet is not hurried. He's steady in meetings, a good listener who stands firm when it matters. He eats a bit of everything, preferring ceviche. He's mostly a day person, and a bit of a homebody who dislikes unfamiliar routines, but loves family gatherings. He says he answers as the calmer, more disciplined man he'd like to be.",
+  "style": "aspirational"
+ },
+ {
+  "pid": "p161",
+  "bio": "Marta, 58, is a towering, big-voiced marine biologist in Cartagena, Colombia, who has spent her career in coral reefs and warm seas. She is fearless in arguments with officials and happily takes over any room. She plans her research years out, and fossils and prehistoric seas fascinate her; her flat is full of ammonites and old maps. A confirmed meat and seafood eater, she grills lavishly. She's up early, and she travels for field work when needed, but loves home. Rather conventional in dress and taste, she is adaptable enough to work on any research ship but prefers company: students and friends crowd her kitchen. She is unfazed by criticism and almost never rushes. Heat is her climate.",
+  "style": "normal"
+ },
+ {
+  "pid": "p162",
+  "bio": "Harold, 71, is a retired bookkeeper in Fargo, North Dakota, who built his small life around the same quiet house. He's a short, slender man who barely takes up a chair, and he is silent in most company. He is soft-hearted, which he hides under a thick skin, and hardly lets anyone in; he walks away from disagreements. He lives on rice, vegetables and cheese, and has not eaten meat for years. He plans for decades: bills paid early, will updated. Cold winters suit him and heat gives him headaches. He is stubbornly strict about routine, with trouble with changes, but dislikes rushing. He loves modern gadgets, and dryly mocks nostalgic types. A conventional man.",
+  "style": "normal"
+ },
+ {
+  "pid": "p163",
+  "bio": "Adaeze, 33, is a Nigerian-British corporate lawyer in Houston who wasn't built to back down. She swims at the club most mornings, is early to bed and early to rise, and thrives on a full schedule. Tall and confident, she likes a big family dinner, and eats plenty of meat, though she enjoys vegetables too. She lives wherever the firm sends her, and has adapted to three countries. She's cautious and a little shielded with strangers, treating her emotions as private. She makes five-year plans but allows detours. Hot weather is her friend, with Lagos Decembers her favorite. Fashion and gadgets keep her modern, and she has little patience for dusty history. She's occasionally restless.",
+  "style": "normal"
+ },
+ {
+  "pid": "p164",
+  "bio": "Kofi, 66, is a retired civil servant in a small town near Kumasi, Ghana, who rarely leaves it. He is compact and quiet, and is happiest alone in his garden among the cassava, beans and tomatoes. He does not eat meat. He is a gentle, unfussy man who avoids any argument, and he stays unhurried, napping in the afternoon. He's an evening person who tinkers with his radio late. Somewhat set in his ways, he is a stickler for how things are done and has little taste for new places. He lives by the day, not saving much. He prefers mild weather, doesn't care for dust or crowds, and is plainly modern: he likes his phone and television.",
+  "style": "normal"
+ },
+ {
+  "pid": "p165",
+  "bio": "Brendan, 27, is a Queensland crocodile-park guide and weekend spearfisher who moved to Cairns from Perth to be near warm water. He is in the sea daily and loves tropical fish, but he eats a lot of everything he catches: steak, snags, prawns. Small and wiry, he's friendly, gentle and a bit shy in a fight. Not much of a social animal; he prefers heading out with one mate or alone. He sleeps and wakes at ordinary hours, adapts readily when plans fall through, and is not guarded; people read him easily. He collects weird hats and talks to cockatoos. Heat is his comfort. He lives for now, likes new tech, and takes the quiz fast on first instinct.",
+  "style": "rushed"
+ },
+ {
+  "pid": "p166",
+  "bio": "Sione, 31, is a Tongan-Australian electrician in Brisbane, living for the next surf session. He swims or surfs most mornings and loves anything tropical, whether Samoa or Queensland. He is solidly average in build, calm in a row, and generally avoids picking fights. He's got a few close mates and some family, and avoids big parties. A confident carnivore, he grills sausages and fish whenever possible. He's a regular sleeper, adjusting to shift work all right. His family is close and he sends money home, but he doesn't plan more than the year. He loves warm nights, new phones and not much history; he spends holidays mostly at home, a short drive from the beach. A little goofy but mostly conventional.",
+  "style": "normal"
+ },
+ {
+  "pid": "p167",
+  "bio": "Valentina, 40, is a primary school teacher in Montevideo who loves the sea though she rarely leaves Uruguay. She is a steady swimmer, floating each summer morning in the Rambla's warm water, and hangs washing outdoors to catch the sunshine. She's medium-sized, soft-spoken and easy to talk to, willing to say her piece but rarely harsh. She likes a quiet life with a couple of close friends, and a plate of asado every Sunday alongside salad. She's a bit of a night reader, and generally flexible, though ready with a plan for school terms. She finds modern city life fine, and her interest in old history extends to family stories. Warm weather suits her better than winter.",
+  "style": "normal"
+ },
+ {
+  "pid": "p168",
+  "bio": "Gordon, 59, is a retired park ranger in Montana, a broad, calm man who loves the empty ranges and the cold more than anything. He's vegetarian by choice after decades of hunting seasons, and he grows a big garden. He is fairly gentle and avoids confrontation, preferring his own company and a dog. He keeps a regular schedule, goes to bed late and sleeps in, is careful with his savings, and thinks well ahead. He has hardly left Montana but happily drives around the state in his truck. Guarded about his troubles, he's thick-skinned in public. He's a plain, conventional man, interested in modern conservation, not so much history. Cool mountain weather is his favorite.",
+  "style": "normal"
+ },
+ {
+  "pid": "p169",
+  "bio": "Isla, 37, is a sailor and ship's navigator who spends most of the year on ocean crossings and has not had a permanent address in a decade. She swims every day she can and feels strange on a flat landmass. Big, strong and loud-laughing, she dominates a deck. She'll argue with a captain if need be. She likes quiet watches on her own better than shore parties, and eats mainly vegetables, grains and a little cheese; she hates killing anything. A morning person, she is thoroughly conventional in taste, plans her passages meticulously, and is steady but a bit tense. She is moderately fond of heat and nearly indifferent to history; she is firmly modern. Her heart belongs to open ocean.",
+  "style": "normal"
+ },
+ {
+  "pid": "p170",
+  "bio": "Terrence, 49, is a Louisiana shrimp-boat deckhand who cooks gumbo for half the parish on Sundays. He is a medium, soft-spoken man who stays out of arguments. He loves the bayou, fishing and the warm humid air. He is generally a solitary type but enjoys a local bar. He eats everything, mostly seafood and sausage, and is nocturnal enough to enjoy night fishing. He is somewhat guarded and does not talk about his feelings, but not sullen. He adapts to hard times and different jobs when needed, rarely plans beyond the season, and cares little for the past. He seldom travels farther than Texas. Hot weather is welcome. He sometimes picks the funniest answer in a quiz, just for the laugh.",
+  "style": "joker"
+ },
+ {
+  "pid": "p171",
+  "bio": "Eleanor, 63, is a tiny librarian in Maine who loves the lakes and the cold. She's gentle and thoughtful, and a bit shy; she avoids crowds, and her closest company is her cat and a few friends. She is a sturdy, careful character, well guarded and hard to ruffle, with a hint of private sentimentality. She eats a bit of everything, and likes to stay up reading until midnight. She mostly stays at home, takes the same walks, and likes things the way they are. Planning is modest, and she is at ease with a plain life. She loves swimming in cold lakes in the summer but doesn't seek the sea. She is rather practical and modern, and a little traditional.",
+  "style": "normal"
+ },
+ {
+  "pid": "p172",
+  "bio": "Zawadi, 22, is a university drama student in Nairobi who is tall for a girl and has a lot of presence. She lives for hot weather and cannot stand the cold. She is restless, impulsive and always has a plan to travel to somewhere new. She is gregarious in smallish groups and eats a lot of meat. She wears bright secondhand clothes, and shaves her hair weirdly. Nights are her best time, and she sleeps until noon. She thinks nothing of the future and lives in the moment, and she dislikes water and rarely swims. She is at ease with strangers and happy anywhere. Not easily offended but often impatient. She adores old stories, ancient Egypt and archaeology, and drives her friends wild by talking about it.",
+  "style": "normal"
+ },
+ {
+  "pid": "p173",
+  "bio": "Amara, 45, is a Nigerian-American physician assistant in Atlanta who loves the beach more than most things. She swims often, but she keeps a steady schedule at work. She is of average build, with a balanced temperament and a measured way of speaking. She eats well, a bit of chicken, a lot of greens, and does not obsess. She feels at home in new places and has relocated for work, easily making friends. She is not very quirky, in fact a little conventional. Warm weather is her great love, and she holidays in Lagos and Cancun. She's cautious, soft at heart, but keeps a front of professionalism. History interests her only a little, and she's mostly modern in taste.",
+  "style": "normal"
+ },
+ {
+  "pid": "p174",
+  "bio": "Hery, 53, is a Malagasy vanilla-farm owner who lives in a small village in the northeast of the island, with a broad, soft-spoken manner. He doesn't eat meat or fish, preferring rice, beans and greens. He's close to nobody outside family and rarely leaves the district. He's a night person who sits out until late with his radio, and he sleeps in. He is guarded, calm in the face of trouble, and fully rooted in his farm routine: specialist skills, changes unsettle him. He wears odd hats and tells wild jokes. He prays and plans for his children's future, and the heat and humidity are home to him. He loves old tales, family tombs and the legends of the ancestors.",
+  "style": "normal"
+ },
+ {
+  "pid": "p175",
+  "bio": "Brenda, 57, is a freight-train dispatcher in Ohio who is strong, practical and unafraid of anyone. She likes to travel when she can and has visited all the states, and is fairly widely traveled. She's a night owl, working evening shifts, and eats all kinds of things. She's average in size, bold and sociable at work but she loves to drive alone. She likes planning her pension and a couple of years of holidays. She is a bit thick-skinned, with a layer of protection, and fairly quirky. She prefers cold, crisp weather and snowmobiling to beaches, and doesn't like swimming. She is modern in outlook. She admits she answers a quiz as the more adventurous person she'd like to be.",
+  "style": "aspirational"
+ },
+ {
+  "pid": "p176",
+  "bio": "Mei Lin, 28, is a Chinese-Canadian ocean-swimming instructor in Vancouver with a love for her grandmother's Guangzhou. She swims in the cold bay all year, and she's up at the crack of dawn. She is medium in build, with strong, sure moves, and enjoys long-range planning: she already has savings goals and a career map. She likes a small group of friends and a big family dinner, and prefers a quiet life to crowds. Her diet is mostly vegetables and fish, but sometimes pork. She is fairly adaptable but likes order. She's a little shy and doesn't like arguing, though she is guarded about private matters. Fairly conventional, with a hint of fidgety energy, she likes warm weather and modern cities.",
+  "style": "normal"
+ },
+ {
+  "pid": "p177",
+  "bio": "Captain Jorge, 61, a Greek-born ship master living on a container ship, hasn't lived on land for years. He is in the sea every possible moment and thinks nothing of crossing the Atlantic. He's big and well-built but not loud, and likes quiet in a room. He's a restless soul, always moving, and eats a mix of everything. He sleeps odd hours at sea, goes to bed early on land, and has few close friends but warm ones. He's gentle, and dislikes confrontation. He's uninterested in long plans, since the sea decides. He enjoys warm weather but is happy in any. Classical Greek history and ancient ships fascinate him, and he reads Homer on every voyage.",
+  "style": "normal"
+ },
+ {
+  "pid": "p178",
+  "bio": "Hugo, 39, is a quiet librarian in Santiago who dislikes water and prefers walking in dry, high hills. He is a vegetarian who bakes bread and makes lentil soup. He is of medium height and finds it easy to be alone. He is mildly shy and does not enjoy conflicts, but is calm. He likes his habits, and moves slowly in life: the same café and the same bench. He's a regular sleeper and lives mostly day by day. He's easygoing but a bit of a worrier. He's fairly cool and prefers moderate weather. He prefers to take small trips around Chile and likes modern novels and electronics to old history. He's a standard, ordinary man who likes it that way.",
+  "style": "normal"
+ },
+ {
+  "pid": "p179",
+  "bio": "Kai, 32, is a dive-boat skipper in Cairns with Pacific Islander roots who hasn't lived far from the Barrier Reef in years. He's in the water all day, spearfishing for dinner, and eats seafood and steak with gusto. He's a solid medium build, relaxed, friendly with everyone, with a quirky love of rubber ducks and weird songs. He stays up late fishing under the moon and dozes in the morning. He's hardly guarded, quite open, and a good listener. He adapts quickly and plans little, living for the weather. He prefers tropical heat to anything. He's pretty modern, and likes new dive gear and gadgets. He rarely leaves Queensland, but he'd travel around Pacific islands.",
+  "style": "normal"
+ },
+ {
+  "pid": "p180",
+  "bio": "Gladys, 74, is a retired church secretary in rural Wisconsin who has lived in the same two-story house for fifty years. She is a petite, quiet woman who avoids conflict and has never raised her voice. She's reserved, with a tough exterior but a soft heart underneath, and hardly leaves the county. She likes cold winters and sits at the window with tea. She eats mostly vegetables, bread and eggs. She is up early, plans her garden for the entire year, and a stickler for routine. She dislikes surprises and unfamiliar food. Her tastes are traditional, though she enjoys a bit of tablet fun. She rushed through the quiz answers, going by first instinct.",
+  "style": "rushed"
+ },
+ {
+  "pid": "p181",
+  "bio": "Haruto, 35, is a Japanese-born marine engineer living in Singapore, and he is a champion swimmer in his company's triathlon team. He travels for work constantly, from Busan to Rotterdam, and is always on the move. He's a bit above average in size, impressive in person, and works hard on a precise plan for his career. He likes a quiet evening alone rather than a loud party. He's mostly a day person, adapting easily to new places. He eats a lot of fish and rice, and is a vegetarian on Mondays. He shows less emotion than most, tends to fix things himself and is thick-skinned. He loves warm humid weather, and his heart is in modern technology.",
+  "style": "normal"
+ },
+ {
+  "pid": "p182",
+  "bio": "Tariq, 43, is a Pakistani-British taxi driver in Birmingham who is a gentle, balanced man. He loves old Mughal history and reads about archaeology on his breaks. He's average height, average weight, and moderate in everything: a bit of meat, a bit of rice, a little tea. He is polite but not a pushover, and is neither shy nor loud. He likes his family dinners and the odd cricket match, not big crowds. His job requires adaptability and he copes with the city fine. A regular sleeper, he plans moderately, buys a house over time, takes a holiday home to Lahore every few years. He wears a mild amount of armor, and his sense of humor is peculiar but not wild.",
+  "style": "normal"
+ },
+ {
+  "pid": "p183",
+  "bio": "Nia, 40, is an oceanographer who spends most of her year on research vessels in the Pacific and Southern oceans. She has barely any home, and swims every chance she gets. She's a big, strong woman with a booming laugh, and she's firm but fair. She's not a party person, and likes her own company on watch. She eats a mix of seafood and vegetables, keeps flexible sleep hours and plans her cruises many months in advance. She's not too hot or cold; she copes with both. She's moderately quirky and restless. Her love of deep time is plain: she is fascinated by old ocean sediments, ancient seas and the fossil record, and talks about them constantly.",
+  "style": "normal"
+ },
+ {
+  "pid": "p184",
+  "bio": "Raj, 46, is a very large, loud, joyful chef in Mumbai who is happiest at his tandoor and in the monsoon rain. He swims in the sea, eats vast quantities of lamb, fish and chicken, and is rarely alone. He is the sort who stays up cooking until four in the morning and sleeps through the next day. He is entirely open, with no guard, and cries at weddings. He has always had a gloriously weird personality: wears purple turbans, sings to the customers. He is a loner at heart who saves every rupee for his daughters. He does not care for change, though, and rarely leaves his neighborhood. Heat is his climate. He is slow in his movements and a modernist who loves pop music.",
+  "style": "normal"
+ },
+ {
+  "pid": "p185",
+  "bio": "Patrick, 51, is a plumber in Pittsburgh, a mild, somewhat guarded man of smallish build. He swims at the Y on Saturdays and eats a lot of chicken and sausages. He is a regular man with plain tastes, quiet and gentle, but doesn't let people walk over him. He generally sleeps early, and he has a few close friends but prefers to be left alone. He plans for retirement steadily and is quite well organized. He is flexible but dislikes chaos. He doesn't like extremes of weather but prefers warm days. He enjoys gadgets and sports on TV, and has no interest in history. He is an occasional joker and sometimes picks the funniest answer in a quiz.",
+  "style": "joker"
+ },
+ {
+  "pid": "p186",
+  "bio": "Eleni, 48, is a Greek archaeologist's assistant on the island of Rhodes who swims daily in the Aegean. She is an old soul in an ancient place: the history of every stone interests her, and she is certain that she is meant to live among ruins. She is of average size, gregarious and loves long lunches with a table of friends. She has a quirky bent, always wearing amber jewelry and talking to her donkey. She eats seafood and lamb, and also cheese and salads. She's a warm-weather lover who goes to bed late. She's open and rather easily hurt but speaks up for her friends. She is adaptable, takes on new tasks easily and plans her digs seasonally.",
+  "style": "normal"
+ },
+ {
+  "pid": "p187",
+  "bio": "Dale, 44, is a tiny, wiry roofer in Nebraska who is quiet but a little tough. He is a hard worker and sticks to a day plan, up with the sun and in bed at nine. He is a bit guarded, but has a wry smile. He drinks a beer on his back porch, grills steaks and burgers, and enjoys a few close friends but not a crowd. He is a changeable man, and when work takes him to new places he adapts quickly. He is rather conventional and plain; his tastes are for old pickup trucks and country music. He is moderately restless. He is also a bit cool-climate, and not bothered by cold. He doesn't care about history, nor swimming, though he'll float in a lake.",
+  "style": "normal"
+ },
+ {
+  "pid": "p188",
+  "bio": "Hank, 56, is a very reserved bearded man who spends nearly every day on a Minnesota lake, ice-fishing in the winter and swimming and paddling in summer. He lives alone in a cabin and sees few people. He's up at sunrise, in bed by seven, and keeps a rigid routine. He is plainly unadventurous, goes nowhere new, and loves the cold; heat makes him miserable. He is gentle but strongly stubborn, and a sensitive man despite his gruff look. He eats mostly fish and eggs. He is a conventional man and does not like fuss. He plans the season exactly, and he is restless in his hands, always making something. He dislikes anything old-fashioned: he's all about modern tools.",
+  "style": "normal"
+ },
+ {
+  "pid": "p189",
+  "bio": "Tsiory, 60, is a towering, broad-shouldered Malagasy boat builder in Nosy Be, a calm man who barely moves quickly. He is a hardly-talking, deeply private man. He eats rice, fruits and vegetables and doesn't touch meat. He's an evening person, working on his boats by lantern late at night. He does not leave the island and has no wish to. His forebears' traditions are important to him, and he speaks of ancestors and old customs a lot. He is conservative, and he plans for the future carefully, saving for years for each new boat. He is armored against hard words but gentle with children. Tropical heat is natural to him, and he walks slowly.",
+  "style": "normal"
+ },
+ {
+  "pid": "p190",
+  "bio": "Anika, 30, is a Bangladeshi-American pastry chef in Queens who loves every heat wave. She grew up swimming in the rivers of her grandparents' village. She is an easygoing woman, a little shy, and speaks softly. She loves to eat: mutton biryani, fish curry, kebabs, any kind of meat. She is a regular person and sleeps normally. She has a few good friends and many cousins, but doesn't go in for noisy places. She adapts well to different kitchens and people, and is rather practical. She plans a year ahead, with an eye on opening a bakery. She has a bit of a guard against rude people and enjoys old family recipes. She admits she tends to answer as the confident boss she wants to be.",
+  "style": "aspirational"
+ },
+ {
+  "pid": "p191",
+  "bio": "Joseph, 41, is a Kenyan-born pastor living in Dallas who adapts to any new congregation or city. He moves a lot with church assignments and travels in a measured way. He is average in size, quiet, a good listener, and can be a firm presence when needed. He eats well, is partial to goat and chicken, and likes the occasional salad. He is guarded by habit, calm in a crisis, and rarely shows how he is feeling. He's pretty conventional and enjoys a hymn and a barbecue. He goes to bed at a normal time. Warm weather is good, though not essential. He plans for his children's education and cares little for ancient history. He prefers a few good friends to crowds.",
+  "style": "normal"
+ },
+ {
+  "pid": "p192",
+  "bio": "Priya, 38, is a tall, commanding Indian-born cardiologist in Dubai who takes a swim daily before dawn and wears bright saris. She travels a lot to conferences but loves to be at home. She is a strong personality who debates freely, and is bold with colleagues. She's a strict vegetarian who loves dal, paneer and fruit. She leads a carefully planned life, but is capable of changing quickly. She likes small gatherings, and quiet nights with her husband. She's open and sensitive, hardly guarded at all, and brings food to patients. She is a mostly modern woman with an interest in new medical technology. She is restless and productive, and loves tropical heat.",
+  "style": "normal"
+ },
+ {
+  "pid": "p193",
+  "bio": "Sipho, 68, is a retired teacher in a small town in the Eastern Cape who lives modestly. He eats only vegetables, maize meal and beans, and has never eaten meat. He is tiny and shy, and he stays at home in the garden and on the porch. He rarely sees a crowd and doesn't like water. He goes to bed early, wakes early, and is moderately cautious. He is not especially conservative or radical, just plain. He lives from day to day and is rarely hurried. He is rather reserved but is capable of being firm and thoughtful. He loves cool, dry weather. He is a modern man in outlook, and doesn't care for the old days of his youth.",
+  "style": "normal"
+ },
+ {
+  "pid": "p194",
+  "bio": "Fernanda, 36, is a large, loud, hugely social Brazilian paddleboard instructor in Florianópolis who knows everybody on the beach. She swims every morning and surfs on weekends. She is an early-to-bed person who rises at dawn. She wants parties and loves a churrasco; she eats everything. She's a confident, outgoing woman who loves a crowd. She is easygoing, normal and mainstream; not at all strange. She is a bit of a homebody; she's lived there all her life. She is open, warm and enthusiastic, easily hurt. She adapts well and plans her seasons with care. She loves the tropical heat and anything modern, like new music, and gives not a thought to ancient history.",
+  "style": "normal"
+ },
+ {
+  "pid": "p195",
+  "bio": "Vikram, 53, is a huge, jolly Indian restaurateur in Chennai who lives for the monsoon and the seafood. He eats mountains of fish, mutton and chicken, and nibbles all day. He swims in the sea at dawn and then sleeps again, working all night in his restaurant. He is an easygoing man with a booming laugh, slow in movement, and lives to the beat of his own drum: wears mismatched shirts, sings to guests. He is guarded in no way, soft, and cries at films. He is risk-averse and not adaptable, and avoids change. He plans his family's future. He loves old temples, but is modern about everything else. He rushed through the quiz, going on first instinct.",
+  "style": "rushed"
+ },
+ {
+  "pid": "p196",
+  "bio": "Yolanda, 42, is a middle-aged baker in Oaxaca who swims in warm rivers and lakes with her children when she can. She is of medium build, soft-spoken and easy to hurt, but a loyal friend. She lives in the same house all her life and hardly travels; she's attached to her ovens and her mother's recipes. She eats a good deal of everything, but she's especially fond of chicken mole and tamales. She likes her own company, a quiet walk by the water. She goes to bed late after baking and sleeps in. She likes the heat and gets very cold in winter. She has a few quirks, like singing to her dough, and she is fairly modern in her tastes.",
+  "style": "normal"
+ },
+ {
+  "pid": "p197",
+  "bio": "Femi, 50, is a Nigerian-born civil engineer in Frankfurt, a man of balanced temperament who loves a challenge. He is of modest size and enjoys a few friends and long quiet evenings. He eats a good deal of meat and enjoys jollof rice. He goes to bed at a regular time, is flexible about where he lives, and has moved countries three times. He is tougher in a debate, strong in defending his ideas, and sometimes a little guarded in manner. He loves hot summer days and dislikes the German winter. He plans for his family's future but is not obsessive about it. He's a modernist, with little interest in old stories, and a fairly conventional man.",
+  "style": "normal"
+ },
+ {
+  "pid": "p198",
+  "bio": "Wanjiru, 39, is a tall, bold Kenyan wildlife-film producer who is constantly on the move, from the Serengeti to the Okavango to the Amazon. She is at ease in the water and swims daily. She eats meat, a lot of it, and enjoys everything. She has a large circle of friends, and is a leader on set. She is thoroughly practical, plans shoots long in advance, but copes with any change. She is a night person who edits until late. She's thick-skinned and can handle criticism, and is not given to emotion. She's restless, loves heat, and is plain in her tastes. She cares for the modern and has little time for old things, preferring the future of conservation.",
+  "style": "normal"
+ },
+ {
+  "pid": "p199",
+  "bio": "Sana, 34, is a Pakistani-born accountant in Toronto who is moderately active and fond of warm places. She is an average-sized woman with a balanced temperament, speaks calmly, and is fairly good-humored. She goes to bed at a decent hour and is a regular early riser. She eats a bit of everything, and prefers a home-cooked meal. She is a bit of a homebody, and likes her routine, but she travels yearly to Karachi. She is neither shy nor loud, and takes things as they come. She plans in moderation, saving a little each month. She has a few eccentricities, like keeping a houseplant on her desk with a name. She likes the modern and thinks history is for the museum.",
+  "style": "normal"
+ },
+ {
+  "pid": "p200",
+  "bio": "Brooke, 46, is a gigantic, boisterous lifeguard captain in Galveston, Texas, a woman who swims hours daily and can haul a man out of the sea alone. She eats vast amounts of steak, shrimp and tacos, and has a booming laugh. She loves the heat of the Gulf and keeps a vegetarian friend nearby for balance. She is vigilant and a bit guarded, not easily hurt. She travels a lot, from Hawaii to Fiji for surf. She plans her summers carefully, and she's flexible in dealing with emergencies. She enjoys loud company and big gatherings. She is quite ordinary in her tastes, loves modern gear, and has no taste for fossils. She'll pick the funniest answer on a quiz.",
+  "style": "joker"
+ },
+ {
+  "pid": "p201",
+  "bio": "Haeun, 26, is a Korean graphic designer in Seoul who rarely leaves her neighborhood, apart from a yearly trip to Jeju. She enjoys swimming in the warm months and loves the humid summer. She is of average size and is mostly quiet, with a few friends. She eats everything, from samgyeopsal to kimchi, and likes to stay up late with her sketchbook. She is moderately shy and avoids confrontation, but she can be firm. She is very much a specialist: a tidy routine at a cafe and a favorite desk. She is an ordinary girl, not very quirky. She doesn't make long plans, and lives from month to month. She loves modern pop culture and has no interest in old stuff.",
+  "style": "normal"
+ },
+ {
+  "pid": "p202",
+  "bio": "Gil, 63, is a soft-spoken retired lifeguard who lives in a bungalow in Santa Cruz. He swims daily and is in bed early, up with the sun. He is not very social, but he's friendly at the beach. He is of average build and keeps to a mild vegetarian diet with a bit of fish. He's gentle, hates arguments and has thin skin, and is easily moved by sunsets. He's a normal man, not a planner or a traveler; he's been to Mexico once. He is a bit restless though and always has something to do. He finds the sun lovely and cool days uncomfortable. He prefers modern times and doesn't think much about history. He is a man of habits but happy with change.",
+  "style": "normal"
+ },
+ {
+  "pid": "p203",
+  "bio": "Fara, 58, is a Malagasy fisherman's widow in Toliara who lives in the same house by the sea. She is a mid-sized, quiet woman who is mostly alone and is deeply attached to her fishing ancestors. She doesn't eat meat or fish, which is unusual here, and survives on rice and beans. She is very sociable with neighbors and the village is her family. She's a night owl, and sits up late with her radio. She is soft and gentle, rarely angry. She lives and works the same way every day and is not interested in going anywhere. She has a love for ancient ceremonies, tales of ancestors and tombs. The sun and heat are her home.",
+  "style": "normal"
+ },
+ {
+  "pid": "p204",
+  "bio": "Bastien, 35, is a French sailing instructor in Marseille who swims in the Mediterranean most days and loves it. He is an ordinary-sized man with a relaxed, easygoing manner, and has moved around Europe for work. He eats a little of everything, cheese and fish and bread, but no strong preference. He likes friends but also a calm evening. He likes grilled sardines and the odd steak. He is rather unguarded, honest and gentle, but he takes a stand when needed. He's a regular riser, plans moderately and adapts well. He is a conventional guy, with the occasional wild idea. Warm weather is nice, though he's not obsessed. He's modern, and a bit into old Roman ruins.",
+  "style": "normal"
+ },
+ {
+  "pid": "p205",
+  "bio": "Lucía, 32, is a Panamanian dive instructor who lives on the island of Bocas del Toro. She swims every day and loves night dives, never wakes before noon. She is of average build, is soft-hearted, and easily cries. She is reserved, with a small circle of close friends, and spends many evenings alone. She eats fruit, rice and beans, and little meat. She is a conventional woman with ordinary tastes, and has never left the Caribbean. She is rather particular and follows a routine. She plans for the future by saving. She loves the heat. She is more modern than not. She admits she answers a quiz as the bolder traveler she wishes she were.",
+  "style": "aspirational"
+ },
+ {
+  "pid": "p206",
+  "bio": "Dennis, 52, is a fishing-boat mechanic in Maine who is quiet, solid and guarded. He swims in the sea even in cold water, goes to bed at eight and is up at five. He is unusually thoughtful and slow-moving, a bit introverted, with few friends but loyal ones. He eats fish and potatoes, little meat otherwise. He is a gentle man, soft-hearted underneath, and avoids fights. He's never traveled far and has no wish to. He plans the next year only, taking life as it comes. He is a man of habit, and a plain one. He likes warm days but doesn't mind cold, and has no interest in history. He is moderately restless, always repairing things.",
+  "style": "normal"
+ },
+ {
+  "pid": "p207",
+  "bio": "Magnus, 57, is a huge, thundering Montana rancher with a long beard who is a force of nature. He is vegetarian, which surprises people, and farms hay and vegetables. He doesn't swim, hates boats and loves dry land. He is a man of few words but of strong opinion, and he speaks his mind. He plans his ranch for the next thirty years and speaks of his grandfather's homestead. He is a dedicated student of ancient things: he collects arrowheads and fossils and knows everything about Ice Age megafauna. He is a morning person, up at four. He prefers cold weather, and is slow and deliberate. He doesn't travel, and is firmly set in his ways.",
+  "style": "normal"
+ },
+ {
+  "pid": "p208",
+  "bio": "Ximena, 37, is a Costa Rican surf guide in Tamarindo who has swum since she could walk. She spends her days in the sea and her nights at beach barbecues. She is of average size and balanced in temper, easygoing, confident and friendly. She eats fish and chicken, rice and beans, and is a good cook. She has plenty of friends and loves a crowd, but likes a quiet evening too. She can adapt to just about anything, and has lived in three countries. She is moderately curious and quirky, with a love for strange fruit. She plans her seasons, but is open to changes. Heat is her climate. She is modern in all her habits. History is not her thing.",
+  "style": "normal"
+ },
+ {
+  "pid": "p209",
+  "bio": "Min-jun, 29, is a Korean night-shift convenience store clerk in Busan who is a quiet, odd, solitary man. He is of small build, and keeps to himself. He does not swim and prefers the dry indoors. He loves heat and humidity, strangely, and eats little meat and lots of rice and eggs. He sleeps through the day and is lively at night. He has strong quirks: collects bottle caps, talks to himself. He is gentle, avoids confrontation, and is not easily hurt. He is a specialist: his routine is fixed. He doesn't plan much and doesn't travel. He is calm, a bit slow, and he loves modern anime and gaming. He thinks history is dull.",
+  "style": "normal"
+ },
+ {
+  "pid": "p210",
+  "bio": "Chidi, 44, is a Nigerian-born tailor in Lagos who hates water and lives by his sewing machine in a hot room. He is a man of average height, a bit quiet, and with a thick skin when customers complain. He is gentle but, when pushed, firmly stands his ground. He is a fairly solitary man who works for hours alone, and eats meat and stew with yams. He is a very odd, flamboyant dresser, in bright colors. He goes to bed at ordinary hours, and he's very set in his routines, hard to move. He doesn't travel, and plans the season's orders only. He is modern, enjoying new fashion. He dashed through the quiz, picking his first instinct.",
+  "style": "rushed"
+ },
+ {
+  "pid": "p211",
+  "bio": "Lindsay, 38, is a very small, very gentle surf-shop owner in Santa Barbara who loves the water and the early morning. She swims or surfs before the sun is up and is in bed by eight. She is delightfully sociable, and her shop is the center of the neighborhood. She eats fish tacos and chicken a lot. She is tender-hearted, with no armor, and her emotions are visible. She is a conventional soul, ordinary in taste. She doesn't plan beyond next season. She's very restless and is always doing something. She has never traveled far. She loves warmth, hates cold. She is a person with no interest in history, and loves new boards.",
+  "style": "normal"
+ },
+ {
+  "pid": "p212",
+  "bio": "Marcus, 45, is a Black Floridian pool-service owner in Tampa who swims daily and wakes early. He is a medium-sized, mild man who is much loved by his customers. He is a family man who likes quiet evenings, but spends Sundays at a big church lunch. He eats everything but is careful with red meat. He is an easy-going person who dislikes conflict. He is open-hearted. He is a conventional man and works to a routine, though he copes with change. He plans for his kids' college and his retirement. He loves the heat of Florida and hates winters. He is restless in his hands. He prefers the modern world, and has little taste for history.",
+  "style": "normal"
+ },
+ {
+  "pid": "p213",
+  "bio": "Rafael, 31, is an Argentine radio-show host in Buenos Aires who is an ancient soul in a modern city, obsessed with tango history and old maps. He swims in the river on holidays. He is average-sized, a bit shy of conflict, and eats a balanced diet with asado on Sundays. He's a thoughtful, adaptable man who has lived in Madrid and Mexico City. He keeps odd hours, and goes to bed at midnight. He is moderately sociable, enjoys a few friends and a quiet night. He's a man of balanced temperament, planning moderately and flexibly. He has a gentle mind, and his feelings are on the surface. He prefers a mild climate, and is fairly conventional in dress.",
+  "style": "normal"
+ },
+ {
+  "pid": "p214",
+  "bio": "Tane, 43, is a Māori sailing coach in Auckland who spends every free hour in the water. He is a big-hearted man with a deep voice who is gentle and slow to anger. He is a mid-sized man, with a taste for fish and kumara. He's the center of a big family, but needs a long walk alone at times. He's a bit of a daydreamer, with a quirky love of old songs, but is firmly modern in his tastes. He lives day to day, hardly plans, but adapts readily. He is fairly restless, and loves new boats. He travels a little around the Pacific islands. He hates cold, but is reasonably tolerant. He is open and sensitive, and not guarded.",
+  "style": "normal"
+ },
+ {
+  "pid": "p215",
+  "bio": "Rochelle, 49, is a Hawaiian-based outrigger paddling coach in Honolulu, a big, strong woman who swims daily in the ocean and is in bed by nine. She is a leader and leads with a firm voice, not afraid to push people. She eats only vegetables, fruit and fish at times, and no meat. She is an extremely sociable person, her canoe club being her family. She's a conventional woman. She is a man of plans, and she's a long-term thinker, helping her club prepare for races years in advance. She is restless and energetic. She adores the tropical heat, and no cold. She is modern in taste. She is an occasional joker and sometimes picks the funniest answer in a quiz.",
+  "style": "joker"
+ },
+ {
+  "pid": "p216",
+  "bio": "Walt, 66, is a big, sturdy retired Coast Guard chief in Virginia Beach who swims every morning and gets up at five. He is a mild vegetarian who loves his wife's garden. He is a sociable man who runs the local veterans' group. He is a conventional man, a planner who has always had his retirement mapped. He is soft-spoken, not one for arguments, and is a bit sentimental. He loves a warm beach and hates the cold. He is a restless man who is never idle. He is firmly rooted in his home town and rarely travels. He is moderately adaptable. He is a modern man, with little interest in the past or in fossils. He has a gentle manner.",
+  "style": "normal"
+ },
+ {
+  "pid": "p217",
+  "bio": "Declan, 34, is a Tasmanian-born crayfish diver based in Cairns, living for sun and sea. He swims or dives every day, and the warmth is his home. He is a medium-sized man, an easygoing, open sort who cries at sad songs. He eats mountains of seafood and steak. He is generally a bit lazy and unhurried. He keeps ordinary hours. He's got a few mates and a dog, and likes quiet. He adapts to any work, and plans little. He is a bit of an oddball, collecting odd driftwood and old coins, but modern in outlook. He has no interest in history. He travels around Queensland and has been to Bali. He has a good-natured manner.",
+  "style": "normal"
+ },
+ {
+  "pid": "p218",
+  "bio": "Gus, 40, is a tiny, nervy Chicago tax preparer who is cautious in everything. He is a very guarded man with a skeptical outlook, not given to sharing feelings. He is a bit shy about conflicts, but has a quiet stubbornness. He eats a bit of everything, and likes a steak occasionally. He is a very conventional man, a creature of habit, with an orderly desk and a quiet home. He is a worrier, always making plans for tax season and retirement. He has hardly traveled and finds new places stressful. He is an ordinary sleeper and up with the alarm. He is fairly warm-climate-loving, and he is modern. He is an energetic worker.",
+  "style": "normal"
+ },
+ {
+  "pid": "p219",
+  "bio": "Kenji, 24, is a Japanese-Brazilian gamer and night-shift programmer in São Paulo who is the epitome of a night owl. He is tiny and very odd, in a gentle way, and avoids water, as well as sun. He is entirely nocturnal, sleeping till two in the afternoon. He eats a lot of meat, especially yakiniku, and instant ramen. He is a bit of a loner and avoids parties. He is very protected, a thick wall of irony and jokes, but is soft inside. He is a specialist, needs his routine and desk setup. He is a man who plans little, and a modern boy who loves the latest hardware. He loves heat, and doesn't care for old stuff. He is a man of moderate energy.",
+  "style": "normal"
+ },
+ {
+  "pid": "p220",
+  "bio": "Hannah, 56, is a New Zealand ferry deckhand in Wellington who swims every morning in the harbor. She loves her community of local sailors, hosting parties. She is of average size, with a balanced temper, and she likes a chat. She is guarded about her private life but friendly. She eats fish, a bit of everything. She is an early riser and goes to bed early. She is a conventional woman who plans her finances sensibly. She is a bit restless and likes to be busy. She is not fond of heat. She is moderately adaptable, taking changes in stride. She has no interest in history. She admits to answering the quiz as the more daring woman she wishes she were.",
+  "style": "aspirational"
+ },
+ {
+  "pid": "p221",
+  "bio": "Joe, 59, is a small Irish-American high school coach in Boston who eats a lot of meat. He is a sturdy man who enjoys swimming at the beach in summer. He is a mild man who is conflict-averse and gentle. He is a sociable man who likes his pub and his friends. He is a conventional man with plain tastes. He is a very plain sleeper, in bed by ten. He is a man who plans reasonably for the future. He is a homebody. He is fairly adaptable and moderately guarded, a little sentimental. He likes warm weather. He is a modern man who watches sports and likes gadgets. He thinks old history is boring. He is a man of moderate energy.",
+  "style": "normal"
+ },
+ {
+  "pid": "p222",
+  "bio": "Silvia, 54, is an Italian pharmacist in Bologna who is a very adaptable, sturdy woman. She has moved cities for work and thrives anywhere. She is of average size, a bit guarded, with a strong face for customers. She eats everything, especially prosciutto and ragù, a true carnivore. She is a sociable, moderately outgoing woman. She is not much of a swimmer. She is a regular sleeper. She is conventional but loves the odd fashion. She loves warm weather. She is a modern person, a bit of history interest in Roman remains. She is moderately restless. She plans carefully for her retirement and her children.",
+  "style": "normal"
+ },
+ {
+  "pid": "p223",
+  "bio": "Cal, 29, is a laid-back, very quiet California lifeguard who lives alone in a van near the beach and rarely goes inland. He swims all day, and never leaves the coast. He is of small build, and a soft sort who avoids conflict. He eats a bit of everything, mostly fish tacos and smoothies. He is an early riser and is in bed at eight. He is a bit odd, with a habit of talking to seagulls. He is a man who is not guarded at all, and is easy to hurt. He is a modern man. He does not plan, doesn't care. He loves heat. He is moderately energetic. He has a few friends, but is not very sociable.",
+  "style": "normal"
+ },
+ {
+  "pid": "p224",
+  "bio": "Delia, 42, is an African-American urban planner in Chicago who adapts well to anything and loves to swim in Lake Michigan. She is tall-ish, strong and a good negotiator, assertive without being rude. She is a sociable woman with a big circle of friends. She eats a variety of foods and likes to cook. She is a regular sleeper. She is a woman with a modern outlook but is fascinated by ancient civilizations, reading about Egypt and Mesopotamia in her spare time. She is a planner, and has long-term plans for her career. She has a thick professional skin. She is a moderately quirky woman. She is a bit restless. She likes warmth.",
+  "style": "normal"
+ },
+ {
+  "pid": "p225",
+  "bio": "Esteban, 70, is a giant of a man, a retired Peruvian mountain guide in Cusco who has outlived most of his friends. He is a very patient man, a long-term thinker, and speaks slowly. He is a vegetarian by habit, living on quinoa and potatoes. He doesn't swim and prefers dry mountain air. He is a morning man, up at four. He is a quiet, thoughtful man who avoids confrontation, but is guarded about his past. He's very conventional, and little given to change. He is a man of immense calm and a tender heart. He lives near the place he was born, and travels little. He likes mild weather. He is a modern man, a bit of an interest in Incan history. He rushed through the quiz.",
+  "style": "rushed"
+ }
+]

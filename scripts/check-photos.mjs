@@ -1,23 +1,31 @@
-// Checks that every photo the site shows actually loads, at every width the site requests,
-// and flags photos whose file name doesn't mention the species (to review by eye).
-// Usage: node scripts/check-photos.mjs
-import { readFileSync } from 'node:fs';
+// checks that every photo the site shows actually loads at every width it asks for, and flags
+// photos whose file name doesnt mention the species (to review by eye)
+// usage: node scripts/check-photos.mjs
 
-const species = JSON.parse(readFileSync(new URL('../public/data/species.json', import.meta.url)));
+import { CATEGORY_COVERS } from '../public/js/catalog.js';
+import { PHOTO_WIDTHS, sizedPhoto } from '../public/js/ui/media.js';
+import { fold } from '../public/js/lib/text.js';
+import { loadSpecies } from './lib/paths.mjs';
+
 const UA = 'CarapaceTurtleQuiz/1.0 (photo link check)';
+const WORKERS = 4;
+const GAP = 150; // ms between requests per worker
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Same size rules as photo() in public/js/app.js
-const sized = (src, w) => (w ? src.replace(/\/\d+px-/, `/${w}px-`) : src);
+const species = loadSpecies();
+const byId = new Map(species.map((s) => [s.id, s]));
+
+// same sizes photo() in ui/media.js asks for
 const jobs = [];
 for (const s of species) {
   if (!s.image) continue;
   jobs.push({ s, size: 'card/large', url: s.image.src });
-  if (!s.image.genusOnly) jobs.push({ s, size: 'thumbnail 250px', url: sized(s.image.src, 250) });
+  if (!s.image.genusOnly) jobs.push({ s, size: `thumbnail ${PHOTO_WIDTHS.thumb}px`, url: sizedPhoto(s.image.src, PHOTO_WIDTHS.thumb) });
 }
-const COVERS = ['chelonia-mydas', 'geochelone-elegans', 'trachemys-scripta', 'cuora-amboinensis', 'sternotherus-odoratus',
-  'macrochelys-temminckii', 'carettochelys-insculpta', 'chelus-fimbriata', 'podocnemis-expansa', 'archelon-ischyros'];
-for (const id of COVERS) { const s = species.find((x) => x.id === id); if (s?.image) jobs.push({ s, size: 'home tile 500px', url: sized(s.image.src, 500) }); }
+for (const id of Object.values(CATEGORY_COVERS)) {
+  const s = byId.get(id);
+  if (s?.image) jobs.push({ s, size: `home tile ${PHOTO_WIDTHS.tile}px`, url: sizedPhoto(s.image.src, PHOTO_WIDTHS.tile) });
+}
 
 async function status(url) {
   for (let attempt = 0; attempt < 4; attempt++) {
@@ -33,25 +41,26 @@ async function status(url) {
 const broken = [];
 let done = 0;
 const queue = [...jobs];
-await Promise.all(Array.from({ length: 4 }, async () => {
+await Promise.all(Array.from({ length: WORKERS }, async () => {
   while (queue.length) {
     const j = queue.shift();
     const st = await status(j.url);
     if (st !== 200) broken.push(`${j.s.id} · ${j.size} · HTTP ${st} · ${j.url}`);
     if (++done % 100 === 0) console.log(`  checked ${done}/${jobs.length}`);
-    await sleep(150);
+    await sleep(GAP);
   }
 }));
 console.log(`\n${jobs.length} image requests, ${broken.length} failed`);
 broken.forEach((b) => console.log('  BROKEN', b));
 
-// File names that mention neither the genus, the species epithet nor the common name
-const norm = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z]+/g, ' ');
+// file names that mention neither the genus, the epithet nor a distinctive word of the common name
+const norm = (x) => fold(x).replace(/[^a-z]+/g, ' ');
+const GENERIC = ['turtle', 'tortoise', 'terrapin'];
 const unclear = species.filter((s) => s.image && !s.image.genusOnly).filter((s) => {
-  const f = norm(decodeURIComponent(s.image.file || ''));
+  const file = norm(decodeURIComponent(s.image.file || ''));
   const [genus, epithet] = norm(s.scientific).trim().split(' ');
-  const commonWords = norm(s.common).trim().split(' ').filter((w) => w.length > 3 && !['turtle', 'tortoise', 'terrapin'].includes(w));
-  return !f.includes(genus) && !(epithet && f.includes(epithet)) && !commonWords.some((w) => f.includes(w));
+  const words = norm(s.common).trim().split(' ').filter((w) => w.length > 3 && !GENERIC.includes(w));
+  return !file.includes(genus) && !(epithet && file.includes(epithet)) && !words.some((w) => file.includes(w));
 });
 console.log(`\n${unclear.length} photos whose file name doesn't name the species (review by eye):`);
 unclear.forEach((s) => console.log(`  ${s.id} · ${s.common} · ${s.image.file}`));

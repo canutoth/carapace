@@ -32,7 +32,8 @@ Three non-functional goals follow from these. The site must be **easy to run and
 | Database | **SQLite via built-in `node:sqlite`**, WAL mode | Postgres, MongoDB, a JSON file, Firebase/Supabase | Comments and quiz results are small, relational, append-mostly and single-writer, which is exactly what SQLite is best at. Built into Node, so there is no `npm install` and no DB server. Backup is copying one file. A JSON file has no atomic concurrent writes. Postgres means running a server for a few MB of data. Hosted BaaS (Firebase etc.) adds accounts, cost, vendor lock-in and sends visitor data to a third party, which conflicts with "anonymous, no login". |
 | Frontend | **Vanilla ES modules, no build step** | React/Vue/Svelte + Vite | Four views (home, quiz, result, catalog/species) in about 1,000 lines of JavaScript. Without a toolchain anyone can open a file and edit it, nothing needs compiling, and the JS + CSS payload is about 125 KB uncompressed, smaller than React alone. The cost is hand-written HTML templating. We mitigate it by running every interpolated value through one `esc()` function, which is also our XSS defence. |
 | Routing | **Hash routes** (`#/species/chelonia-mydas`) | History API with server rewrites | Works on any static host or CDN without rewrite rules, and result links stay shareable. The server also has an SPA fallback, so moving to pretty URLs later is a small change. |
-| Dependencies | **Zero** (`package.json` has none) | — | Nothing to install, audit or patch. The app runs with `node server.js` on any machine with a modern Node. |
+| Dependencies | **Zero at runtime** (only `wrangler` as a dev dependency, for Cloudflare) | — | Nothing to install, audit or patch. The app runs with `node server.js` on any machine with a modern Node. |
+| Hosting | **Cloudflare Workers + D1, free plan** (the Node server still works anywhere) | Render free, Fly.io, Railway, a free Oracle/Google VM | The database needs a disk that survives restarts, which free container hosts don't give. D1 is SQLite, so the schema (`migrations/`) and every query (`server/sql.js`) are shared, and the api routes (`server/routes.js`) run unchanged on both. The free plan's limit of 10 ms of CPU per request is the one constraint: prediction takes under 1 ms, but calibration (~300 ms) moves to the build (`scripts/build-worker-data.mjs`) and retraining (~0.7 s per 1,000 feedback rows) to an offline job (`scripts/cf-retrain.mjs`, run daily by a GitHub action). A VM would keep online retraining but means maintaining a server. |
 
 **What we gave up:** server-side rendering (and with it, SEO for species pages), and the convenience of a component framework. Both are reasonable later additions if the site grows. Neither is needed to meet the brief.
 
@@ -99,7 +100,7 @@ eff(s)  = (dist(s) + ¼) · e^−(γ·regionShare(s) + κ·familyShare(s) + β(s
 match % = 100 − 10·√eff(s)                               ← shown to people; ranking is by smallest eff
 ```
 
-The shares are the fraction of the taker's region and family votes that went to the species' region and family (0–1). With γ = 0.3 and κ = 0.35, a taker who put every family vote on one group cuts that group's distances by about 30%. That is enough to break ties among similar turtles, but not enough to beat one that is clearly closer on traits. The ranking and the percentage come from the **same** number, so a runner-up can never show a higher percentage than the winner. As a rough reading, an average gap of 1 point per trait is about 90%, 2 points about 80% and 3 points about 70%.
+The shares are the fraction of the taker's region and family votes that went to the species' region and family (0–1). With γ = 0.6 and κ = 0.2 (set from the persona study, §3.5), a taker who put every region vote on one region cuts those species' distances by about 45%, every family vote on one group by about 18%, and both together by about 55%. That is enough to settle a choice between similar turtles on different continents, but not enough to beat one that is clearly closer on traits. The ranking and the percentage come from the **same** number, so a runner-up can never show a higher percentage than the winner. As a rough reading, an average gap of 1 point per trait is about 90%, 2 points about 80% and 3 points about 70%.
 
 **Why this form replaced the first version.** The first model added the affinities to a negative distance: `score = −dist/τ + γ·region + κ·family + β`, with γ = 1.6, κ = 1.4, τ = 7. A user reported two symptoms of that design:
 
@@ -129,7 +130,7 @@ Measurements come from `node scripts/simulate.mjs`, which runs three synthetic p
 
 **(c) Hubness correction.** Problem: in nearest-neighbour matching, items near the centre of the space ("hubs") win for many vague profiles. Without a correction, one species, *Heosemys grandis*, wins for **13%** of random takers. Fix, borrowed from cross-domain similarity local scaling (CSLS) in retrieval: score every species against 600 seeded random profiles and subtract a fraction of each species' excess average score. The process is deterministic, so browser and server compute identical offsets.
 
-The correction has a cost: it makes "central" species harder to win, so the winner can sit further from the taker on raw traits. `simulate.mjs` therefore also reports **agreement**: for each random taker, how many species are closer on traits alone than the winner. The strength was chosen by sweep, with γ = 0.3 and κ = 0.35 (1,500 random takers per row):
+The correction has a cost: it makes "central" species harder to win, so the winner can sit further from the taker on raw traits. `simulate.mjs` therefore also reports **agreement**: for each random taker, how many species are closer on traits alone than the winner. The strength was chosen by sweep, with the earlier γ = 0.3 and κ = 0.35 (1,500 random takers per row):
 
 | hub strength | perfect top-1 | perfect top-3 | noisy: own species in top-10 | noisy: right family group | random: distinct winners | random: most common winner | agreement: median / 90th pct closer species |
 |---|---|---|---|---|---|---|---|
@@ -138,9 +139,9 @@ The correction has a cost: it makes "central" species harder to win, so the winn
 | 1.0 | 81.0% | 95.8% | 94.4% | 82.4% | 260 | 3.1% | 9 / 122 |
 | 1.2 | 80.3% | 96.1% | 94.0% | 83.1% | 313 | 2.4% | 61 / 343 |
 
-0.8 is the compromise. Below it, one "average" turtle takes one random taker in eight. Above it, the winner is often visibly worse on traits than dozens of alternatives, which is the mismatch people notice on the trait chart. The full run with the final settings (3,000 random takers) gives perfect top-1 81.4% and top-3 96.1%. Noisy takers find their own species in the top 10 91.4% of the time and the right family group 81.2%. There are 228 distinct winners, and the most common one takes 5.6%. Agreement is a median of 3 closer species. For comparison, the previous additive model had perfect top-1 71.5% and top-3 94.0%, noisy top-10 90.5% and family 82.1%, and a most common winner at 3.2%. The perfect top-1 misses that remain are near-identical sister species, such as different Galápagos island tortoises, which no 67-question personality quiz could honestly tell apart.
+0.8 is the compromise. Below it, one "average" turtle takes one random taker in eight. Above it, the winner is often visibly worse on traits than dozens of alternatives, which is the mismatch people notice on the trait chart. The full run with the final settings (3,000 random takers) gives perfect top-1 81.4% and top-3 96.1%. Noisy takers find their own species in the top 10 91.4% of the time and the right family group 81.2%. There are 228 distinct winners, and the most common one takes 5.6%. Agreement is a median of 3 closer species. With the persona-tuned targets and weights of §3.5, the same run gives perfect top-1 83.8% and top-3 98.8%, noisy top-10 92.6% and family 81.2%, 268 distinct winners, a most common winner at 2.9%, fossils for 20% of random takers and the same agreement (median 3, 90th percentile 34). For comparison, the previous additive model had perfect top-1 71.5% and top-3 94.0%, noisy top-10 90.5% and family 82.1%, and a most common winner at 3.2%. The perfect top-1 misses that remain are near-identical sister species, such as different Galápagos island tortoises, which no 67-question personality quiz could honestly tell apart.
 
-**(d) Preference weights γ = 0.3, κ = 0.35.** Swept at hub 0.8. At γ/κ = 0.2/0.25, the noisy-taker family accuracy drops to 78.7%. At 0.4/0.5, perfect top-1 gains only 0.7 points, while preferences start overriding traits more often (the 90th percentile of closer species rises from 34 to 48). The middle setting keeps preferences as tie-breakers.
+**(d) Preference weights, first γ = 0.3, κ = 0.35, now γ = 0.6, κ = 0.2.** The first values were swept at hub 0.8 on synthetic takers only. At γ/κ = 0.2/0.25, the noisy-taker family accuracy dropped to 78.7%. At 0.4/0.5, perfect top-1 gained only 0.7 points, while preferences started overriding traits more often (the 90th percentile of closer species rose from 34 to 48). Synthetic impersonators answer region questions exactly like their species, so they can't tell how much a real person's region vote is worth. The persona study (§3.5) could, and moved weight from family to region.
 
 ### 3.4 How it improves: learning to rank from feedback
 
@@ -154,17 +155,44 @@ The server replays **all feedback from the raw log** using a logistic pairwise l
 
 - **αₜ**, how much each of the 14 traits matters (clamped to 0.25–4);
 - **γ, κ**, how much region and family votes matter (clamped to 0–1, i.e. at most a ×e shrink of the distance for a fully committed taker);
-- **β(s)**, a per-species bias (clamped to ±0.6, at most ×1.8 on the distance).
+- **β(s)**, a per-species bias, which by default can only go **down** (clamped to −0.6…0, at most ×1.8 on the distance; `betaMode: 'demote'`).
+
+Why β can no longer go up: replaying the persona feedback (§3.5) showed that a positive β for every "I'm more of a…" pick makes that species closer for *everyone*, not just for takers like the one who picked it. A handful of picks turned a few species into new hubs. With β free in both directions, held-out top-1 fell from 10.3% (no β) to 6.3%. Letting β only demote species that keep getting low ratings gave 11.7% and the best family accuracy. The `full` and `off` modes are kept in `train()` for comparison.
 
 Why this parameterisation:
 
-- **Few parameters, so it is safe with little data.** It has 14 + 2 + one bias per species. A richer model, such as learning every option's trait targets (67 × 4 × 14 ≈ 3,750 weights), would overfit wildly on the first few hundred ratings. It is the natural next step once thousands exist (§8).
+- **Few parameters, so it is safe with little data.** It has 14 + 2 + one bias per species. A richer model, such as learning every option's trait targets (67 × 4 × 14 ≈ 3,750 weights), would overfit wildly on the first few hundred ratings online. Those targets are instead fitted offline, with strong regularisation, from labelled personas (§3.5).
 - **Regularised.** Each epoch pulls α back toward 1 and decays β, so a handful of loud votes can't hijack the model.
 - **Replay from the raw log, not incremental mutation.** The model is a pure function of (questions, species, feedback). It is reproducible and auditable: `/about` shows the current learned weights live. If the algorithm improves, the whole history is retrained in milliseconds. Bad feedback can be deleted and the model rebuilt.
-- **Debounced retraining** (1.5 s after the last feedback). Training runs in milliseconds at expected volumes. If volume grows, move it to a periodic job.
+- **Debounced retraining** on the Node server (1.5 s after the last feedback). On Cloudflare it is a daily offline job instead, because training doesn't fit the free plan's CPU limit per request. Either way it replays the whole log, so the result is the same.
 - **Abuse resistance.** Feedback can only be attached to a result the server itself logged, within 7 days. Result logging is rate-limited per (hashed) IP.
 
-Verified end to end: submitting a "2 stars, I'm more of a Variegated Softshell" feedback immediately produced β(predicted) = −0.11 and β(chosen) = +0.22 in `/api/model`.
+Verified end to end: submitting a 5-star feedback through the site is logged, replayed and reflected in `/api/model` (`trainedOn` goes up; with `demote`, β stays ≤ 0).
+
+### 3.5 Tuning with simulated personas
+
+The synthetic takers of §3.3 answer *as their species would by construction*, so they test reachability but not whether real people, who answer about their lives, end up with the turtle that fits them. Real labelled data doesn't exist yet, so we made a stand-in: 300 written personas, each built from one species, who took the quiz blind.
+
+**Method** (`scripts/personas/`, data in `data/personas/`):
+
+1. `make-sheets.mjs` picks 300 species (seed 4242, spread over all families and eras) and writes for each a brief with its 14 trait scores, region and family group, but **not its name**.
+2. An LLM wrote a short human bio for each brief (job, habits, social life, where they like to be). A different LLM session, which saw only the bio, then answered all 67 questions from a lettered sheet in the on-screen option order. All 300 answer sheets were valid; answers from different personas agree on about 30% of questions, so they are not templated.
+3. Each persona's result is scored against its source species with a fixed feedback rule: 5 stars if the quiz returned that exact species; otherwise, by the root-mean-square trait gap between the returned species and the expected one, ≤ 1 → 4, ≤ 1.6 → 3, ≤ 2.3 → 2, else 1. At 3 stars or less the persona "picks" its expected species, like a real person using "actually I'm more of a…".
+4. `fit.mjs` uses that feedback in two ways. It refits every option's trait targets by per-trait **ridge regression** toward the hand-written values (λ = 0.5, clamped to 0–10, rounded to 0.1). The profile is linear in the targets, so this is a closed-form fit, and the ridge keeps every target close to what a person would write by hand. It also grid-searches γ, κ and the hub strength. Everything is measured with **5-fold cross-validation** by persona (fold = hash of the persona id), so the numbers below are on personas the fit never saw.
+
+**Results** (held-out, 300 personas):
+
+| setting | top-1 | top-3 | top-10 | right family group | MRR | median rank | mean rating | RMS trait gap |
+|---|---|---|---|---|---|---|---|---|
+| hand-written targets, γ 0.3 κ 0.35 hub 0.8 | 11.3% | 25.3% | 49.0% | 42.7% | .231 | 12 | 2.27 | 1.91 |
+| fitted targets | 16.7% | 33.7% | 55.3% | 53.0% | .299 | | | |
+| fitted targets + γ 0.6 κ 0.2 hub 1.0 | 19.3% | 38.0% | 63.0% | 54.3% | .338 | 5 | 2.89 | 1.41 |
+| **fitted targets + γ 0.6 κ 0.2 hub 0.8 (shipped)** | **17.7%** | **37.7%** | **61.7%** | **54.0%** | **.322** | | **2.91** | **1.39** |
+| shipped + online replay, β demote only | 18.7% | 35.0% | 64.0% | 60.7% | | | | |
+
+The grid search picked γ 0.6, κ 0.2 and hub 1.0 on every fold. We ship hub 0.8: it gives the best mean rating and the smallest trait gap, and §3.3 showed that above 0.8 winners get visibly worse on traits for vague takers. The fitted targets moved 423 option values, written to `public/js/tuning.js` and applied over `BASE_QUESTIONS` in `questions.js`. `check-model.mjs` fails if a tuned entry no longer matches its question's text, so editing a question never silently keeps stale tuning. Six questions changed their on-screen order as a side effect (the shuffle avoids monotonic orders by the main trait); answers are stored by index, so old results are unaffected.
+
+**Caveats.** These are LLM-written personas, not people: they may be more consistent and more literal than real takers, so the absolute numbers are optimistic and only the comparisons between settings matter. The briefs gave region affinity explicitly and the bios often mention a place, which probably inflates the gain from a higher γ. Bios written late in a batch were thinner than early ones. When real feedback accumulates, rerun `fit.mjs --cv` on it (or on both) before trusting these settings.
 
 ---
 
@@ -264,13 +292,14 @@ Trade-off: with no accounts, authors can't edit or delete their own comments. Th
 
 - No accounts, no cookies, no analytics, no third-party scripts. Google Fonts is the only external request apart from Wikimedia images. Self-host the fonts if even that matters.
 - Stored: quiz answers (as option indices, no identity), feedback ratings, and comments with an optional nickname.
+- IPs are never stored raw. Comments keep a salted hash for rate limiting. On Cloudflare, rate-limit hits are kept in D1 for at most a day, and the salt is a secret (`IP_SALT`) mixed with the date, so a hash can't be reversed or followed from one day to the next.
 - Kept on the visitor's device in `localStorage`: quiz progress, last result and which results they rated.
 
 ---
 
 ## 10. Known limitations and next steps
 
-1. **Fine-grained learning.** Once there are a few thousand feedback rows, learn per-option trait targets (or a low-rank correction to them) with the same pairwise loss, and evaluate on held-out feedback.
+1. **Fine-grained learning from real people.** Option targets are now fitted offline from 300 simulated personas (§3.5). Once there are a few thousand real feedback rows, refit them (or a low-rank correction) on real data and evaluate on held-out feedback.
 2. **SEO.** Pre-render species pages to static HTML at build time so the catalog is indexable.
 3. **Moderation UI.** Add a small password-protected page for hidden or reported comments. SQLite is the moderation tool for now.
 4. **Data review.** Do the expert review pass described in §8.
@@ -284,4 +313,9 @@ node scripts/validate-details.mjs data/details/*.json
 node scripts/build-data.mjs            # photos are cached in data/image-cache.json
 node scripts/simulate.mjs              # reachability / noise / hubness metrics
 node scripts/simulate.mjs --hub 0      # compare without hubness correction
+node scripts/check-model.mjs           # invariants, incl. stale tuning entries
+node scripts/personas/fit.mjs          # persona report with the shipped settings
+node scripts/personas/fit.mjs --cv     # 5-fold held-out comparison (table in §3.5)
+node scripts/personas/fit.mjs --hyper  # grid search over γ, κ, hub inside each fold
+node scripts/personas/fit.mjs --write  # refit option targets → public/js/tuning.js
 ```

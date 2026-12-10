@@ -1,0 +1,4 @@
+# cloudflare static asset headers (the node server sets the same ones itself)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

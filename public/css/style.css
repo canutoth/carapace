@@ -1,4 +1,4 @@
-/* ───────────────────────── Carapace · turtle-themed styles ───────────────────────── */
+/* carapace, turtle themed styles */
 :root {
   --sea-900: #0a2e2d;
   --sea-800: #0d3b3a;
@@ -58,7 +58,7 @@ p { margin: 0 0 1em; }
 .skip:focus { left: 8px; }
 :focus-visible { outline: 3px solid var(--shell-500); outline-offset: 2px; border-radius: 6px; }
 
-/* ── Top bar ─────────────────────────────────────────────────────────── */
+/* top bar */
 .topbar {
   position: sticky; top: 0; z-index: 50;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
@@ -81,7 +81,7 @@ p { margin: 0 0 1em; }
   .nav a { padding: 6px 8px; font-size: .82rem; white-space: nowrap; }
 }
 
-/* ── Buttons & pills ─────────────────────────────────────────────────── */
+/* buttons + pills */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   font: 800 1rem var(--body); letter-spacing: .01em;
@@ -108,7 +108,7 @@ p { margin: 0 0 1em; }
 .status-EX { background: #2b2b2b; color: #f3f3f3; }
 .status-FOSSIL { background: #e9dcc5; color: #6b4a1c; }
 
-/* ── Home ────────────────────────────────────────────────────────────── */
+/* home */
 .hero {
   position: relative; overflow: hidden;
   background: radial-gradient(1200px 500px at 70% -10%, #1f7a72 0%, transparent 60%), linear-gradient(180deg, var(--sea-800) 0%, var(--sea-700) 70%, #1a6a63 100%);
@@ -161,7 +161,7 @@ p { margin: 0 0 1em; }
 .cat-tile strong { font-family: var(--display); font-size: 1.15rem; }
 .cat-tile span { font-size: .85rem; opacity: .85; }
 
-/* ── Quiz ────────────────────────────────────────────────────────────── */
+/* quiz */
 .quiz-shell { padding: 28px 0 64px; }
 .beach {
   position: relative; height: 74px; border-radius: 999px; overflow: hidden; margin-bottom: 10px;
@@ -211,7 +211,7 @@ p { margin: 0 0 1em; }
 .thinking .egg::after { content: ''; position: absolute; top: 38%; left: 18%; right: 18%; height: 12px; border-top: 3px solid var(--shell-700); clip-path: polygon(0 0, 12% 100%, 25% 0, 37% 100%, 50% 0, 62% 100%, 75% 0, 87% 100%, 100% 0); opacity: .6; }
 @keyframes wobble { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
 
-/* ── Result ──────────────────────────────────────────────────────────── */
+/* result */
 .result-hero { background: linear-gradient(180deg, var(--sea-800), var(--sea-700)); color: var(--sand-100); padding: 48px 0 120px; position: relative; overflow: hidden; }
 .result-hero::before { content: ''; position: absolute; inset: 0; background: var(--scutes); filter: invert(1); opacity: .5; }
 .result-hero .eyebrow { color: var(--shell-500); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; }
@@ -271,7 +271,7 @@ p { margin: 0 0 1em; }
 .chip.on { background: var(--sea-700); border-color: var(--sea-700); color: var(--sand-50); }
 .chip .n { opacity: .65; font-weight: 600; margin-left: 4px; }
 
-/* ── Catalog ─────────────────────────────────────────────────────────── */
+/* catalog */
 .catalog-head { background: linear-gradient(180deg, var(--moss-700), #2a5f47); color: var(--sand-100); padding: 48px 0 84px; }
 .catalog-head h1 { color: var(--sand-50); }
 .catalog-head p { color: #d6e8d4; max-width: 60ch; }
@@ -314,7 +314,7 @@ a.pill { text-decoration: none; }
 .empty .big { font-size: 3.4rem; }
 mark { background: #ffe8a6; color: inherit; border-radius: 3px; padding: 0 2px; }
 
-/* ── Species page ────────────────────────────────────────────────────── */
+/* species page */
 .sp-hero { position: relative; min-height: 420px; display: flex; align-items: flex-end; color: var(--sand-50); overflow: hidden; background: var(--sea-800); }
 .sp-hero .bg { position: absolute; inset: 0; }
 .sp-hero .bg img, .sp-hero .bg svg { width: 100%; height: 100%; object-fit: cover; }
@@ -382,7 +382,7 @@ mark { background: #ffe8a6; color: inherit; border-radius: 3px; padding: 0 2px; 
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-/* ── Species field-guide details ─────────────────────────────────────── */
+/* species field-guide details */
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
 .stat { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; background: var(--sand-50); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
 .stat .i { grid-row: span 2; font-size: 1.5rem; align-self: center; }

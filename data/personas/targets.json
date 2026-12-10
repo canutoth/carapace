@@ -1,0 +1,1202 @@
+[
+ {
+  "pid": "p001",
+  "species": "lissemys-ceylonensis"
+ },
+ {
+  "pid": "p002",
+  "species": "pelodiscus-variegatus"
+ },
+ {
+  "pid": "p003",
+  "species": "podocnemis-expansa"
+ },
+ {
+  "pid": "p004",
+  "species": "kayentachelys-aprix"
+ },
+ {
+  "pid": "p005",
+  "species": "chelonoidis-vicina"
+ },
+ {
+  "pid": "p006",
+  "species": "trachemys-scripta"
+ },
+ {
+  "pid": "p007",
+  "species": "pangshura-sylhetensis"
+ },
+ {
+  "pid": "p008",
+  "species": "erymnochelys-madagascariensis"
+ },
+ {
+  "pid": "p009",
+  "species": "kinosternon-stejnegeri"
+ },
+ {
+  "pid": "p010",
+  "species": "phrynops-williamsi"
+ },
+ {
+  "pid": "p011",
+  "species": "glyptemys-muhlenbergii"
+ },
+ {
+  "pid": "p012",
+  "species": "kallokibotion-bajazidi"
+ },
+ {
+  "pid": "p013",
+  "species": "chelonoidis-hoodensis"
+ },
+ {
+  "pid": "p014",
+  "species": "allaeochelys-crassesculpta"
+ },
+ {
+  "pid": "p015",
+  "species": "chelonoidis-duncanensis"
+ },
+ {
+  "pid": "p016",
+  "species": "aldabrachelys-gigantea"
+ },
+ {
+  "pid": "p017",
+  "species": "kinosternon-leucostomum"
+ },
+ {
+  "pid": "p018",
+  "species": "pelusios-cupulatta"
+ },
+ {
+  "pid": "p019",
+  "species": "emys-orbicularis"
+ },
+ {
+  "pid": "p020",
+  "species": "chelodina-gunaleni"
+ },
+ {
+  "pid": "p021",
+  "species": "astrochelys-radiata"
+ },
+ {
+  "pid": "p022",
+  "species": "kinixys-natalensis"
+ },
+ {
+  "pid": "p023",
+  "species": "hardella-thurjii"
+ },
+ {
+  "pid": "p024",
+  "species": "pelusios-rhodesianus"
+ },
+ {
+  "pid": "p025",
+  "species": "pelusios-bechuanicus"
+ },
+ {
+  "pid": "p026",
+  "species": "pelomedusa-gehafie"
+ },
+ {
+  "pid": "p027",
+  "species": "chelodina-novaeguineae"
+ },
+ {
+  "pid": "p028",
+  "species": "pelusios-marani"
+ },
+ {
+  "pid": "p029",
+  "species": "trachemys-nebulosa"
+ },
+ {
+  "pid": "p030",
+  "species": "graptemys-versa"
+ },
+ {
+  "pid": "p031",
+  "species": "chelonoidis-becki"
+ },
+ {
+  "pid": "p032",
+  "species": "araripemys-barretoi"
+ },
+ {
+  "pid": "p033",
+  "species": "cylindraspis-triserrata"
+ },
+ {
+  "pid": "p034",
+  "species": "hesperotestudo-crassiscutata"
+ },
+ {
+  "pid": "p035",
+  "species": "gilmoremys-lancensis"
+ },
+ {
+  "pid": "p036",
+  "species": "palea-steindachneri"
+ },
+ {
+  "pid": "p037",
+  "species": "chelonoidis-carbonarius"
+ },
+ {
+  "pid": "p038",
+  "species": "terrapene-mexicana"
+ },
+ {
+  "pid": "p039",
+  "species": "chelodina-rugosa"
+ },
+ {
+  "pid": "p040",
+  "species": "chersobius-signatus"
+ },
+ {
+  "pid": "p041",
+  "species": "pseudemys-rubriventris"
+ },
+ {
+  "pid": "p042",
+  "species": "mauremys-rivulata"
+ },
+ {
+  "pid": "p043",
+  "species": "ranacephala-hogei"
+ },
+ {
+  "pid": "p044",
+  "species": "chelodina-longicollis"
+ },
+ {
+  "pid": "p045",
+  "species": "kinosternon-hirtipes"
+ },
+ {
+  "pid": "p046",
+  "species": "sternotherus-odoratus"
+ },
+ {
+  "pid": "p047",
+  "species": "elseya-flaviventralis"
+ },
+ {
+  "pid": "p048",
+  "species": "chelonoidis-donfaustoi"
+ },
+ {
+  "pid": "p049",
+  "species": "morenia-ocellata"
+ },
+ {
+  "pid": "p050",
+  "species": "kinosternon-baurii"
+ },
+ {
+  "pid": "p051",
+  "species": "cyclemys-dentata"
+ },
+ {
+  "pid": "p052",
+  "species": "acanthochelys-radiolata"
+ },
+ {
+  "pid": "p053",
+  "species": "geoemyda-japonica"
+ },
+ {
+  "pid": "p054",
+  "species": "pelodiscus-maackii"
+ },
+ {
+  "pid": "p055",
+  "species": "kinixys-lobatsiana"
+ },
+ {
+  "pid": "p056",
+  "species": "pelodiscus-parviformis"
+ },
+ {
+  "pid": "p057",
+  "species": "graptemys-barbouri"
+ },
+ {
+  "pid": "p058",
+  "species": "pseudemys-concinna"
+ },
+ {
+  "pid": "p059",
+  "species": "plesiochelys-etalloni"
+ },
+ {
+  "pid": "p060",
+  "species": "trachemys-adiutrix"
+ },
+ {
+  "pid": "p061",
+  "species": "myuchelys-georgesi"
+ },
+ {
+  "pid": "p062",
+  "species": "glyptops-plicatulus"
+ },
+ {
+  "pid": "p063",
+  "species": "cycloderma-frenatum"
+ },
+ {
+  "pid": "p064",
+  "species": "graptemys-pearlensis"
+ },
+ {
+  "pid": "p065",
+  "species": "mesoclemmys-gibba"
+ },
+ {
+  "pid": "p066",
+  "species": "warkalania-carinaminor"
+ },
+ {
+  "pid": "p067",
+  "species": "sternotherus-peltifer"
+ },
+ {
+  "pid": "p068",
+  "species": "meiolania-platyceps"
+ },
+ {
+  "pid": "p069",
+  "species": "myuchelys-bellii"
+ },
+ {
+  "pid": "p070",
+  "species": "dogania-subplana"
+ },
+ {
+  "pid": "p071",
+  "species": "cuora-picturata"
+ },
+ {
+  "pid": "p072",
+  "species": "testudo-kleinmanni"
+ },
+ {
+  "pid": "p073",
+  "species": "rafetus-swinhoei"
+ },
+ {
+  "pid": "p074",
+  "species": "trachemys-dorbigni"
+ },
+ {
+  "pid": "p075",
+  "species": "trachemys-callirostris"
+ },
+ {
+  "pid": "p076",
+  "species": "malacochersus-tornieri"
+ },
+ {
+  "pid": "p077",
+  "species": "elusor-macrurus"
+ },
+ {
+  "pid": "p078",
+  "species": "clemmys-guttata"
+ },
+ {
+  "pid": "p079",
+  "species": "batagur-kachuga"
+ },
+ {
+  "pid": "p080",
+  "species": "chelydra-serpentina"
+ },
+ {
+  "pid": "p081",
+  "species": "chelydra-rossignonii"
+ },
+ {
+  "pid": "p082",
+  "species": "allopleuron-hofmanni"
+ },
+ {
+  "pid": "p083",
+  "species": "kinosternon-integrum"
+ },
+ {
+  "pid": "p084",
+  "species": "cyclemys-atripons"
+ },
+ {
+  "pid": "p085",
+  "species": "kinixys-zombensis"
+ },
+ {
+  "pid": "p086",
+  "species": "orlitia-borneensis"
+ },
+ {
+  "pid": "p087",
+  "species": "cyclemys-gemeli"
+ },
+ {
+  "pid": "p088",
+  "species": "leucocephalon-yuwonoi"
+ },
+ {
+  "pid": "p089",
+  "species": "elseya-lavarackorum"
+ },
+ {
+  "pid": "p090",
+  "species": "gopherus-agassizii"
+ },
+ {
+  "pid": "p091",
+  "species": "notochelone-costata"
+ },
+ {
+  "pid": "p092",
+  "species": "chelonoidis-alburyorum"
+ },
+ {
+  "pid": "p093",
+  "species": "niolamia-argentina"
+ },
+ {
+  "pid": "p094",
+  "species": "testudo-hermanni"
+ },
+ {
+  "pid": "p095",
+  "species": "chelydra-acutirostris"
+ },
+ {
+  "pid": "p096",
+  "species": "phrynops-hilarii"
+ },
+ {
+  "pid": "p097",
+  "species": "caretta-caretta"
+ },
+ {
+  "pid": "p098",
+  "species": "mauremys-annamensis"
+ },
+ {
+  "pid": "p099",
+  "species": "lepidochelys-olivacea"
+ },
+ {
+  "pid": "p100",
+  "species": "actinemys-marmorata"
+ },
+ {
+  "pid": "p101",
+  "species": "natator-depressus"
+ },
+ {
+  "pid": "p102",
+  "species": "sternotherus-intermedius"
+ },
+ {
+  "pid": "p103",
+  "species": "terrapene-coahuila"
+ },
+ {
+  "pid": "p104",
+  "species": "myuchelys-latisternum"
+ },
+ {
+  "pid": "p105",
+  "species": "cuora-trifasciata"
+ },
+ {
+  "pid": "p106",
+  "species": "emydura-tanybaraga"
+ },
+ {
+  "pid": "p107",
+  "species": "sacalia-quadriocellata"
+ },
+ {
+  "pid": "p108",
+  "species": "staurotypus-salvinii"
+ },
+ {
+  "pid": "p109",
+  "species": "gigantochersina-ammon"
+ },
+ {
+  "pid": "p110",
+  "species": "eileanchelys-waldmani"
+ },
+ {
+  "pid": "p111",
+  "species": "chelodina-mccordi"
+ },
+ {
+  "pid": "p112",
+  "species": "psammobates-geometricus"
+ },
+ {
+  "pid": "p113",
+  "species": "batagur-borneoensis"
+ },
+ {
+  "pid": "p114",
+  "species": "acanthochelys-pallidipectoris"
+ },
+ {
+  "pid": "p115",
+  "species": "elseya-novaeguineae"
+ },
+ {
+  "pid": "p116",
+  "species": "graptemys-ernsti"
+ },
+ {
+  "pid": "p117",
+  "species": "eretmochelys-imbricata"
+ },
+ {
+  "pid": "p118",
+  "species": "cuora-pani"
+ },
+ {
+  "pid": "p119",
+  "species": "trachemys-ornata"
+ },
+ {
+  "pid": "p120",
+  "species": "pelusios-carinatus"
+ },
+ {
+  "pid": "p121",
+  "species": "podocnemis-erythrocephala"
+ },
+ {
+  "pid": "p122",
+  "species": "eorhynchochelys-sinensis"
+ },
+ {
+  "pid": "p123",
+  "species": "siebenrockiella-leytensis"
+ },
+ {
+  "pid": "p124",
+  "species": "geochelone-platynota"
+ },
+ {
+  "pid": "p125",
+  "species": "puentemys-mushaisaensis"
+ },
+ {
+  "pid": "p126",
+  "species": "pseudemys-texana"
+ },
+ {
+  "pid": "p127",
+  "species": "rhinoclemmys-pulcherrima"
+ },
+ {
+  "pid": "p128",
+  "species": "sinemys-lens"
+ },
+ {
+  "pid": "p129",
+  "species": "sternotherus-depressus"
+ },
+ {
+  "pid": "p130",
+  "species": "podocnemis-sextuberculata"
+ },
+ {
+  "pid": "p131",
+  "species": "pelusios-castanoides"
+ },
+ {
+  "pid": "p132",
+  "species": "cuora-amboinensis"
+ },
+ {
+  "pid": "p133",
+  "species": "cylindraspis-vosmaeri"
+ },
+ {
+  "pid": "p134",
+  "species": "pyxis-arachnoides"
+ },
+ {
+  "pid": "p135",
+  "species": "chrysemys-dorsalis"
+ },
+ {
+  "pid": "p136",
+  "species": "mesoclemmys-zuliae"
+ },
+ {
+  "pid": "p137",
+  "species": "chelonoidis-chathamensis"
+ },
+ {
+  "pid": "p138",
+  "species": "hadrianus-corsoni"
+ },
+ {
+  "pid": "p139",
+  "species": "chelus-orinocensis"
+ },
+ {
+  "pid": "p140",
+  "species": "psephophorus-polygonus"
+ },
+ {
+  "pid": "p141",
+  "species": "aldabrachelys-grandidieri"
+ },
+ {
+  "pid": "p142",
+  "species": "sahonachelys-mailakavava"
+ },
+ {
+  "pid": "p143",
+  "species": "chinlechelys-tenertesta"
+ },
+ {
+  "pid": "p144",
+  "species": "pelusios-adansonii"
+ },
+ {
+  "pid": "p145",
+  "species": "cuora-mccordi"
+ },
+ {
+  "pid": "p146",
+  "species": "batagur-trivittata"
+ },
+ {
+  "pid": "p147",
+  "species": "trachemys-venusta"
+ },
+ {
+  "pid": "p148",
+  "species": "pelomedusa-subrufa"
+ },
+ {
+  "pid": "p149",
+  "species": "pelusios-broadleyi"
+ },
+ {
+  "pid": "p150",
+  "species": "dermochelys-coriacea"
+ },
+ {
+  "pid": "p151",
+  "species": "kinosternon-angustipons"
+ },
+ {
+  "pid": "p152",
+  "species": "kinixys-erosa"
+ },
+ {
+  "pid": "p153",
+  "species": "acanthochelys-spixii"
+ },
+ {
+  "pid": "p154",
+  "species": "gopherus-morafkai"
+ },
+ {
+  "pid": "p155",
+  "species": "graptemys-nigrinoda"
+ },
+ {
+  "pid": "p156",
+  "species": "graptemys-ouachitensis"
+ },
+ {
+  "pid": "p157",
+  "species": "pelomedusa-galeata"
+ },
+ {
+  "pid": "p158",
+  "species": "elseya-schultzei"
+ },
+ {
+  "pid": "p159",
+  "species": "staurotypus-triporcatus"
+ },
+ {
+  "pid": "p160",
+  "species": "peltocephalus-maturin"
+ },
+ {
+  "pid": "p161",
+  "species": "carbonemys-cofrinii"
+ },
+ {
+  "pid": "p162",
+  "species": "terrapene-carolina"
+ },
+ {
+  "pid": "p163",
+  "species": "pelusios-sinuatus"
+ },
+ {
+  "pid": "p164",
+  "species": "chersobius-boulengeri"
+ },
+ {
+  "pid": "p165",
+  "species": "chelodina-pritchardi"
+ },
+ {
+  "pid": "p166",
+  "species": "chelodina-reimanni"
+ },
+ {
+  "pid": "p167",
+  "species": "mesoclemmys-vanderhaegei"
+ },
+ {
+  "pid": "p168",
+  "species": "gopherus-flavomarginatus"
+ },
+ {
+  "pid": "p169",
+  "species": "chelonia-mydas"
+ },
+ {
+  "pid": "p170",
+  "species": "kinosternon-oaxacae"
+ },
+ {
+  "pid": "p171",
+  "species": "kinosternon-alamosae"
+ },
+ {
+  "pid": "p172",
+  "species": "eunotosaurus-africanus"
+ },
+ {
+  "pid": "p173",
+  "species": "cyclanorbis-senegalensis"
+ },
+ {
+  "pid": "p174",
+  "species": "astrochelys-yniphora"
+ },
+ {
+  "pid": "p175",
+  "species": "glyptemys-insculpta"
+ },
+ {
+  "pid": "p176",
+  "species": "mauremys-sinensis"
+ },
+ {
+  "pid": "p177",
+  "species": "desmatochelys-lowii"
+ },
+ {
+  "pid": "p178",
+  "species": "chelonoidis-chilensis"
+ },
+ {
+  "pid": "p179",
+  "species": "chelodina-kuchlingi"
+ },
+ {
+  "pid": "p180",
+  "species": "terrapene-bauri"
+ },
+ {
+  "pid": "p181",
+  "species": "batagur-dhongoka"
+ },
+ {
+  "pid": "p182",
+  "species": "mongolochelys-efremovi"
+ },
+ {
+  "pid": "p183",
+  "species": "mesodermochelys-undulatus"
+ },
+ {
+  "pid": "p184",
+  "species": "chitra-vandijki"
+ },
+ {
+  "pid": "p185",
+  "species": "actinemys-pallida"
+ },
+ {
+  "pid": "p186",
+  "species": "solnhofia-parsonsi"
+ },
+ {
+  "pid": "p187",
+  "species": "kinosternon-subrubrum"
+ },
+ {
+  "pid": "p188",
+  "species": "chrysemys-picta"
+ },
+ {
+  "pid": "p189",
+  "species": "aldabrachelys-abrupta"
+ },
+ {
+  "pid": "p190",
+  "species": "malayemys-subtrijuga"
+ },
+ {
+  "pid": "p191",
+  "species": "pelusios-subniger"
+ },
+ {
+  "pid": "p192",
+  "species": "amyda-ornata"
+ },
+ {
+  "pid": "p193",
+  "species": "homopus-femoralis"
+ },
+ {
+  "pid": "p194",
+  "species": "trachemys-grayi"
+ },
+ {
+  "pid": "p195",
+  "species": "chitra-indica"
+ },
+ {
+  "pid": "p196",
+  "species": "rhinemys-rufipes"
+ },
+ {
+  "pid": "p197",
+  "species": "pelomedusa-somalica"
+ },
+ {
+  "pid": "p198",
+  "species": "trionyx-triunguis"
+ },
+ {
+  "pid": "p199",
+  "species": "cyclemys-pulchristriata"
+ },
+ {
+  "pid": "p200",
+  "species": "axestemys-byssinus"
+ },
+ {
+  "pid": "p201",
+  "species": "lissemys-scutata"
+ },
+ {
+  "pid": "p202",
+  "species": "pseudemys-gorzugi"
+ },
+ {
+  "pid": "p203",
+  "species": "cylindraspis-peltastes"
+ },
+ {
+  "pid": "p204",
+  "species": "rafetus-euphraticus"
+ },
+ {
+  "pid": "p205",
+  "species": "trachemys-stejnegeri"
+ },
+ {
+  "pid": "p206",
+  "species": "trachemys-gaigeae"
+ },
+ {
+  "pid": "p207",
+  "species": "basilemys-variolosa"
+ },
+ {
+  "pid": "p208",
+  "species": "mesoclemmys-raniceps"
+ },
+ {
+  "pid": "p209",
+  "species": "heosemys-depressa"
+ },
+ {
+  "pid": "p210",
+  "species": "kinixys-homeana"
+ },
+ {
+  "pid": "p211",
+  "species": "graptemys-flavimaculata"
+ },
+ {
+  "pid": "p212",
+  "species": "trachemys-yaquia"
+ },
+ {
+  "pid": "p213",
+  "species": "condorchelys-antiqua"
+ },
+ {
+  "pid": "p214",
+  "species": "elseya-albagula"
+ },
+ {
+  "pid": "p215",
+  "species": "pseudemys-suwanniensis"
+ },
+ {
+  "pid": "p216",
+  "species": "pseudemys-alabamensis"
+ },
+ {
+  "pid": "p217",
+  "species": "chelodina-walloyarrina"
+ },
+ {
+  "pid": "p218",
+  "species": "kinosternon-steindachneri"
+ },
+ {
+  "pid": "p219",
+  "species": "cuora-zhoui"
+ },
+ {
+  "pid": "p220",
+  "species": "emydura-macquarii"
+ },
+ {
+  "pid": "p221",
+  "species": "emys-trinacris"
+ },
+ {
+  "pid": "p222",
+  "species": "pelomedusa-barbata"
+ },
+ {
+  "pid": "p223",
+  "species": "trachemys-taylori"
+ },
+ {
+  "pid": "p224",
+  "species": "baena-arenosa"
+ },
+ {
+  "pid": "p225",
+  "species": "chelonoidis-niger"
+ },
+ {
+  "pid": "p226",
+  "species": "emydura-victoriae"
+ },
+ {
+  "pid": "p227",
+  "species": "testudo-horsfieldii"
+ },
+ {
+  "pid": "p228",
+  "species": "cuora-flavomarginata"
+ },
+ {
+  "pid": "p229",
+  "species": "chersobius-solus"
+ },
+ {
+  "pid": "p230",
+  "species": "phrynops-geoffroanus"
+ },
+ {
+  "pid": "p231",
+  "species": "heosemys-grandis"
+ },
+ {
+  "pid": "p232",
+  "species": "emydoidea-blandingii"
+ },
+ {
+  "pid": "p233",
+  "species": "graptemys-pseudogeographica"
+ },
+ {
+  "pid": "p234",
+  "species": "kinosternon-abaxillare"
+ },
+ {
+  "pid": "p235",
+  "species": "mesoclemmys-heliostemma"
+ },
+ {
+  "pid": "p236",
+  "species": "chelodina-steindachneri"
+ },
+ {
+  "pid": "p237",
+  "species": "pelomedusa-olivacea"
+ },
+ {
+  "pid": "p238",
+  "species": "ninjemys-oweni"
+ },
+ {
+  "pid": "p239",
+  "species": "odontochelys-semitestacea"
+ },
+ {
+  "pid": "p240",
+  "species": "bothremys-cooki"
+ },
+ {
+  "pid": "p241",
+  "species": "mesoclemmys-jurutiensis"
+ },
+ {
+  "pid": "p242",
+  "species": "pelusios-chapini"
+ },
+ {
+  "pid": "p243",
+  "species": "australochelys-africanus"
+ },
+ {
+  "pid": "p244",
+  "species": "gopherus-evgoodei"
+ },
+ {
+  "pid": "p245",
+  "species": "graptemys-geographica"
+ },
+ {
+  "pid": "p246",
+  "species": "elseya-irwini"
+ },
+ {
+  "pid": "p247",
+  "species": "archelon-ischyros"
+ },
+ {
+  "pid": "p248",
+  "species": "siebenrockiella-crassicollis"
+ },
+ {
+  "pid": "p249",
+  "species": "rhinoclemmys-melanosterna"
+ },
+ {
+  "pid": "p250",
+  "species": "melanochelys-trijuga"
+ },
+ {
+  "pid": "p251",
+  "species": "stylemys-nebrascensis"
+ },
+ {
+  "pid": "p252",
+  "species": "pelomedusa-schweinfurthi"
+ },
+ {
+  "pid": "p253",
+  "species": "terrapene-ornata"
+ },
+ {
+  "pid": "p254",
+  "species": "chelonoidis-denticulatus"
+ },
+ {
+  "pid": "p255",
+  "species": "baptemys-wyomingensis"
+ },
+ {
+  "pid": "p256",
+  "species": "psammobates-oculifer"
+ },
+ {
+  "pid": "p257",
+  "species": "amyda-cartilaginea"
+ },
+ {
+  "pid": "p258",
+  "species": "cyclemys-enigmatica"
+ },
+ {
+  "pid": "p259",
+  "species": "chelus-colombianus"
+ },
+ {
+  "pid": "p260",
+  "species": "peltocephalus-dumerilianus"
+ },
+ {
+  "pid": "p261",
+  "species": "pelomedusa-variabilis"
+ },
+ {
+  "pid": "p262",
+  "species": "nilssonia-nigricans"
+ },
+ {
+  "pid": "p263",
+  "species": "ocepechelon-bouyai"
+ },
+ {
+  "pid": "p264",
+  "species": "kinosternon-cora"
+ },
+ {
+  "pid": "p265",
+  "species": "titanochelon-bacharidisi"
+ },
+ {
+  "pid": "p266",
+  "species": "malayemys-macrocephala"
+ },
+ {
+  "pid": "p267",
+  "species": "rhinoclemmys-diademata"
+ },
+ {
+  "pid": "p268",
+  "species": "testudo-marginata"
+ },
+ {
+  "pid": "p269",
+  "species": "chelus-fimbriata"
+ },
+ {
+  "pid": "p270",
+  "species": "cycloderma-aubryi"
+ },
+ {
+  "pid": "p271",
+  "species": "melanochelys-tricarinata"
+ },
+ {
+  "pid": "p272",
+  "species": "psammobates-tentorius"
+ },
+ {
+  "pid": "p273",
+  "species": "nilssonia-hurum"
+ },
+ {
+  "pid": "p274",
+  "species": "chelonoidis-guntheri"
+ },
+ {
+  "pid": "p275",
+  "species": "chelonoidis-phantasticus"
+ },
+ {
+  "pid": "p276",
+  "species": "nilssonia-gangetica"
+ },
+ {
+  "pid": "p277",
+  "species": "chelonoidis-abingdonii"
+ },
+ {
+  "pid": "p278",
+  "species": "chersina-angulata"
+ },
+ {
+  "pid": "p279",
+  "species": "podocnemis-unifilis"
+ },
+ {
+  "pid": "p280",
+  "species": "pelusios-niger"
+ },
+ {
+  "pid": "p281",
+  "species": "macrochelys-temminckii"
+ },
+ {
+  "pid": "p282",
+  "species": "xinjiangchelys-junggarensis"
+ },
+ {
+  "pid": "p283",
+  "species": "pelomedusa-kobe"
+ },
+ {
+  "pid": "p284",
+  "species": "atlantochelys-mortoni"
+ },
+ {
+  "pid": "p285",
+  "species": "hydromedusa-tectifera"
+ },
+ {
+  "pid": "p286",
+  "species": "flaviemys-purvisi"
+ },
+ {
+  "pid": "p287",
+  "species": "kinosternon-scorpioides"
+ },
+ {
+  "pid": "p288",
+  "species": "chelonoidis-vandenburghi"
+ },
+ {
+  "pid": "p289",
+  "species": "morenia-petersi"
+ },
+ {
+  "pid": "p290",
+  "species": "indotestudo-elongata"
+ },
+ {
+  "pid": "p291",
+  "species": "pelusios-williamsi"
+ },
+ {
+  "pid": "p292",
+  "species": "rheodytes-leukops"
+ },
+ {
+  "pid": "p293",
+  "species": "santanachelys-gaffneyi"
+ },
+ {
+  "pid": "p294",
+  "species": "kinosternon-durangoense"
+ },
+ {
+  "pid": "p295",
+  "species": "manouria-emys"
+ },
+ {
+  "pid": "p296",
+  "species": "pelusios-castaneus"
+ },
+ {
+  "pid": "p297",
+  "species": "podocnemis-vogli"
+ },
+ {
+  "pid": "p298",
+  "species": "chelodina-expansa"
+ },
+ {
+  "pid": "p299",
+  "species": "apalone-ferox"
+ },
+ {
+  "pid": "p300",
+  "species": "chelodina-burrungandjii"
+ }
+]

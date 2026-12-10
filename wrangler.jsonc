@@ -1,0 +1,25 @@
+// cloudflare workers config. the worker (worker/index.js) answers /api/*, everything else is
+// served from public/ as static assets. see README → "Deploying to Cloudflare"
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "carapace",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "build": { "command": "node scripts/build-worker-data.mjs" },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "carapace",
+      "database_id": "0a658af7-258d-4a47-9897-9bae39f215f1",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "workers_dev": true, // served at carapace.<subdomain>.workers.dev
+  "preview_urls": false, // no extra public url per uploaded version
+  "observability": { "enabled": true }
+}

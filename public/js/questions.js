@@ -1,7 +1,10 @@
-// The 67 questions. Each option: label, icon, t = trait targets (0–10),
-// r = region votes, k = catalog-category votes, w = weight (default 1).
-// Traits: aquatic roaming size longevity boldness sociality carnivory nocturnal
+// the 67 questions. each option has an icon, a label and
+//   t = trait targets (0-10), r = region votes, k = category votes, w = weight (default 1)
+// traits: aquatic roaming size longevity boldness sociality carnivory nocturnal
 //         adaptability armor quirk energy warmth ancient
+// the targets below are hand written, tuning.js (fitted on persona runs) can refine them
+
+import { OPTION_TUNING } from './tuning.js';
 
 export const CHAPTERS = [
   { id: 'hatch', title: 'Hatchling Days', subtitle: 'Where every turtle story begins: on a dark beach, deciding who to be.' },
@@ -13,11 +16,14 @@ export const CHAPTERS = [
   { id: 'deep', title: 'Deep Time', subtitle: 'The weird, the ancient and the unusual.' },
 ];
 
+export const QUESTION_COUNT = 67;
+
 const Q = (chapter, text, options) => ({ chapter, text, options });
 const O = (icon, label, t = {}, extra = {}) => ({ icon, label, t, ...extra });
 
-export const QUESTIONS = [
-  // ── Hatchling Days (10) ─────────────────────────────────────────────
+// hand written version, the persona fit always starts from this one
+export const BASE_QUESTIONS = [
+  // hatchling days (10)
   Q('hatch', 'You’ve just hatched. The beach is dark and the sea is roaring. What do you do first?', [
     O('🌊', 'Run straight for the waves', { aquatic: 9, energy: 9, roaming: 8 }),
     O('🕳️', 'Dig back into the sand until it feels safer', { nocturnal: 8, boldness: 1, energy: 2 }),
@@ -79,7 +85,7 @@ export const QUESTIONS = [
     O('🐌', 'Snails and shellfish: the crunchier the better', { carnivory: 9, quirk: 4 }),
   ]),
 
-  // ── Home Waters (10) ────────────────────────────────────────────────
+  // home waters (10)
   Q('waters', 'Where would you build your dream home?', [
     O('🏝️', 'On a remote tropical beach', { aquatic: 9, warmth: 9 }),
     O('🏞️', 'Beside a lazy, winding river', { aquatic: 7, warmth: 5 }),
@@ -143,7 +149,7 @@ export const QUESTIONS = [
     O('🌍', 'The entire planet', { roaming: 10 }),
   ]),
 
-  // ── Shell & Self (9) ────────────────────────────────────────────────
+  // shell & self (9)
   Q('shell', 'How easily do you open up to new people?', [
     O('📖', 'Wide open: nothing to hide', { armor: 1, sociality: 8 }),
     O('🔑', 'Gradually, once trust is earned', { armor: 6 }),
@@ -199,7 +205,7 @@ export const QUESTIONS = [
     O('🫧', 'Slip underwater and wait for a chance to get it back', { nocturnal: 7, aquatic: 8, boldness: 4 }),
   ]),
 
-  // ── The Daily Paddle (10) ───────────────────────────────────────────
+  // the daily paddle (10)
   Q('paddle', 'Your ideal breakfast?', [
     O('🥗', 'A big salad', { carnivory: 0 }),
     O('🍄', 'A fruit bowl with a side of mushrooms', { carnivory: 2, warmth: 8 }),
@@ -261,7 +267,7 @@ export const QUESTIONS = [
     O('🧊', 'I could sleep through the whole winter', { warmth: 1, longevity: 8 }),
   ]),
 
-  // ── Pod & Solitude (9) ──────────────────────────────────────────────
+  // pod & solitude (9)
   Q('pod', 'Group projects are…', [
     O('🎉', 'Great: the more people, the better', { sociality: 10 }),
     O('👍', 'Fine, with the right people', { sociality: 6 }),
@@ -317,7 +323,7 @@ export const QUESTIONS = [
     O('🌚', 'Strange memes in the middle of the night', { nocturnal: 9, quirk: 8 }),
   ]),
 
-  // ── The Long Migration (9) ──────────────────────────────────────────
+  // the long migration (9)
   Q('migration', 'Your relationship with change?', [
     O('🔥', 'I love it: I do well anywhere', { adaptability: 10 }),
     O('🌱', 'I adapt, eventually', { adaptability: 6 }),
@@ -373,7 +379,7 @@ export const QUESTIONS = [
     O('🦴', 'Fossils that scientists study millions of years from now', { ancient: 10 }),
   ]),
 
-  // ── Deep Time (10) ──────────────────────────────────────────────────
+  // deep time (10)
   Q('deep', 'Honestly: how weird are you?', [
     O('😐', 'Not at all: I’m very normal', { quirk: 0 }),
     O('🙃', 'Slightly unusual', { quirk: 4 }),
@@ -437,4 +443,17 @@ export const QUESTIONS = [
   ]),
 ];
 
-if (QUESTIONS.length !== 67) throw new Error(`Expected 67 questions, found ${QUESTIONS.length}`);
+if (BASE_QUESTIONS.length !== QUESTION_COUNT) throw new Error(`Expected ${QUESTION_COUNT} questions, found ${BASE_QUESTIONS.length}`);
+
+// returns a copy of the questions with fitted trait targets swapped in.
+// tuning = { [questionIndex]: { text, options: { [optionIndex]: { trait: value } } } }
+// a question whose text changed since the fit is left alone, its tuning is stale
+export function applyTuning(questions, tuning = {}) {
+  return questions.map((q, i) => {
+    const tuned = tuning[i];
+    if (!tuned || tuned.text !== q.text) return q;
+    return { ...q, options: q.options.map((o, k) => (tuned.options[k] ? { ...o, t: { ...o.t, ...tuned.options[k] } } : o)) };
+  });
+}
+
+export const QUESTIONS = applyTuning(BASE_QUESTIONS, OPTION_TUNING.questions);

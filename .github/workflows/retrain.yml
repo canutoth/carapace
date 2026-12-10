@@ -1,0 +1,27 @@
+# retrains the cloudflare model once a day from the feedback stored in d1 (scripts/cf-retrain.mjs)
+# needs two repo secrets: CLOUDFLARE_API_TOKEN (with d1 edit) and CLOUDFLARE_ACCOUNT_ID.
+# without them the job skips instead of failing
+name: retrain model
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+jobs:
+  retrain:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: retrain
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "no CLOUDFLARE_API_TOKEN secret, skipping"; exit 0; fi
+          npm ci
+          npm run cf:retrain

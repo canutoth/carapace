@@ -1,12 +1,11 @@
-// The field guide's alternative groupings (taxonomy, habitat, diet). Shared by the build
-// (scripts/build-data.mjs stamps each species with its group keys) and the browser (which
-// needs the names and blurbs). Rules are deterministic; `node scripts/groupings.mjs`
-// prints how all species fall into the groups.
+// the field guides other ways to group species (taxonomy, habitat, diet)
+// shared by the build (stamps each species with its group keys) and the browser (needs names + blurbs)
+// rules are deterministic, `node scripts/groupings.mjs` prints how every species falls
 
-/** Family → common name + suborder. Placement follows current consensus; several
- *  Mesozoic families are of debated position and are filed under "stem". */
+// family -> [common name, suborder]. follows current consensus, a few mesozoic families
+// with debated placement are filed under "stem"
 export const FAMILIES = {
-  // Cryptodira: hidden-necked turtles (pull the head straight back)
+  // cryptodira: hidden necked turtles (pull the head straight back)
   Cheloniidae: ['Hard-shelled sea turtles', 'cryptodira'],
   Dermochelyidae: ['Leatherbacks', 'cryptodira'],
   Chelonioidea: ['Early sea turtles (family unassigned)', 'cryptodira'],
@@ -23,14 +22,14 @@ export const FAMILIES = {
   Carettochelyidae: ['Pig-nosed turtle', 'cryptodira'],
   Adocidae: ['Adocids, Cretaceous river turtles', 'cryptodira'],
   Nanhsiungchelyidae: ['Nanhsiungchelyids, Cretaceous land turtles', 'cryptodira'],
-  // Pleurodira: side-necked turtles (fold the neck sideways)
+  // pleurodira: side necked turtles (fold the neck sideways)
   Chelidae: ['Austro-American side-necked turtles', 'pleurodira'],
   Pelomedusidae: ['African mud and helmeted turtles', 'pleurodira'],
   Podocnemididae: ['South American and Madagascan side-necks', 'pleurodira'],
   Bothremydidae: ['Bothremydids, Cretaceous side-necks', 'pleurodira'],
   Araripemydidae: ['Araripemydids, Cretaceous side-necks', 'pleurodira'],
   Sahonachelyidae: ['Sahonachelyids, Cretaceous side-necks', 'pleurodira'],
-  // Stem turtles and early offshoots of uncertain placement
+  // stem turtles and early offshoots of uncertain placement
   'Pantestudines (stem)': ['Turtle forerunners', 'stem'],
   'Testudinata (stem)': ['Early shelled turtles', 'stem'],
   Proganochelyidae: ['Proganochelyids, Triassic turtles', 'stem'],
@@ -69,6 +68,7 @@ export const DIETS = {
   specialist: { name: 'Specialists', blurb: 'Built around one kind of food: jellyfish, sponges, snails, insects or fungi.' },
 };
 
+// earliest match in the text across a [key, regex] table
 const firstHit = (text, table) => {
   let best = null;
   for (const [key, re] of table) {
@@ -89,12 +89,12 @@ const LAND = [
   ['desert', /\b(deserts?|semi-deserts?|arid|dunes?|karoo|succulent|dry rocky|rocky outcrops?|kopjes?|xeric|sand ?plains?)\b/],
 ];
 
-/** Primary habitat: water species are filed by the first water type the habitat text
- *  names, land species by the first land type; the aquatic trait decides which list. */
+// primary habitat: water species go by the first water type the habitat text names,
+// land species by the first land type, the aquatic trait decides which list
 export function habitatGroup(s) {
   let h = s.habitat.toLowerCase();
   if (s.category === 'sea') return 'sea';
-  if (/freshwater/.test(h)) h = h.replace(/brackish|mangroves?/g, ''); // "freshwater and brackish ponds" is not a sea turtle
+  if (/freshwater/.test(h)) h = h.replace(/brackish|mangroves?/g, ''); // "freshwater and brackish ponds" isnt a sea turtle
   const water = firstHit(h, WATER);
   const land = firstHit(h, LAND);
   if (s.traits.aquatic >= 5) return water?.key ?? (s.traits.aquatic >= 9 ? 'rivers' : 'wetlands');
@@ -112,8 +112,8 @@ const DIET_RULES = [
   ['predator', /^(probably |possibly )?(an? )?(opportunistic |specialist )?(mostly |mainly |largely )?(carniv\w*|fish|prey|large prey|small|bottom-dwelling|invertebrates|insects|worms)/],
 ];
 
-/** Diet group from the lead phrase of the diet text; vague or unknown diets
- *  ("Uncertain", "Unknown") fall back to the 0–10 carnivory trait. */
+// diet group from the lead phrase of the diet text, vague ones ("uncertain", "unknown")
+// fall back to the 0-10 carnivory trait
 export function dietGroup(s) {
   const d = s.diet.toLowerCase().split(/[:;(]/)[0].trim();
   for (const [key, re] of DIET_RULES) if (re.test(d)) return key;
