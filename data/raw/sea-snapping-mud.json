@@ -67,7 +67,7 @@
       "Patient caretaker",
       "Calm under pressure"
     ],
-    "growth": "You can drift so far on long journeys that others forget to look for you — surface for air and check in.",
+    "growth": "You can drift so far on long journeys that others forget to look for you - surface for air and check in.",
     "traits": {
       "aquatic": 10,
       "roaming": 10,
@@ -153,7 +153,7 @@
       "Great team player",
       "Brave in the spotlight"
     ],
-    "growth": "Putting all your eggs on one beach is risky — spread your energy across a few safe places.",
+    "growth": "Putting all your eggs on one beach is risky - spread your energy across a few safe places.",
     "traits": {
       "aquatic": 10,
       "roaming": 7,
@@ -230,7 +230,7 @@
     "diet": "Soft-bodied invertebrates: sea cucumbers, soft corals, jellyfish",
     "lifespan": "Unknown, probably 50+ years",
     "description": "Australia's homebody sea turtle, with an unusually flat, thin-edged shell covered in skin-like scutes. It is the only sea turtle that never enters the open ocean; even hatchlings stay on the continental shelf. Females lay fewer but much larger eggs than other species, giving hatchlings a size advantage.",
-    "funFact": "Flatbacks nest only in Australia — no other sea turtle has its entire nesting range within one country's coast.",
+    "funFact": "Flatbacks nest only in Australia - no other sea turtle has its entire nesting range within one country's coast.",
     "wiki": "Flatback sea turtle",
     "tagline": "The Devoted Local",
     "personality": "You are proudly local: why chase the whole world when the best things are right here on your continental shelf? Like the flatback laying fewer but bigger eggs, you invest deeply in a small number of things and give them the best possible start.",
@@ -239,7 +239,7 @@
       "Quality over quantity",
       "Down-to-earth"
     ],
-    "growth": "Staying close to home is comforting — just make sure it's a choice, not a fear of the deep blue.",
+    "growth": "Staying close to home is comforting - just make sure it's a choice, not a fear of the deep blue.",
     "traits": {
       "aquatic": 10,
       "roaming": 4,
@@ -273,7 +273,7 @@
     "diet": "Jellyfish and other soft-bodied gelatinous animals",
     "lifespan": "Probably 50+ years",
     "description": "The largest living turtle and the last survivor of its family, with a ridged, rubbery back instead of bony scutes. Its huge body, thick fat and counter-current blood flow keep it warm enough to hunt jellyfish in near-freezing waters. Backward-pointing spines in its throat stop slippery prey from escaping.",
-    "funFact": "Leatherbacks can dive deeper than 1,000 m — deeper than most whales.",
+    "funFact": "Leatherbacks can dive deeper than 1,000 m - deeper than most whales.",
     "wiki": "Leatherback sea turtle",
     "tagline": "The Deep-Sea Titan",
     "personality": "You are larger than life and refreshingly unconventional: no hard shell, no fuss, just pure endurance. Like the leatherback chasing jellyfish from the tropics into icy northern seas, you go deeper and further than anyone expects, powered by an inner warmth that never quits.",
@@ -325,7 +325,7 @@
       "Survives anything",
       "Straight talker"
     ],
-    "growth": "Not every approach is an attack — try a calm swim away before the snap.",
+    "growth": "Not every approach is an attack - try a calm swim away before the snap.",
     "traits": {
       "aquatic": 8,
       "roaming": 4,
@@ -405,7 +405,7 @@
     "funFact": "It was long lumped with the common snapping turtle until genetic and morphological work showed it is a separate species.",
     "wiki": "Central American snapping turtle",
     "tagline": "The Bottom-Line Boss",
-    "personality": "You are no-nonsense and grounded — literally, you like to sit on the bottom and let opportunity come to you. Like the Central American snapper waiting in murky lagoons, you're patient right up until the moment to act, and then you don't hesitate.",
+    "personality": "You are no-nonsense and grounded - literally, you like to sit on the bottom and let opportunity come to you. Like the Central American snapper waiting in murky lagoons, you're patient right up until the moment to act, and then you don't hesitate.",
     "strengths": [
       "Decisive when it counts",
       "Patient strategist",
@@ -448,7 +448,7 @@
     "funFact": "The worm-like lure on its tongue is a fleshy appendage it can wiggle to attract fish.",
     "wiki": "Alligator snapping turtle",
     "tagline": "The Patient Mastermind",
-    "personality": "You are the ultimate strategist: why chase anything when you can set up the perfect lure and let the world come to you? Like the alligator snapper lying still for hours with its mouth wide open, you play the long game with ancient, unshakeable calm — and you're far more armoured than you look relaxed.",
+    "personality": "You are the ultimate strategist: why chase anything when you can set up the perfect lure and let the world come to you? Like the alligator snapper lying still for hours with its mouth wide open, you play the long game with ancient, unshakeable calm - and you're far more armoured than you look relaxed.",
     "strengths": [
       "Masterful patience",
       "Clever strategist",
@@ -488,10 +488,10 @@
     "diet": "Fish, mussels, snails, crayfish, carrion and fallen fruit",
     "lifespan": "Probably 80+ years",
     "description": "Recognised as a separate species in 2014, it differs from the western alligator snapper in genetics and skull and shell shape. It is found only in one river system, making it highly vulnerable to pollution, hooking and collection. Like its relative it lures prey with a wormlike tongue appendage.",
-    "funFact": "A single river system — the Suwannee — holds the entire world population of this giant turtle.",
+    "funFact": "A single river system - the Suwannee - holds the entire world population of this giant turtle.",
     "wiki": "Suwannee alligator snapping turtle",
     "tagline": "The One-River Legend",
-    "personality": "You are a legend in your own neighbourhood: deeply attached to one place and practically part of its folklore. Like the Suwannee alligator snapper guarding a single river, you're devoted, steady and quietly formidable — the kind of person whose roots run as deep as a spring-fed channel.",
+    "personality": "You are a legend in your own neighbourhood: deeply attached to one place and practically part of its folklore. Like the Suwannee alligator snapper guarding a single river, you're devoted, steady and quietly formidable - the kind of person whose roots run as deep as a spring-fed channel.",
     "strengths": [
       "Deep loyalty",
       "Formidable focus",
@@ -583,7 +583,7 @@
       "Timeless wisdom",
       "Knows their element"
     ],
-    "growth": "You're vulnerable outside your comfort zone — build allies who can protect you there.",
+    "growth": "You're vulnerable outside your comfort zone - build allies who can protect you there.",
     "traits": {
       "aquatic": 10,
       "roaming": 3,
@@ -626,7 +626,7 @@
       "Quick reflexes",
       "Fiercely protective"
     ],
-    "growth": "Not everyone is a threat — let some people get close before you bite.",
+    "growth": "Not everyone is a threat - let some people get close before you bite.",
     "traits": {
       "aquatic": 8,
       "roaming": 2,
@@ -660,10 +660,10 @@
     "diet": "Carnivore: snails, clams, crustaceans, fish and frogs",
     "lifespan": "Probably 30+ years",
     "description": "The giant of the musk turtle family, with three prominent keels along its shell and a big head with powerful jaws for crushing molluscs. It is mainly aquatic and an aggressive biter when handled. Unusually for a turtle, its sex is determined by chromosomes rather than nest temperature.",
-    "funFact": "Staurotypus turtles have XY sex chromosomes, like mammals — rare among turtles.",
+    "funFact": "Staurotypus turtles have XY sex chromosomes, like mammals - rare among turtles.",
     "wiki": "Mexican giant musk turtle",
     "tagline": "The Heavyweight Champion",
-    "personality": "You are big, bold and proudly over-the-top in a family of small fry. Like the Mexican giant musk turtle crushing snails with a jaw built like a nutcracker, you bring serious power to everything you do — and you have zero patience for people who try to push you around.",
+    "personality": "You are big, bold and proudly over-the-top in a family of small fry. Like the Mexican giant musk turtle crushing snails with a jaw built like a nutcracker, you bring serious power to everything you do - and you have zero patience for people who try to push you around.",
     "strengths": [
       "Powerful presence",
       "Breaks the mould",
@@ -712,7 +712,7 @@
       "Underdog grit",
       "Focused hunter"
     ],
-    "growth": "Tenacity is great — just double-check you're holding onto the right thing.",
+    "growth": "Tenacity is great - just double-check you're holding onto the right thing.",
     "traits": {
       "aquatic": 9,
       "roaming": 3,
@@ -749,7 +749,7 @@
     "funFact": "Stinkpots have been found basking on tree branches up to two metres above the water.",
     "wiki": "Eastern musk turtle",
     "tagline": "The Stinky Underdog",
-    "personality": "You are small, scrappy and unforgettable — people may underestimate you, but they never forget meeting you. Like the stinkpot climbing trees no one expects a turtle to climb, you love surprising others, and you're not above a bit of attitude when someone gets in your space.",
+    "personality": "You are small, scrappy and unforgettable - people may underestimate you, but they never forget meeting you. Like the stinkpot climbing trees no one expects a turtle to climb, you love surprising others, and you're not above a bit of attitude when someone gets in your space.",
     "strengths": [
       "Surprisingly adventurous",
       "Hard to rattle",
@@ -792,13 +792,13 @@
     "funFact": "Old loggerhead musk turtles can have heads so large relative to their bodies that they look almost cartoonish.",
     "wiki": "Loggerhead musk turtle",
     "tagline": "The Big-Thinking Small Fry",
-    "personality": "You are a small package with a big head — in the best possible way: your ideas keep growing as you age. Like the loggerhead musk turtle cracking snail shells in crystal-clear springs, you dig into hard problems with relish and come up with crunchy, satisfying solutions.",
+    "personality": "You are a small package with a big head - in the best possible way: your ideas keep growing as you age. Like the loggerhead musk turtle cracking snail shells in crystal-clear springs, you dig into hard problems with relish and come up with crunchy, satisfying solutions.",
     "strengths": [
       "Brainy and determined",
       "Cracks tough nuts",
       "Grows wiser with age"
     ],
-    "growth": "A big head can get stuck in its own thoughts — swim out and share them.",
+    "growth": "A big head can get stuck in its own thoughts - swim out and share them.",
     "traits": {
       "aquatic": 9,
       "roaming": 2,
@@ -835,13 +835,13 @@
     "funFact": "It was treated as a subspecies of the loggerhead musk turtle for decades before being elevated to full species.",
     "wiki": "Stripe-necked musk turtle",
     "tagline": "The Pinstriped Professional",
-    "personality": "You are neat, understated and quietly competent — the person who turns up in tidy pinstripes and just gets the job done. Like the stripe-necked musk turtle combing stream bottoms for snails, you work methodically and finally earned the recognition you'd quietly deserved all along.",
+    "personality": "You are neat, understated and quietly competent - the person who turns up in tidy pinstripes and just gets the job done. Like the stripe-necked musk turtle combing stream bottoms for snails, you work methodically and finally earned the recognition you'd quietly deserved all along.",
     "strengths": [
       "Methodical worker",
       "Understated style",
       "Reliable"
     ],
-    "growth": "You don't need permission to stand out — your own stripes are enough.",
+    "growth": "You don't need permission to stand out - your own stripes are enough.",
     "traits": {
       "aquatic": 9,
       "roaming": 2,
@@ -1007,7 +1007,7 @@
     "funFact": "Eastern mud turtles may spend months buried on land, far from water, during droughts and winter.",
     "wiki": "Eastern mud turtle",
     "tagline": "The Practical Homebody",
-    "personality": "You are sensible and self-sufficient: when life gets dry, you dig in, close the hatches and wait it out. Like the eastern mud turtle shutting its double-hinged shell, you know how to protect your peace — and you're always ready to wander to a new pond when it's time.",
+    "personality": "You are sensible and self-sufficient: when life gets dry, you dig in, close the hatches and wait it out. Like the eastern mud turtle shutting its double-hinged shell, you know how to protect your peace - and you're always ready to wander to a new pond when it's time.",
     "strengths": [
       "Knows when to retreat",
       "Low-maintenance",
@@ -1050,7 +1050,7 @@
     "funFact": "Striped mud turtles are often seen foraging on land, even in damp pastures far from open water.",
     "wiki": "Striped mud turtle",
     "tagline": "The Laid-Back Beachcomber",
-    "personality": "You are relaxed, sunny and happy to snack wherever you find yourself — pond, pasture or mangrove edge. Like the striped mud turtle with its easygoing stripes, you bring low-key good vibes and rarely get flustered by a little salt in the water.",
+    "personality": "You are relaxed, sunny and happy to snack wherever you find yourself - pond, pasture or mangrove edge. Like the striped mud turtle with its easygoing stripes, you bring low-key good vibes and rarely get flustered by a little salt in the water.",
     "strengths": [
       "Easygoing nature",
       "Flexible palate",
@@ -1099,7 +1099,7 @@
       "Adventurous streak",
       "Unfussy"
     ],
-    "growth": "Not every road needs crossing — check both ways before you dash off.",
+    "growth": "Not every road needs crossing - check both ways before you dash off.",
     "traits": {
       "aquatic": 6,
       "roaming": 4,
@@ -1142,7 +1142,7 @@
       "Endures hard seasons",
       "Cheerful comeback"
     ],
-    "growth": "Hibernating through trouble works — but sometimes friends need to hear from you before spring.",
+    "growth": "Hibernating through trouble works - but sometimes friends need to hear from you before spring.",
     "traits": {
       "aquatic": 4,
       "roaming": 5,
@@ -1228,7 +1228,7 @@
       "Endurance",
       "Makes the most of little"
     ],
-    "growth": "Optimism is wonderful — just don't wait so long underground that you miss the rain.",
+    "growth": "Optimism is wonderful - just don't wait so long underground that you miss the rain.",
     "traits": {
       "aquatic": 5,
       "roaming": 3,
@@ -1314,7 +1314,7 @@
       "Adapts to local culture",
       "Level-headed"
     ],
-    "growth": "Being rough around the edges is charming — just let people see the softer side too.",
+    "growth": "Being rough around the edges is charming - just let people see the softer side too.",
     "traits": {
       "aquatic": 9,
       "roaming": 3,
@@ -1394,7 +1394,7 @@
     "funFact": "It occurs from coastal lowlands up to more than 2,000 m elevation, an unusually broad range for a mud turtle.",
     "wiki": "Mexican mud turtle",
     "tagline": "The Make-It-Work Pro",
-    "personality": "You are the friend who can make a home anywhere — a canal, a cattle tank, a city park. Like the Mexican mud turtle thriving from sea level to the mountains, you're practical, unfussy and endlessly adaptable, with a sturdy shell for days when things get rough.",
+    "personality": "You are the friend who can make a home anywhere - a canal, a cattle tank, a city park. Like the Mexican mud turtle thriving from sea level to the mountains, you're practical, unfussy and endlessly adaptable, with a sturdy shell for days when things get rough.",
     "strengths": [
       "Endlessly adaptable",
       "Practical problem-solver",
@@ -1480,13 +1480,13 @@
     "funFact": "Its entire known range sits within the fast-growing tourist resort area of Puerto Vallarta.",
     "wiki": "Vallarta mud turtle",
     "tagline": "The Rare Gem",
-    "personality": "You are small, special and genuinely one-in-a-million — the kind of person people feel lucky to meet. Like the Vallarta mud turtle hiding in a few ponds near a busy resort town, you hold your own in a bustling world, but you flourish when someone takes care to protect your space.",
+    "personality": "You are small, special and genuinely one-in-a-million - the kind of person people feel lucky to meet. Like the Vallarta mud turtle hiding in a few ponds near a busy resort town, you hold your own in a bustling world, but you flourish when someone takes care to protect your space.",
     "strengths": [
       "Truly unique",
       "Quiet resilience",
       "Inspires protection"
     ],
-    "growth": "You don't have to cope with every bulldozer alone — let others champion you.",
+    "growth": "You don't have to cope with every bulldozer alone - let others champion you.",
     "traits": {
       "aquatic": 6,
       "roaming": 1,
@@ -1566,13 +1566,13 @@
     "funFact": "Though described in 1980, it is still one of the least-studied mud turtles in Mexico.",
     "wiki": "Oaxaca mud turtle",
     "tagline": "The Undiscovered Talent",
-    "personality": "You have depths nobody has fully explored yet — including, maybe, you. Like the Oaxaca mud turtle that scientists have barely begun to study, you're full of untapped potential, quietly getting on with life in warm coastal waters until the world catches up.",
+    "personality": "You have depths nobody has fully explored yet - including, maybe, you. Like the Oaxaca mud turtle that scientists have barely begun to study, you're full of untapped potential, quietly getting on with life in warm coastal waters until the world catches up.",
     "strengths": [
       "Untapped potential",
       "Self-contained",
       "Thrives in the heat"
     ],
-    "growth": "Don't wait to be discovered — show people what you can do.",
+    "growth": "Don't wait to be discovered - show people what you can do.",
     "traits": {
       "aquatic": 7,
       "roaming": 3,
@@ -1615,7 +1615,7 @@
       "Spirited debater",
       "Bold for their size"
     ],
-    "growth": "Your bite is impressive — save it for when it really counts.",
+    "growth": "Your bite is impressive - save it for when it really counts.",
     "traits": {
       "aquatic": 7,
       "roaming": 3,
@@ -1658,7 +1658,7 @@
       "Gentle spirit",
       "Loves the rain"
     ],
-    "growth": "Your colours are lovely — don't keep them only for the after-dark hours.",
+    "growth": "Your colours are lovely - don't keep them only for the after-dark hours.",
     "traits": {
       "aquatic": 5,
       "roaming": 2,
@@ -1701,7 +1701,7 @@
       "Long-haul patience",
       "Maximises opportunities"
     ],
-    "growth": "Saving energy is smart — but treat yourself when the rains come.",
+    "growth": "Saving energy is smart - but treat yourself when the rains come.",
     "traits": {
       "aquatic": 4,
       "roaming": 3,
@@ -1787,7 +1787,7 @@
       "Friendly explorer",
       "At home anywhere warm"
     ],
-    "growth": "The night is magical, but your daytime friends miss you — show up for brunch sometimes.",
+    "growth": "The night is magical, but your daytime friends miss you - show up for brunch sometimes.",
     "traits": {
       "aquatic": 6,
       "roaming": 5,
@@ -1916,7 +1916,7 @@
       "Wide-ranging curiosity",
       "Takes charge"
     ],
-    "growth": "A little sting is fun — just make sure it's in your tail, not your words.",
+    "growth": "A little sting is fun - just make sure it's in your tail, not your words.",
     "traits": {
       "aquatic": 7,
       "roaming": 5,

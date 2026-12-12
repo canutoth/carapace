@@ -29,7 +29,7 @@ export function installPhotoFallback(lookup) {
 const link = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 
 export function credit(s) {
-  if (!s.image) return '<div class="credit">Illustration — no free photo available yet</div>';
+  if (!s.image) return '<div class="credit">Illustration - no free photo available yet</div>';
   const c = s.image;
   const source = c.file ? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c.file)}` : s.wikiUrl;
   const borrowed = c.genusOnly ? `Photo shows a related <i>${esc(s.scientific.split(' ')[0])}</i> species · ` : '';

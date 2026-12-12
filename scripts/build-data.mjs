@@ -29,7 +29,7 @@ function loadRawSpecies() {
   for (const f of jsonFiles(RAW_DIR)) {
     for (const s of readJson(join(RAW_DIR, f))) {
       errors.push(...validateSpecies(s, f));
-      if (seen.has(s.id)) { console.warn(`! duplicate ${s.id} in ${f} — keeping the first`); continue; }
+      if (seen.has(s.id)) { console.warn(`! duplicate ${s.id} in ${f} - keeping the first`); continue; }
       seen.add(s.id);
       species.push(s);
     }

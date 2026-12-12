@@ -40,7 +40,7 @@ export function createApi({ db, model, questions, speciesIds, limited }) {
     // the client only sends answers, the server recomputes the winner itself so a tampered
     // client cant poison the training data with fake predictions
     ['POST', /^\/api\/results$/, async ({ ip, readJson }) => {
-      if (await tooMany(`r:${ip}`, LIMITS.results)) return reply(429, { error: 'Slow down, speedy turtle — try again later.' });
+      if (await tooMany(`r:${ip}`, LIMITS.results)) return reply(429, { error: 'Slow down, speedy turtle - try again later.' });
       const { answers } = await readJson();
       if (!validAnswers(answers)) throw new HttpError(400, 'Invalid answers');
       const predicted = await model.predict(answers);
@@ -76,7 +76,7 @@ export function createApi({ db, model, questions, speciesIds, limited }) {
       const text = clean(body.body, COMMENT_MAX);
       const name = clean(body.name, NAME_MAX) || DEFAULT_NAME;
       if (text.length < 2) throw new HttpError(400, 'Your comment is a little too short.');
-      if (await tooMany(`c:${ip}`, LIMITS.comments)) return reply(429, { error: 'Easy there — max 5 comments every 10 minutes.' });
+      if (await tooMany(`c:${ip}`, LIMITS.comments)) return reply(429, { error: 'Easy there - max 5 comments every 10 minutes.' });
       const now = Date.now();
       if (await db.isDuplicateComment(species, text, now - DUPLICATE_WINDOW)) throw new HttpError(409, 'Looks like you already posted that.');
       const hue = Math.floor(Math.random() * 360); // avatar colour, picked once and stored with the comment

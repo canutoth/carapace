@@ -132,7 +132,7 @@ export function viewQuiz(main) {
   async function finish() {
     const missing = quiz.answers.findIndex((a) => a == null);
     if (missing >= 0) {
-      toast('One question was skipped — answer it to hatch your result.');
+      toast('One question was skipped - answer it to hatch your result.');
       return update({ i: missing, intro: false });
     }
     main.innerHTML = `<div class="narrow thinking"><div class="egg"></div><h2>Your egg is hatching…</h2><p class="muted">Comparing your shell-print with ${fmt(app.species.length)} species.</p></div>`;

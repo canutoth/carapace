@@ -8,7 +8,7 @@ export const REGIONS = {
 
 export const CATEGORIES = {
   sea: { name: 'Sea Turtles', blurb: 'Ocean wanderers that cross entire seas and return to the beach where they hatched.' },
-  tortoise: { name: 'Tortoises', blurb: 'Land-dwelling, dome-shelled, long-lived — from palm-sized to colossal.' },
+  tortoise: { name: 'Tortoises', blurb: 'Land-dwelling, dome-shelled, long-lived - from palm-sized to colossal.' },
   'pond-box': { name: 'Pond, Box & Map Turtles', blurb: 'The basking sliders, painted turtles, map turtles and hinged box turtles of the New World and Europe.' },
   'asian-river': { name: 'River, Leaf & Box Turtles', blurb: 'The Geoemydidae: Asian box turtles, leaf turtles, river terrapins and their Neotropical cousins.' },
   'mud-musk': { name: 'Mud & Musk Turtles', blurb: 'Small, scrappy bottom-walkers famous for their pungent defensive musk.' },

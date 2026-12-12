@@ -39,16 +39,16 @@ confident are real, validly named taxa. Never invent a species.
 
 ### Categories
 
-- `sea` — Cheloniidae, Dermochelyidae
-- `tortoise` — Testudinidae
-- `pond-box` — Emydidae
-- `asian-river` — Geoemydidae (incl. the Neotropical *Rhinoclemmys*)
-- `mud-musk` — Kinosternidae, Dermatemydidae
-- `snapping` — Chelydridae, Platysternidae
-- `softshell` — Trionychidae, Carettochelyidae
-- `side-neck-austral` — Chelidae
-- `side-neck-afro` — Pelomedusidae, Podocnemididae
-- `prehistoric` — all fossil-only species, of any lineage
+- `sea` - Cheloniidae, Dermochelyidae
+- `tortoise` - Testudinidae
+- `pond-box` - Emydidae
+- `asian-river` - Geoemydidae (incl. the Neotropical *Rhinoclemmys*)
+- `mud-musk` - Kinosternidae, Dermatemydidae
+- `snapping` - Chelydridae, Platysternidae
+- `softshell` - Trionychidae, Carettochelyidae
+- `side-neck-austral` - Chelidae
+- `side-neck-afro` - Pelomedusidae, Podocnemididae
+- `prehistoric` - all fossil-only species, of any lineage
 
 ## Trait rubric (integers 0–10)
 
@@ -96,7 +96,7 @@ consistently. Use the whole range; don't cluster everything at 5.
   "tagline": "The Gentle Navigator",
   "personality": "You are calm, steady and quietly epic: you'll cross an ocean for the people and places you love and somehow make it look relaxed. Like the green turtle tending its seagrass meadow, you keep your corner of the world healthy without needing applause.",
   "strengths": ["Unshakeable sense of direction", "Patient caretaker", "Calm under pressure"],
-  "growth": "You can drift so far on long journeys that others forget to look for you — surface for air and check in.",
+  "growth": "You can drift so far on long journeys that others forget to look for you - surface for air and check in.",
   "traits": { "aquatic": 10, "roaming": 10, "size": 9, "longevity": 8, "boldness": 3, "sociality": 6, "carnivory": 1, "nocturnal": 2, "adaptability": 6, "armor": 5, "quirk": 2, "energy": 7, "warmth": 8, "ancient": 2 }
 }
 ```
