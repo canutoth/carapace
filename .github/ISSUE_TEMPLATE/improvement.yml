@@ -1,7 +1,23 @@
 name: 💡 Suggest an improvement
 description: New questions, features, pages or clearer wording. Small things too.
+title: "Idea: "
 labels: [enhancement]
 body:
+  - type: markdown
+    attributes:
+      value: One idea per issue, please. Have a quick look at the [open issues](https://github.com/canutoth/carapace/issues) first, someone may have suggested it already.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Part of the site
+      options:
+        - The quiz and its questions
+        - The result page
+        - The field guide
+        - Something new
+        - Other
+    validations:
+      required: true
   - type: textarea
     id: idea
     attributes:

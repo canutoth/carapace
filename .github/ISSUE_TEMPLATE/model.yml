@@ -1,10 +1,23 @@
 name: 🧮 Contribute to the model
 description: Proposals for the traits, the scoring math or the training.
+title: "Model: "
 labels: [model]
 body:
   - type: markdown
     attributes:
-      value: The 14 traits, how each answer moves them and how feedback retrains the weights are described in [docs/DESIGN.md](https://github.com/canutoth/carapace/blob/main/docs/DESIGN.md).
+      value: The 14 traits, how each answer moves them and how feedback retrains the weights are described in [docs/DESIGN.md](https://github.com/canutoth/carapace/blob/main/docs/DESIGN.md). Reading it first saves a lot of back and forth.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Part of the model
+      options:
+        - The traits
+        - How answers move the traits
+        - The scoring (distance, region and family votes)
+        - Training from feedback
+        - Other
+    validations:
+      required: true
   - type: textarea
     id: proposal
     attributes:

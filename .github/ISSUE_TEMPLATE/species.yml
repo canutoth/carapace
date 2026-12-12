@@ -1,7 +1,15 @@
 name: 🐢 Request a species or fix its info
 description: A missing species, a recent split, or a range, diet, size or IUCN status that is out of date.
+title: "Species: "
 labels: [species data]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Every change to the species data needs a **reliable source**, so that each entry stays traceable.
+
+        - **Good sources:** peer-reviewed papers, the IUCN Red List, the Turtle Taxonomy Working Group checklist, The Reptile Database, CITES documents.
+        - **Not enough on their own:** Wikipedia, blogs, forums, social media, AI chatbots. They can point to a real source, but please link that source instead.
   - type: input
     id: species
     attributes:
@@ -35,6 +43,6 @@ body:
     id: source
     attributes:
       label: Source
-      description: A paper, the IUCN Red List, the Turtle Taxonomy Working Group checklist… Every entry should be traceable.
+      description: A link, or the full reference (authors, year, title, journal). For a conservation status, the year of the assessment.
     validations:
       required: true

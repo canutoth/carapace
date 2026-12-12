@@ -1,7 +1,11 @@
 name: 🐞 Report a bug
 description: Something broke, a page looks off, or a photo shows the wrong turtle.
+title: "Bug: "
 labels: [bug]
 body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! One problem per issue, please. A screenshot helps a lot, you can paste or drag it into "What happened".
   - type: input
     id: page
     attributes:
