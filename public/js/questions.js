@@ -125,7 +125,7 @@ export const BASE_QUESTIONS = [
   ]),
   Q('waters', 'Which animal would you most like as a neighbour?', [
     O('🐨', 'A koala or a platypus', {}, { r: { au: 1 } }),
-    O('🐼', 'A red panda', { warmth: 4 }, { r: { as: 1 } }),
+    O('🐼', 'A giant panda', { warmth: 4 }, { r: { as: 1 } }),
     O('🦎', 'A chameleon', { warmth: 9, quirk: 6 }, { r: { md: 1 } }),
     O('🐬', 'A dolphin', { aquatic: 10, sociality: 7 }, { r: { oc: 1 } }),
     O('🦫', 'A beaver', { aquatic: 6, warmth: 3 }, { r: { na: 1 } }),
