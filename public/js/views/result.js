@@ -11,8 +11,10 @@ import { $, $$, toast } from '../lib/dom.js';
 import { esc, fmt, article } from '../lib/text.js';
 import { photo } from '../ui/media.js';
 import { traitBars, rankedRow, strengthsList } from '../ui/components.js';
+import { resultSheet } from '../ui/result-sheet.js';
 
 const RUNNER_COUNT = 5;
+const IMAGE_WAIT = 4000; // ms to wait for lazy photos before printing
 const THANKS = '<h3>Thanks for helping the model learn!</h3><p class="muted">Your feedback has been added to the training set.</p>';
 
 function rarityNote(s) {
@@ -78,6 +80,32 @@ function bindFeedback(predictedId, resultId) {
   };
 }
 
+// the link to reopen a result, without the result id (thats only for the takers own feedback)
+const shareUrl = () => location.href.replace(/&r=\d+/, '');
+
+// print only shows the photos that have loaded
+async function loadAllImages(root) {
+  const pending = [...root.querySelectorAll('img')].filter((img) => {
+    img.loading = 'eager';
+    return !img.complete;
+  });
+  const settled = (img) => new Promise((done) => {
+    img.addEventListener('load', done, { once: true });
+    img.addEventListener('error', done, { once: true });
+  });
+  await Promise.race([Promise.all(pending.map(settled)), new Promise((done) => setTimeout(done, IMAGE_WAIT))]);
+}
+
+// opens the print dialog, which prints only the result sheet (ui/result-sheet.js) and where
+// every browser offers save as pdf. the title becomes the suggested file name
+async function saveAsPdf(s) {
+  await loadAllImages($('.sheet'));
+  const title = document.title;
+  document.title = `Carapace - ${s.common}`;
+  window.addEventListener('afterprint', () => { document.title = title; }, { once: true });
+  window.print();
+}
+
 export function viewResult(main, id, params) {
   const s = state.byId.get(id);
   const answers = decodeAnswers(params.get('a'));
@@ -125,15 +153,17 @@ export function viewResult(main, id, params) {
         <div class="result-actions">
           <a class="btn" href="#/species/${s.id}">Read all about your turtle →</a>
           <button class="btn secondary" id="share">Copy share link</button>
+          <button class="btn secondary" id="save-pdf">Save as PDF</button>
           <a class="btn ghost" href="#/quiz" id="retake">Retake quiz</a>
         </div>
       </div>
     </article>
     ${details}
-  </div>`;
+  </div>
+  ${resultSheet({ s, me, runners, why, profile, shareUrl: shareUrl() })}`;
 
   $('#share').onclick = async () => {
-    const url = location.href.replace(/&r=\d+/, ''); // the result id is only for the takers own feedback
+    const url = shareUrl();
     try {
       await navigator.clipboard.writeText(url);
       toast('Link copied. Go share your shell!');
@@ -141,6 +171,7 @@ export function viewResult(main, id, params) {
       prompt('Copy this link:', url);
     }
   };
+  $('#save-pdf').onclick = () => saveAsPdf(s);
   $('#retake').onclick = () => store.del(KEYS.quiz);
   if (profile && resultId && !feedbackDone) bindFeedback(id, resultId);
 }
