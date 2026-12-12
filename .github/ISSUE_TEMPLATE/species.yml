@@ -1,0 +1,40 @@
+name: 🐢 Request a species or fix its info
+description: A missing species, a recent split, or a range, diet, size or IUCN status that is out of date.
+labels: [species data]
+body:
+  - type: input
+    id: species
+    attributes:
+      label: Species
+      description: Scientific name, and the common name if it has one.
+      placeholder: Cuora bourreti (Bourret's box turtle)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What needs changing
+      options:
+        - Missing species
+        - Taxonomy (split, merge or new name)
+        - Conservation status (IUCN, CITES)
+        - Range or habitat
+        - Diet, size or life history
+        - Photo
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What the site says now and what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A paper, the IUCN Red List, the Turtle Taxonomy Working Group checklist… Every entry should be traceable.
+    validations:
+      required: true

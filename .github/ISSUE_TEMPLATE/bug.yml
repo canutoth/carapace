@@ -1,0 +1,28 @@
+name: 🐞 Report a bug
+description: Something broke, a page looks off, or a photo shows the wrong turtle.
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The link, or which page you were on (quiz, result, a species page…).
+      placeholder: https://carapace.canutoth.workers.dev/#/species/...
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: For a mislabelled photo, which species it actually shows, if you know.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device
+      placeholder: Firefox on Android, Safari on a Mac…

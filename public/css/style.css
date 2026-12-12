@@ -342,18 +342,19 @@ mark { background: #ffe8a6; color: inherit; border-radius: 3px; padding: 0 2px; 
 .funfact .ico { font-size: 1.8rem; }
 
 /* get involved */
-.funfact.wip { align-items: center; }
-.channels { display: flex; flex-direction: column; gap: 12px; margin: 8px 0 32px; }
-.channels .channel { margin: 0; padding: 18px 22px; display: grid; grid-template-columns: 2.4rem 1fr auto; align-items: center; column-gap: 18px; }
-.channel-ico { font-size: 1.8rem; line-height: 1; text-align: center; }
-.channel h3 { margin: 0; }
-.channel p { margin: 4px 0 0; }
-.channel .soon { white-space: nowrap; opacity: .8; }
-@media (max-width: 560px) {
-  .channels .channel { grid-template-columns: 2rem 1fr; column-gap: 14px; row-gap: 10px; align-items: start; }
-  .channel-ico { font-size: 1.5rem; }
-  .channel .soon { grid-column: 2; justify-self: start; }
-}
+.issue-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 16px 0 40px; }
+.issue-tile { display: grid; grid-template-columns: 2rem 1fr auto; column-gap: 14px; align-items: start; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); color: inherit; text-decoration: none; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.issue-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--shell-500); }
+.issue-tile strong { display: block; font-family: var(--display); color: var(--sea-800); font-size: 1.05rem; }
+.issue-tile .muted { display: block; font-size: .92rem; line-height: 1.45; margin-top: 2px; }
+.issue-ico { font-size: 1.6rem; line-height: 1.2; }
+.issue-go { color: var(--sea-700); font-weight: 800; opacity: .45; transition: opacity .2s; }
+.issue-tile:hover .issue-go { opacity: 1; }
+.write-me { background: linear-gradient(135deg, var(--sea-800), var(--sea-700)); color: var(--sand-100); border-radius: var(--radius); padding: clamp(22px, 3vw, 32px); margin: 0 0 40px; }
+.prose .write-me h2 { color: var(--shell-500); margin-top: 0; }
+.write-me-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 18px; }
+.icon-btn { padding: 13px 24px; font-size: 1.35rem; line-height: 1; }
+@media (max-width: 640px) { .issue-grid { grid-template-columns: 1fr; } }
 .lead-text { font-size: 1.12rem; }
 .persona { background: linear-gradient(135deg, var(--sea-800), var(--sea-700)); color: var(--sand-100); border-radius: var(--radius); padding: clamp(22px, 3vw, 32px); margin-top: 24px; }
 .persona h3 { color: var(--shell-500); }

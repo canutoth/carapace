@@ -1,0 +1,19 @@
+name: 🧮 Contribute to the model
+description: Proposals for the traits, the scoring math or the training.
+labels: [model]
+body:
+  - type: markdown
+    attributes:
+      value: The 14 traits, how each answer moves them and how feedback retrains the weights are described in [docs/DESIGN.md](https://github.com/canutoth/carapace/blob/main/docs/DESIGN.md).
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What to change and why.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How to check it
+      description: Optional but very welcome. A test, a simulation (`node scripts/simulate.mjs`) or a persona run that shows the effect.

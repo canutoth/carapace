@@ -1,0 +1,15 @@
+name: 💡 Suggest an improvement
+description: New questions, features, pages or clearer wording. Small things too.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
+      description: Optional. What it would make more fun, clearer or more accurate.
